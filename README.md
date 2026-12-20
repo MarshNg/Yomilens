@@ -35,6 +35,49 @@ The screenshots come from the next version of YomiLens. Anything marked *Next ve
 </tr>
 </table>
 
+### Kanji Tab
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/screenshots/features/kanji-tree.png" alt="Kanji tab for 箱 with its parts shown as a tree"><br><b>See how a kanji is built</b><br>箱 is split into its parts, down to the smallest ones, next to its stroke order.<br><i>Next version</i></td>
+<td width="50%" valign="top"><img src="assets/screenshots/features/kanji-component.png" alt="The part 雨 of 電 selected, with its meaning"><br><b>Click any part</b><br>Read what it means and how it is read, without leaving the kanji.<br><i>Next version</i></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/screenshots/features/kanji-words.png" alt="Words that use 車, with readings and meanings"><br><b>Words that use the kanji</b><br>Open the list for readings and meanings. Some kanji also have a picture of the radical.<br><i>Next version</i></td>
+<td width="50%" valign="top"><img src="assets/screenshots/features/kanji-practice.png" alt="Stroke animation for 飲 inside the Kanji tab"><br><b>Practise the strokes</b><br>Press the pencil to watch each stroke or write the kanji yourself.<br><i>Next version</i></td>
+</tr>
+</table>
+
+### Word Forms in Many Languages
+
+Look up a word as it is written on your card. YomiLens knows the inflection rules of the language and opens the dictionary form.
+
+<img src="assets/screenshots/features/word-forms.png" alt="Inflected words in Japanese, Korean, German, Spanish, French and Russian opening their dictionary forms">
+
+| Language | On the card | Dictionary form |
+|---|---|---|
+| Japanese | 読ませられた | 読む |
+| Korean | 추워서 | 춥다 (*Next version*) |
+| German | gesprochen | sprechen (*Next version*) |
+| Spanish | haciendo | hacer |
+| French | finissons | finir |
+| Russian | говорил | говорить |
+| English | went | go |
+
+There are rules for Arabic and several other languages too. *Next version:* irregular forms in Korean, German, and Russian are found more often.
+
+### Google Images and YouGlish
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/screenshots/features/web-google-images.jpg" alt="Google Images results for 論文 in a window inside Anki"><br><b>Google Images</b><br>See what a word looks like, in a window inside Anki.</td>
+<td width="50%" valign="top"><img src="assets/screenshots/features/web-youglish.jpg" alt="YouGlish clip for 論文 in a window inside Anki"><br><b>YouGlish</b><br>Hear the word in real videos, with the sentence shown below.</td>
+</tr>
+</table>
+
 ### Medicine
 
 <table>
@@ -89,7 +132,7 @@ The screenshots come from the next version of YomiLens. Anything marked *Next ve
 ### More
 
 - Import any Yomitan/Yomichan dictionary ZIP, including tables, pictures, and right-to-left text
-- Hear words with Google audio, find examples on YouGlish, or search Google Images
+- Hear words with Google audio
 - Add and edit your own entries
 - Choose the trigger: plain selection, Shift, Ctrl, Opt, or Cmd
 
