@@ -9,17 +9,17 @@
 
 **YomiLens** is an Anki add-on that opens a fast popup dictionary while you review. It reads Yomitan/Yomichan dictionaries and finds the dictionary form of words in many languages.
 
-## Install
+## <a id="install"></a><img src="assets/cat/saved.png" height="56" alt="" align="center"> Install
 
 Get YomiLens from [AnkiWeb](https://ankiweb.net/shared/info/1807906393) (add-on code `1807906393`), then restart Anki.
 
-## Features
+## <a id="features"></a><img src="assets/cat/idle.png" height="56" alt="" align="center"> Features
 
 Hover a word on your card while holding Shift, or select it and press your trigger key. What the popup shows depends on the dictionaries you install.
 
 The screenshots come from the next version of YomiLens. Anything marked *Next version* is not in the released add-on yet.
 
-### Japanese
+### <a id="japanese"></a><img src="assets/cat/found.png" height="48" alt="" align="center"> Japanese
 
 <table>
 <tr>
@@ -35,7 +35,7 @@ The screenshots come from the next version of YomiLens. Anything marked *Next ve
 </tr>
 </table>
 
-### Kanji Tab
+### <a id="kanji-tab"></a><img src="assets/cat/learned.png" height="48" alt="" align="center"> Kanji Tab
 
 <table>
 <tr>
@@ -51,7 +51,7 @@ The screenshots come from the next version of YomiLens. Anything marked *Next ve
 </tr>
 </table>
 
-### Word Forms in Many Languages
+### <a id="word-forms-in-many-languages"></a><img src="assets/cat/searching.png" height="48" alt="" align="center"> Word Forms in Many Languages
 
 Look up a word as it is written on your card. YomiLens knows the inflection rules of the language and opens the dictionary form.
 
@@ -69,7 +69,7 @@ Look up a word as it is written on your card. YomiLens knows the inflection rule
 
 There are rules for Arabic and several other languages too. *Next version:* irregular forms in Korean, German, and Russian are found more often.
 
-### Google Images and YouGlish
+### <a id="google-images-and-youglish"></a><img src="assets/cat/listening.png" height="48" alt="" align="center"> Google Images and YouGlish
 
 <table>
 <tr>
@@ -78,7 +78,7 @@ There are rules for Arabic and several other languages too. *Next version:* irre
 </tr>
 </table>
 
-### Medicine
+### <a id="medicine"></a><img src="assets/cat/medicine.png" height="48" alt="" align="center"> Medicine
 
 <table>
 <tr>
@@ -94,7 +94,7 @@ There are rules for Arabic and several other languages too. *Next version:* irre
 </tr>
 </table>
 
-### Chinese, Korean, and Tarot
+### <a id="chinese-korean-and-tarot"></a><img src="assets/cat/tarot.png" height="48" alt="" align="center"> Chinese, Korean, and Tarot
 
 <table>
 <tr>
@@ -109,7 +109,7 @@ There are rules for Arabic and several other languages too. *Next version:* irre
 </tr>
 </table>
 
-### Sidebar, Wikipedia, and Word Status
+### <a id="sidebar-wikipedia-and-word-status"></a><img src="assets/cat/reading.png" height="48" alt="" align="center"> Sidebar, Wikipedia, and Word Status
 
 <table>
 <tr>
@@ -125,11 +125,11 @@ There are rules for Arabic and several other languages too. *Next version:* irre
 </tr>
 </table>
 
-### Themes
+### <a id="themes"></a><img src="assets/cat/sleeping.png" height="36" alt="" align="center"> Themes
 
 <img src="assets/screenshots/features/themes.png" alt="Six of the popup themes, light and dark">
 
-### More
+### <a id="more"></a><img src="assets/cat/idle.png" height="48" alt="" align="center"> More
 
 - Import any Yomitan/Yomichan dictionary ZIP, including tables, pictures, and right-to-left text
 - Hear words with Google audio
@@ -138,7 +138,7 @@ There are rules for Arabic and several other languages too. *Next version:* irre
 
 [Feature guides](https://marshng.github.io/Yomilens/) show each setting step by step.
 
-## Available Dictionaries
+## <a id="available-dictionaries"></a><img src="assets/cat/reading.png" height="56" alt="" align="center"> Available Dictionaries
 
 The files are kept in [yomilens-dictionaries](https://github.com/MarshNg/yomilens-dictionaries), and YomiLens downloads them from there.
 
@@ -162,7 +162,7 @@ The files are kept in [yomilens-dictionaries](https://github.com/MarshNg/yomilen
 | [`wiktionary-*-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, German, Spanish, Russian, Italian, Portuguese, Thai, Indonesian -> English | Wiktionary dictionaries |
 | [`wiktionary-fr-vi.zip`, `wiktionary-ru-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, Russian -> Vietnamese | Short entries from Vietnamese Wiktionary |
 
-### Medicine
+### <a id="medicine-1"></a><img src="assets/cat/medicine.png" height="48" alt="" align="center"> Medicine
 
 | File | Language | Description |
 |---|---|---|
@@ -174,14 +174,14 @@ The files are kept in [yomilens-dictionaries](https://github.com/MarshNg/yomilen
 | [`icd10-zhtw-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Traditional Chinese <-> English | Official Taiwanese ICD-10-CM disease names |
 | [`tfda-medicines.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Chinese, English -> Chinese | Medicines licensed in Taiwan |
 
-### Tarot
+### <a id="tarot"></a><img src="assets/cat/tarot.png" height="48" alt="" align="center"> Tarot
 
 | File | Language | Description |
 |---|---|---|
 | [`tarot-vietnamese.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/tarot-v1.0) (in Releases) | Vietnamese, English, Chinese -> Vietnamese | 78 cards with pictures, meanings, picture details, symbols and spreads |
 | [`tarot-english.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/tarot-v1.0) (in Releases) | English -> English | The same in English, with the original words of Waite and Book T on each card |
 
-## How to Use
+## <a id="how-to-use"></a><img src="assets/cat/learned.png" height="56" alt="" align="center"> How to Use
 
 ### From YomiLens
 
@@ -203,7 +203,7 @@ You can also download any ZIP file from [yomilens-dictionaries](https://github.c
 
 If an older imported dictionary looks broken after an update, remove it and download or import it again.
 
-## Credits and Licenses
+## <a id="credits-and-licenses"></a><img src="assets/cat/saved.png" height="56" alt="" align="center"> Credits and Licenses
 
 These packages are built from open dictionary projects and community-maintained datasets. Please preserve the original credits and licenses when redistributing.
 
@@ -258,7 +258,7 @@ Special thanks to the [Yomitan project](https://github.com/yomidevs/yomitan) and
 
 YomiLens is made by [MarshNg](https://github.com/MarshNg) with help from [ChatGPT (Codex)](https://github.com/codex) and [Claude](https://github.com/claude).
 
-## Related Links
+## <a id="related-links"></a><img src="assets/cat/searching.png" height="56" alt="" align="center"> Related Links
 
 - [Yomitan](https://github.com/yomidevs/yomitan)
 - [Yomitan Import](https://github.com/yomidevs/yomitan-import)
@@ -267,7 +267,7 @@ YomiLens is made by [MarshNg](https://github.com/MarshNg) with help from [ChatGP
 - [Jitendex](https://jitendex.org)
 - [CC-CEDICT](https://cc-cedict.org)
 
-## Support
+## <a id="support"></a><img src="assets/cat/found.png" height="56" alt="" align="center"> Support
 
 If these dictionaries or YomiLens help your study workflow, you can support the project here:
 
