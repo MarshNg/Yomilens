@@ -151,7 +151,7 @@ The files are kept in [yomilens-dictionaries](https://github.com/MarshNg/yomilen
 | [`moe-concised.zip`, `moe-revised.zip`, `moe-idioms.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/moe-v1.0) (in Releases) | Chinese -> Chinese | Dictionaries of the Ministry of Education, Taiwan |
 | [`english-wordnet.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/english-v1.1) (in Releases) | English -> English | WordNet meanings, examples, synonyms, and IPA |
 | [`english-dictionary.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/english-v1.1) (in Releases) | English -> English | Definitions written by AI for 466k words, and IPA |
-| [`english-chinese-wiktionary.zip`, `english-chinese-wordnet.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/english-v1.0) (in Releases) | English -> Chinese | Traditional and Simplified Chinese with pinyin |
+| [`english-chinese-wiktionary.zip`, `english-chinese-wordnet.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/en-zh-v1.2) (in Releases) | English -> Chinese | Traditional and Simplified Chinese with pinyin |
 | `en-vi-dict.zip` | English -> Vietnamese | English-Vietnamese dictionary |
 | `jitendex.zip` | Japanese -> English | Jitendex Japanese-English dictionary |
 | `JMdict_english.zip` | Japanese -> English | JMdict Japanese-English dictionary |
