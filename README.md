@@ -149,7 +149,9 @@ The files are kept in [yomilens-dictionaries](https://github.com/MarshNg/yomilen
 | `cedict-vi.zip` | Chinese -> Vietnamese | CVDICT Chinese-Vietnamese dictionary |
 | `HanViet.Final.zip` | Chinese -> Vietnamese | Han-Viet dictionary package |
 | [`moe-concised.zip`, `moe-revised.zip`, `moe-idioms.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/moe-v1.0) (in Releases) | Chinese -> Chinese | Dictionaries of the Ministry of Education, Taiwan |
-| `en-en-dict.zip` | English -> English | English dictionary with definitions and IPA data |
+| [`english-wordnet.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/english-v1.0) (in Releases) | English -> English | WordNet meanings, examples, synonyms, and IPA |
+| [`english-dictionary.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/english-v1.0) (in Releases) | English -> English | Definitions written by AI for 466k words, and IPA |
+| [`english-chinese-wiktionary.zip`, `english-chinese-wordnet.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/english-v1.0) (in Releases) | English -> Chinese | Traditional and Simplified Chinese with pinyin |
 | `en-vi-dict.zip` | English -> Vietnamese | English-Vietnamese dictionary |
 | `jitendex.zip` | Japanese -> English | Jitendex Japanese-English dictionary |
 | `JMdict_english.zip` | Japanese -> English | JMdict Japanese-English dictionary |
@@ -228,7 +230,9 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 
 ### English Dictionaries
 
-- **English Dictionary (EN->EN)** combines Open English WordNet, MongoDB english-words-definitions, and ipa-dict data.
+- **English (WordNet)** uses Open English WordNet (CC BY 4.0) with pronunciation from ipa-dict (MIT); see [LICENSES/english.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/english.md).
+- **English Dictionary (EN->EN)** uses MongoDB english-words-definitions (Apache 2.0; the definitions were written by an AI model) with pronunciation from ipa-dict (MIT); see [LICENSES/english.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/english.md).
+- **English–Chinese (Wiktionary)** uses Chinese translations from Wiktionary, and **English–Chinese (WordNet)** uses Chinese Open Wordnet and WordNet 3.0. Both have pinyin from CC-CEDICT; see [LICENSES/english-chinese.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/english-chinese.md).
 - **English-Vietnamese Dictionary (EN->VI)** uses data from the Free Vietnamese Dictionary Project by Ho Ngoc Duc.
 - **Illustrated Medical Dictionary (EN)** uses definitions from MeSH 2027, courtesy of the U.S. National Library of Medicine, and pictures from Wikimedia Commons. Every picture keeps its own free licence; see [LICENSES/medical-en-illustrated.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/medical-en-illustrated.md).
 - **Medical Terms English–Traditional Chinese** uses open data from the National Academy for Educational Research, Taiwan; see [LICENSES/medical-en-zhtw.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/medical-en-zhtw.md).
