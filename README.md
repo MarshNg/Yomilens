@@ -163,6 +163,12 @@ The files are kept in [yomilens-dictionaries](https://github.com/MarshNg/yomilen
 | [`krdict-ko-vi.zip`, `krdict-ko-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/krdict-v1.0) (in Releases) | Korean -> Vietnamese, English | Korean learners' dictionary with examples and levels |
 | [`wiktionary-*-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, German, Spanish, Russian, Italian, Portuguese, Thai, Indonesian -> English | Wiktionary dictionaries |
 | [`wiktionary-fr-vi.zip`, `wiktionary-ru-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, Russian -> Vietnamese | Short entries from Vietnamese Wiktionary |
+| [`krdict-ko-fr.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/more-v1.0) (in Releases) | Korean -> French | Korean learners' dictionary with examples and levels |
+| [`wiktionary-zh-fr.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/more-v1.0) (in Releases) | Chinese -> French | French Wiktionary entries with pinyin |
+| [`wiktionary-vi-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/more-v1.0) (in Releases) | Vietnamese -> Vietnamese | Vietnamese Wiktionary with examples, synonyms, and origins |
+| [`vietnamese-fvdp.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/vietnamese-v1.0) (in Releases) | Vietnamese -> Vietnamese | Hồ Ngọc Đức's dictionary with examples, people, and places |
+| [`vietnamese-english-fvdp.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/vietnamese-v1.0) (in Releases) | Vietnamese -> English | Hồ Ngọc Đức's dictionary with examples |
+| [`vnedict-vi-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/vietnamese-v1.0) (in Releases) | Vietnamese -> English | VNEDICT, short modern English meanings |
 
 ### <a id="medicine-1"></a><img src="assets/cat/medicine.png" height="48" alt="" align="center"> Medicine
 
@@ -234,6 +240,8 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **English Dictionary (EN->EN)** uses MongoDB english-words-definitions (Apache 2.0; the definitions were written by an AI model) with pronunciation from ipa-dict (MIT); see [LICENSES/english.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/english.md).
 - **English–Chinese (Wiktionary)** uses Chinese translations from Wiktionary, and **English–Chinese (WordNet)** uses Chinese Open Wordnet and WordNet 3.0. Both have pinyin from CC-CEDICT; see [LICENSES/english-chinese.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/english-chinese.md).
 - **English-Vietnamese Dictionary (EN->VI)** uses data from the Free Vietnamese Dictionary Project by Ho Ngoc Duc (GPL v2); see [LICENSES/en-vi.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/en-vi.md).
+- **Từ điển tiếng Việt (Hồ Ngọc Đức)** and **Vietnamese–English Dictionary (Hồ Ngọc Đức)** use data from the Free Vietnamese Dictionary Project (GPL v2 or later); see [LICENSES/vietnamese.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/vietnamese.md).
+- **VNEDICT Vietnamese–English** is by [Paul Denisowski](http://www.denisowski.org/Vietnamese/vnedict_readme.htm), licensed under CC BY 3.0; see [LICENSES/vietnamese.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/vietnamese.md).
 - **Illustrated Medical Dictionary (EN)** uses definitions from MeSH 2027, courtesy of the U.S. National Library of Medicine, and pictures from Wikimedia Commons. Every picture keeps its own free licence; see [LICENSES/medical-en-illustrated.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/medical-en-illustrated.md).
 - **Medical Terms English–Traditional Chinese** uses open data from the National Academy for Educational Research, Taiwan; see [LICENSES/medical-en-zhtw.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/medical-en-zhtw.md).
 - **Từ điển y khoa tiếng Việt** uses Vietnamese Wikipedia (CC BY-SA 4.0), Wikidata, MeSH 2027 and Wikimedia Commons; see [LICENSES/medical-vi.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/medical-vi.md).
@@ -245,7 +253,7 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 
 ### Korean and Other Languages
 
-- **한국어기초사전 (Korean–Vietnamese, Korean–English)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/krdict.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/krdict.md).
+- **한국어기초사전 (Korean–Vietnamese, Korean–English, Korean–French)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/krdict.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/krdict.md).
 - **Wiktionary dictionaries** are by Wiktionary contributors, licensed under CC BY-SA 4.0, via Kaikki and wiktionary-to-yomitan; see [LICENSES/wiktionary.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/wiktionary.md).
 
 ### Tarot
