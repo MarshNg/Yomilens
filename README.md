@@ -164,6 +164,9 @@ The files are kept in [yomilens-dictionaries](https://github.com/MarshNg/yomilen
 | [`wiktionary-*-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | French, German, Spanish, Russian, Italian, Portuguese, Thai, Indonesian -> English | Wiktionary dictionaries |
 | [`wiktionary-fr-vi.zip`, `wiktionary-ru-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | French, Russian -> Vietnamese | Short entries from Vietnamese Wiktionary |
 | [`krdict-ko-fr.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/more-v1.0) (in Releases) | Korean -> French | Korean learners' dictionary with examples and levels |
+| [`krdict-ko-zh-cn.zip`, `krdict-ko-zh-tw.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/cjk-v1.0) (in Releases) | Korean -> Chinese (Simplified, Traditional) | Korean learners' dictionary with examples and levels |
+| [`ja-zh-wordnet-cn.zip`, `ja-zh-wordnet-tw.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/cjk-v1.0) (in Releases) | Japanese -> Chinese (Simplified, Traditional) | Chinese for each meaning, matched automatically through WordNet |
+| [`wiktionary-ja-zh-cn.zip`, `wiktionary-ja-zh-tw.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/cjk-v1.0) (in Releases) | Japanese -> Chinese (Simplified, Traditional) | Chinese Wiktionary entries, some with examples |
 | [`wiktionary-zh-fr.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/more-v1.0) (in Releases) | Chinese -> French | French Wiktionary entries with pinyin |
 | [`wiktionary-vi-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/more-v1.0) (in Releases) | Vietnamese -> Vietnamese | Vietnamese Wiktionary with examples, synonyms, and origins |
 | [`vietnamese-fvdp.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/vietnamese-v1.0) (in Releases) | Vietnamese -> Vietnamese | Hồ Ngọc Đức's dictionary with examples, people, and places |
@@ -240,6 +243,7 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 - **English (WordNet)** uses Open English WordNet (CC BY 4.0) with pronunciation from ipa-dict (MIT); see [LICENSES/english.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/english.md).
 - **English Dictionary (EN->EN)** uses MongoDB english-words-definitions (Apache 2.0; the definitions were written by an AI model) with pronunciation from ipa-dict (MIT); see [LICENSES/english.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/english.md).
 - **English–Chinese (Wiktionary)** uses Chinese translations from Wiktionary, and **English–Chinese (WordNet)** uses Chinese Open Wordnet and WordNet 3.0. Both have pinyin from CC-CEDICT; see [LICENSES/english-chinese.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/english-chinese.md).
+- **Japanese–Chinese (WordNet)** uses Japanese WordNet, Chinese Open Wordnet, CC-CEDICT and JMdict, and **Japanese–Chinese (Wiktionary)** uses Chinese Wiktionary; see [LICENSES/japanese-chinese.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/japanese-chinese.md).
 - **English-Vietnamese Dictionary (EN->VI)** uses data from the Free Vietnamese Dictionary Project by Ho Ngoc Duc (GPL v2); see [LICENSES/en-vi.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/en-vi.md).
 - **Từ điển tiếng Việt (Hồ Ngọc Đức)** and **Vietnamese–English Dictionary (Hồ Ngọc Đức)** use data from the Free Vietnamese Dictionary Project (GPL v2 or later); see [LICENSES/vietnamese.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/vietnamese.md).
 - **VNEDICT Vietnamese–English** is by [Paul Denisowski](http://www.denisowski.org/Vietnamese/vnedict_readme.htm), licensed under CC BY 3.0; see [LICENSES/vietnamese.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/vietnamese.md).
@@ -254,7 +258,7 @@ The upstream JPDB v2.2 package is publicly downloadable, but neither the package
 
 ### Korean and Other Languages
 
-- **한국어기초사전 (Korean–Vietnamese, Korean–English, Korean–French)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/krdict.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/krdict.md).
+- **한국어기초사전 (Korean–Vietnamese, Korean–English, Korean–French, Korean–Chinese)** is by the National Institute of Korean Language, licensed under CC BY-SA 2.0 KR; see [LICENSES/krdict.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/krdict.md).
 - **Wiktionary dictionaries** are by Wiktionary contributors, licensed under CC BY-SA 4.0, via Kaikki and wiktionary-to-yomitan; see [LICENSES/wiktionary.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/wiktionary.md).
 
 ### Tarot
