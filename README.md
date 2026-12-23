@@ -144,25 +144,25 @@ The files are kept in [yomilens-dictionaries](https://github.com/MarshNg/yomilen
 
 | File | Language | Description |
 |---|---|---|
-| `cedict-en.zip` | Chinese -> English | CC-CEDICT Chinese-English dictionary |
-| `cedict-fr.zip` | Chinese -> French | CFDICT Chinese-French dictionary |
-| `cedict-vi.zip` | Chinese -> Vietnamese | CVDICT Chinese-Vietnamese dictionary |
-| `HanViet.Final.zip` | Chinese -> Vietnamese | Han-Viet dictionary package |
+| [`cedict-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | Chinese -> English | CC-CEDICT Chinese-English dictionary |
+| [`cedict-fr.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | Chinese -> French | CFDICT Chinese-French dictionary |
+| [`cedict-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | Chinese -> Vietnamese | CVDICT Chinese-Vietnamese dictionary |
+| [`HanViet.Final.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | Chinese -> Vietnamese | Han-Viet dictionary package |
 | [`moe-concised.zip`, `moe-revised.zip`, `moe-idioms.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/moe-v1.0) (in Releases) | Chinese -> Chinese | Dictionaries of the Ministry of Education, Taiwan |
 | [`english-wordnet.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/english-v1.3) (in Releases) | English -> English | WordNet meanings, examples, synonyms, and IPA |
 | [`english-dictionary.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/english-v1.3) (in Releases) | English -> English | Definitions written by AI for 466k words, and IPA |
 | [`english-chinese-wiktionary.zip`, `english-chinese-wordnet.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/english-v1.3) (in Releases) | English -> Chinese | Traditional and Simplified Chinese with pinyin |
 | [`english-vietnamese.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/en-vi-v1.0) (in Releases) | English -> Vietnamese | Vietnamese meanings, IPA, examples, and idioms |
 | `jitendex.zip` | Japanese -> English | Jitendex Japanese-English dictionary |
-| `JMdict_english.zip` | Japanese -> English | JMdict Japanese-English dictionary |
+| [`JMdict_english.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | Japanese -> English | JMdict Japanese-English dictionary |
 | `JMnedict.zip` | Japanese names | JMnedict proper-name dictionary |
 | `KANJIDIC_english.zip` | Japanese kanji | KANJIDIC kanji readings and English meanings |
 | `KANJIDIC_french.zip` | Japanese kanji | KANJIDIC kanji readings and French meanings |
 | `KANJIDIC_vietnamese.zip` | Japanese kanji | Hán-Việt readings and Vietnamese meanings from KanjiDictVN |
 | `kanjium_pitch_accents.zip` | Japanese pitch accent | Kanjium pitch accent metadata for Japanese terms |
-| [`krdict-ko-vi.zip`, `krdict-ko-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/krdict-v1.0) (in Releases) | Korean -> Vietnamese, English | Korean learners' dictionary with examples and levels |
-| [`wiktionary-*-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, German, Spanish, Russian, Italian, Portuguese, Thai, Indonesian -> English | Wiktionary dictionaries |
-| [`wiktionary-fr-vi.zip`, `wiktionary-ru-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/wiktionary-v1.0) (in Releases) | French, Russian -> Vietnamese | Short entries from Vietnamese Wiktionary |
+| [`krdict-ko-vi.zip`, `krdict-ko-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | Korean -> Vietnamese, English | Korean learners' dictionary with examples and levels |
+| [`wiktionary-*-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | French, German, Spanish, Russian, Italian, Portuguese, Thai, Indonesian -> English | Wiktionary dictionaries |
+| [`wiktionary-fr-vi.zip`, `wiktionary-ru-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | French, Russian -> Vietnamese | Short entries from Vietnamese Wiktionary |
 | [`krdict-ko-fr.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/more-v1.0) (in Releases) | Korean -> French | Korean learners' dictionary with examples and levels |
 | [`wiktionary-zh-fr.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/more-v1.0) (in Releases) | Chinese -> French | French Wiktionary entries with pinyin |
 | [`wiktionary-vi-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/more-v1.0) (in Releases) | Vietnamese -> Vietnamese | Vietnamese Wiktionary with examples, synonyms, and origins |
@@ -180,7 +180,7 @@ The files are kept in [yomilens-dictionaries](https://github.com/MarshNg/yomilen
 | [`medical-vi.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.1) (in Releases) | Vietnamese, English -> Vietnamese | Vietnamese medical dictionary with pictures |
 | [`medical-en-zhtw.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.1) (in Releases) | English <-> Traditional Chinese | Official Taiwanese medical, anatomy and pharmacy terms |
 | [`icd10-zhtw-en.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Traditional Chinese <-> English | Official Taiwanese ICD-10-CM disease names |
-| [`tfda-medicines.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/medical-v1.2) (in Releases) | Chinese, English -> Chinese | Medicines licensed in Taiwan |
+| [`tfda-medicines.zip`](https://github.com/MarshNg/yomilens-dictionaries/releases/tag/layout-v1.0) (in Releases) | Chinese, English -> Chinese | Medicines licensed in Taiwan |
 
 ### <a id="tarot"></a><img src="assets/cat/tarot.png" height="48" alt="" align="center"> Tarot
 
@@ -220,6 +220,7 @@ These packages are built from open dictionary projects and community-maintained 
 - **CC-CEDICT Chinese-English**: CC-CEDICT / MDBG contributors, licensed under CC BY-SA 4.0.
 - **CFDICT Chinese-French**: CFDICT / Chine Informations, licensed under CC BY-SA 3.0.
 - **CVDICT Chinese-Vietnamese**: CVDICT / Phong Phan, licensed under CC BY-SA 4.0.
+- 18 dictionaries, JMdict and CC-CEDICT among them, have layout and text repairs made for YomiLens; see [LICENSES/layout-changes.md](https://github.com/MarshNg/yomilens-dictionaries/blob/main/LICENSES/layout-changes.md).
 - Chinese EN/VI/FR source data was prepared from the LingLook dictionary data project.
 
 ### Japanese Dictionaries
