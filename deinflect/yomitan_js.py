@@ -117,7 +117,8 @@ def grammar_rules(lang):
 
 
 def _strip_combining(s):
-    return "".join(ch for ch in unicodedata.normalize("NFD", s) if unicodedata.category(ch) != "Mn").normalize("NFC")
+    bare = "".join(ch for ch in unicodedata.normalize("NFD", s) if unicodedata.category(ch) != "Mn")
+    return unicodedata.normalize("NFC", bare)
 
 
 _HIRAGANA_TO_KATAKANA = str.maketrans(
