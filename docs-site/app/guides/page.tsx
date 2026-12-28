@@ -1,17 +1,19 @@
-import Link from "next/link";
-import { guides } from "../guides-data";
-import FeatureIcon from "./feature-icon";
+import Cat from "../cat";
+import GuideGroups from "../guide-groups";
 
-export const metadata = { title: "Feature guides | YomiLens" };
+export const metadata = { title: "Guides | YomiLens" };
 
 export default function Guides() {
-  return <>
-    <h1>Feature guides</h1>
-    <div className="feature-tiles">
-      {guides.map(({ id, title }, index) => <Link className={`feature-tile tone-${index % 4}`} href={`/guides/${id}/`} key={id}>
-        <span className="feature-icon"><FeatureIcon id={id} /></span>
-        <h2>{title}</h2>
-      </Link>)}
+  return (
+    <div className="page">
+      <header className="page-head">
+        <div>
+          <h1>Guides</h1>
+          <p>Each guide is a short recording and three steps.</p>
+        </div>
+        <Cat mood="reading" />
+      </header>
+      <GuideGroups />
     </div>
-  </>;
+  );
 }
