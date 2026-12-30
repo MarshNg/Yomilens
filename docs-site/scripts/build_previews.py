@@ -82,6 +82,7 @@ WORDS = {
     "old-astrology-en": _words("ascendant,retrograde,combust,trine,horoscope,conjunction,zodiac,Saturn"),
     "star-lore-en": _words("Sirius,Orion,Pleiades,Algol,Vega,Polaris,Aldebaran,Andromeda"),
     "kaiyuan-zhanjing-zh": _words("彗星,日蝕,月蝕,熒惑,歲星,北斗,織女,流星"),
+    "bible-people-en-vi": _words("Moses,David,Ruth,Solomon,Goliath,Peter,Mary Magdalene,Phi-e-rơ"),
     "encyclopaedia-of-occultism-en": _words("witchcraft,kabala,John Dee,Abraxas,Paracelsus,Cagliostro,pentagram,grimoire"),
     "ten-thousand-dreams-en": _words("snakes,teeth,water,flying,cat,fire,wedding,ghost"),
     "palmistry-cheiro-en": _words("line of life,line of head,line of heart,line of destiny,thumb,mount of Venus,square hand,girdle of Venus"),
