@@ -1,0 +1,38 @@
+{
+ "entries": [
+  {
+   "word": "duyên",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>duyên</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>VNEDICT Vietnamese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"vn\" class=\"yomi-vn\"><div data-sc-content=\"vn-one\" class=\"yomi-vn-one\">charm, grace</div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "nhớ",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>nhớ</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>VNEDICT Vietnamese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"vn\" class=\"yomi-vn\"><div data-sc-content=\"vn-one\" class=\"yomi-vn-one\">to remember, recall, miss</div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "quê hương",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>quê hương</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>VNEDICT Vietnamese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"vn\" class=\"yomi-vn\"><div data-sc-content=\"vn-one\" class=\"yomi-vn-one\">homeland, native land, fatherland, motherland</div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "dịu dàng",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>dịu dàng</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>VNEDICT Vietnamese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"vn\" class=\"yomi-vn\"><div data-sc-content=\"vn-one\" class=\"yomi-vn-one\">gentle, soothing, graceful</div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "cà phê",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>cà phê</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>VNEDICT Vietnamese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"vn\" class=\"yomi-vn\"><div data-sc-content=\"vn-one\" class=\"yomi-vn-one\">coffee</div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "mưa",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>mưa</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>VNEDICT Vietnamese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"vn\" class=\"yomi-vn\"><ol data-sc-content=\"vn-list\" class=\"yomi-vn-list\"><li>to rain</li><li>rainy</li></ol></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "bạn bè",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>bạn bè</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>VNEDICT Vietnamese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"vn\" class=\"yomi-vn\"><div data-sc-content=\"vn-one\" class=\"yomi-vn-one\">friends (collectively), friendship</div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "dũng cảm",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>dũng cảm</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>VNEDICT Vietnamese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"vn\" class=\"yomi-vn\"><div data-sc-content=\"vn-one\" class=\"yomi-vn-one\">brave, courageous, bold, fearless</div></div></div></div></div></div></div></div></div>"
+  }
+ ],
+ "css": "[data-sc-content=\"vn\"]{font-size:1.1em;line-height:1.45}\n[data-sc-content=\"vn-list\"]{margin:0;padding-left:1.4em}\n[data-sc-content=\"vn-list\"] li{margin:0 0 .3em}\n",
+ "credit": "VNEDICT by Paul Denisowski (http://www.denisowski.org/Vietnamese/vnedict_readme.htm), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Converted to the Yomitan format; meanings numbered."
+}

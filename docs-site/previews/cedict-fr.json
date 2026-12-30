@@ -1,0 +1,38 @@
+{
+ "entries": [
+  {
+   "word": "緣分",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>緣分</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CFDICT Chinese–French</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-2\">yuán</span> <span class=\"tone tone-4\">fèn</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· affinité prédestinée<br>· destin (amoureux)</div></div></div></div></div></div>"
+  },
+  {
+   "word": "熱鬧",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>熱鬧</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CFDICT Chinese–French</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-4\">rè</span> <span class=\"tone tone-5\">nao</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· animé<br>· en pleine effervescence</div></div></div></div></div></div>"
+  },
+  {
+   "word": "麻煩",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>麻煩</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CFDICT Chinese–French</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-2\">má</span> <span class=\"tone tone-5\">fan</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· ennuyeux<br>· gênant<br>· déranger<br>· ennui<br>· peine</div></div></div></div></div></div>"
+  },
+  {
+   "word": "朋友",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>朋友</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CFDICT Chinese–French</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-2\">péng</span> <span class=\"tone tone-5\">you</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· ami<br>· copain</div></div></div></div></div></div>"
+  },
+  {
+   "word": "回憶",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>回憶</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CFDICT Chinese–French</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-2\">huí</span> <span class=\"tone tone-4\">yì</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· se souvenir de<br>· évoquer<br>· se remémorer<br>· souvenir</div></div></div></div></div></div>"
+  },
+  {
+   "word": "溫柔",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>溫柔</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CFDICT Chinese–French</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-1\">wēn</span> <span class=\"tone tone-2\">róu</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· doux<br>· tendre<br>· gentil</div></div></div></div></div></div>"
+  },
+  {
+   "word": "努力",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>努力</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CFDICT Chinese–French</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-3\">nǔ</span> <span class=\"tone tone-4\">lì</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· faire des efforts<br>· s'efforcer (de)<br>· travailler dur<br>· s'évertuer<br>· s'appliquer (à)</div></div></div></div></div></div>"
+  },
+  {
+   "word": "故事",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>故事</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CFDICT Chinese–French</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-4\">gù</span> <span class=\"tone tone-4\">shì</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span></div>vieille pratique</div></div></div></div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CFDICT Chinese–French</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-4\">gù</span> <span class=\"tone tone-5\">shi</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span></div>· histoire<br>· récit<br>· anecdote<br>· légende<br>· intrigue</div></div></div></div></div></div>"
+  }
+ ],
+ "css": "",
+ "credit": "CC BY-SA 4.0\nChanged for YomiLens (2026-12-23): Broken accents repaired."
+}

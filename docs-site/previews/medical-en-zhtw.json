@@ -1,0 +1,38 @@
+{
+ "entries": [
+  {
+   "word": "肺炎",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>肺炎</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Medical Terms English–Traditional Chinese (NAER)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"nt\" class=\"yomi-nt\"><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-en\" class=\"yomi-nt-en\"><a href=\"?q=pneumonia&amp;wildcards=off\">pneumonia</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">醫學・藥學</span></div><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-en\" class=\"yomi-nt-en\"><a href=\"?q=pneumonitis&amp;wildcards=off\">pneumonitis</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">醫學</span></div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "asthma",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>asthma</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Medical Terms English–Traditional Chinese (NAER)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"nt\" class=\"yomi-nt\"><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-zh\" class=\"yomi-nt-zh\"><a href=\"?q=氣喘&amp;wildcards=off\">氣喘</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">醫學・藥學</span></div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "高血壓",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>高血壓</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Medical Terms English–Traditional Chinese (NAER)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"nt\" class=\"yomi-nt\"><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-en\" class=\"yomi-nt-en\"><a href=\"?q=hypertension&amp;wildcards=off\">hypertension</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">醫學・藥學</span></div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "diaphragm",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>diaphragm</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Medical Terms English–Traditional Chinese (NAER)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"nt\" class=\"yomi-nt\"><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-zh\" class=\"yomi-nt-zh\"><a href=\"?q=橫膈膜&amp;wildcards=off\">橫膈膜</a>；<a href=\"?q=遮光板&amp;wildcards=off\">遮光板</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">醫學</span></div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "氣喘",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>氣喘</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Medical Terms English–Traditional Chinese (NAER)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"nt\" class=\"yomi-nt\"><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-en\" class=\"yomi-nt-en\"><a href=\"?q=asthma&amp;wildcards=off\">asthma</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">醫學・藥學</span></div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "tachycardia",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>tachycardia</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Medical Terms English–Traditional Chinese (NAER)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"nt\" class=\"yomi-nt\"><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-zh\" class=\"yomi-nt-zh\"><a href=\"?q=心搏快速&amp;wildcards=off\">心搏快速</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">醫學</span></div><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-zh\" class=\"yomi-nt-zh\"><a href=\"?q=心跳過速&amp;wildcards=off\">心跳過速</a>；<a href=\"?q=心搏過速&amp;wildcards=off\">心搏過速</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">藥學</span></div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "psoriasis",
+   "html": "<div class='term'><div class='term-title-row'><div class='t en-term'>psoriasis</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Medical Terms English–Traditional Chinese (NAER)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"nt\" class=\"yomi-nt\"><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-zh\" class=\"yomi-nt-zh\"><a href=\"?q=乾癬&amp;wildcards=off\">乾癬</a>；<a href=\"?q=牛皮癬&amp;wildcards=off\">牛皮癬</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">藥學</span></div></div></div></div></div></div></div></div></div>"
+  },
+  {
+   "word": "貧血",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>貧血</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Medical Terms English–Traditional Chinese (NAER)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"nt\" class=\"yomi-nt\"><div data-sc-content=\"nt-row\" class=\"yomi-nt-row\"><span data-sc-content=\"nt-en\" class=\"yomi-nt-en\"><a href=\"?q=anemia&amp;wildcards=off\">anemia</a></span><span data-sc-content=\"nt-src\" class=\"yomi-nt-src\">醫學・藥學</span></div></div></div></div></div></div></div></div></div>"
+  }
+ ],
+ "css": "[data-sc-content=\"nt\"] a{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}\n[data-sc-content=\"nt-row\"]{margin:3px 0 6px}\n[data-sc-content=\"nt-zh\"]{font-size:1.15em}\n[data-sc-content=\"nt-src\"]{font-size:11px;opacity:.7;margin-left:8px;border:1px solid;border-radius:8px;padding:0 6px;white-space:nowrap}\n[data-sc-content=\"nt-full\"]{font-size:.85em;opacity:.8}\n",
+ "credit": "資料來源：國家教育研究院「醫學學術名詞」「人體解剖學學術名詞」「藥學學術名詞」，政府資料開放授權條款－第1版 (Open Government Data License, version 1.0, https://data.gov.tw/license). Source: National Academy for Educational Research (NAER), Taiwan, https://terms.naer.edu.tw/ . Data files of 2026-08-12."
+}

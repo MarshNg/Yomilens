@@ -1,0 +1,57 @@
+name: Update dictionary previews
+
+# Makes the website pages of dictionaries that were added or changed in the download list.
+# Only those are downloaded, because each download adds one to the public count.
+on:
+  schedule:
+    - cron: "47 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: dictionary-previews
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Make the previews
+        id: make
+        working-directory: docs-site
+        # One broken dictionary must not hold back the others.
+        run: python scripts/build_previews.py
+        continue-on-error: true
+
+      - name: Save and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add docs-site/previews docs-site/public/dict-previews
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update dictionary previews"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # A push made by a workflow does not start other workflows.
+          gh workflow run pages.yml --ref main
+
+      - name: Report dictionaries that failed
+        if: steps.make.outcome == 'failure'
+        run: exit 1

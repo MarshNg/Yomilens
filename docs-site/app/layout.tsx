@@ -53,7 +53,7 @@ export default function RootLayout({
             </p>
             <p className="footer-links">
               <a href={links.ankiweb}>AnkiWeb</a>
-              <a href={links.dictionaries}>Dictionaries</a>
+              <Link href="/dictionaries/">Dictionaries</Link>
               <a href={links.github}>GitHub</a>
               <a href={links.issues}>Report a problem</a>
             </p>

@@ -1,0 +1,38 @@
+{
+ "entries": [
+  {
+   "word": "愛",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>愛</div><div class='kanji-main'><div class='kanji-meaning'>yêu, thích, quý; hay, thường xuyên</div><div class='kanji-row'><span class='kanji-label'>On:</span> ái</div><div class='kanji-meta'></div><div class='kanji-src'>KANJIDIC Vietnamese (Hán–Việt)</div></div></div></div>"
+  },
+  {
+   "word": "夢",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>夢</div><div class='kanji-main'><div class='kanji-meaning'>mơ, mộng, chiêm bao; mơ tưởng, ao ước; họ Mộng</div><div class='kanji-row'><span class='kanji-label'>On:</span> mông mộng</div><div class='kanji-meta'></div><div class='kanji-src'>KANJIDIC Vietnamese (Hán–Việt)</div></div></div></div>"
+  },
+  {
+   "word": "桜",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>桜</div><div class='kanji-main'><div class='kanji-meaning'></div><div class='kanji-row'><span class='kanji-label'>On:</span> anh</div><div class='kanji-meta'></div><div class='kanji-src'>KANJIDIC Vietnamese (Hán–Việt)</div></div></div></div>"
+  },
+  {
+   "word": "雨",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>雨</div><div class='kanji-main'><div class='kanji-meaning'>mưa</div><div class='kanji-row'><span class='kanji-label'>On:</span> vú vũ vụ</div><div class='kanji-meta'></div><div class='kanji-src'>KANJIDIC Vietnamese (Hán–Việt)</div></div></div></div>"
+  },
+  {
+   "word": "道",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>道</div><div class='kanji-main'><div class='kanji-meaning'>đường, tia; đạo; nói</div><div class='kanji-row'><span class='kanji-label'>On:</span> đáo đạo</div><div class='kanji-meta'></div><div class='kanji-src'>KANJIDIC Vietnamese (Hán–Việt)</div></div></div></div>"
+  },
+  {
+   "word": "食",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>食</div><div class='kanji-main'><div class='kanji-meaning'>ăn; đồ ăn; lộc</div><div class='kanji-row'><span class='kanji-label'>On:</span> thực tự</div><div class='kanji-meta'></div><div class='kanji-src'>KANJIDIC Vietnamese (Hán–Việt)</div></div></div></div>"
+  },
+  {
+   "word": "心",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>心</div><div class='kanji-main'><div class='kanji-meaning'>lòng; tim</div><div class='kanji-row'><span class='kanji-label'>On:</span> tâm</div><div class='kanji-meta'></div><div class='kanji-src'>KANJIDIC Vietnamese (Hán–Việt)</div></div></div></div>"
+  },
+  {
+   "word": "海",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>海</div><div class='kanji-main'><div class='kanji-meaning'>biển</div><div class='kanji-row'><span class='kanji-label'>On:</span> hải</div><div class='kanji-meta'></div><div class='kanji-src'>KANJIDIC Vietnamese (Hán–Việt)</div></div></div></div>"
+  }
+ ],
+ "css": "",
+ "credit": "Tổng hợp dựa trên mục từ của KANJIDIC (English) kết hợp với cách đọc và giải nghĩa tiếng Việt từ https://hvdic.thivien.net"
+}

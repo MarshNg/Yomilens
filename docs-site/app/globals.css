@@ -184,6 +184,7 @@ pre code { padding: 0; background: none; }
 .guide-list li a[aria-current] { border-color: var(--red); background: var(--soft); font-weight: 600; }
 
 .back { display: none; align-items: center; gap: 6px; margin-bottom: 18px; }
+.back.shown { display: inline-flex; }
 .summary { margin-top: 10px; font-size: 1.15rem; }
 
 .clip { margin: 28px 0; }
@@ -217,6 +218,51 @@ pre code { padding: 0; background: none; }
 main .pager a { display: flex; align-items: center; gap: 8px; font-weight: 600; text-decoration: none; }
 .pager .next { margin-left: auto; text-align: right; }
 
+/* Dictionaries */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 6px 15px; border: 2px solid transparent; border-radius: 999px; background: var(--soft); font-weight: 500; cursor: pointer; }
+.chip:hover { border-color: var(--red); }
+.chip[aria-pressed="true"] { background: var(--button); color: var(--button-fg); }
+
+.dict-filters { margin-top: 28px; }
+.dict-fields { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 18px; }
+.dict-fields label { display: flex; align-items: center; gap: 10px; font-weight: 500; }
+.dict-fields :is(select, input) {
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--fg);
+  font-weight: 400;
+}
+.dict-fields p { color: var(--muted); }
+
+.dict-group { margin-top: 44px; }
+.dict-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; margin-top: 16px; }
+.dict-card { display: flex; justify-content: space-between; gap: 16px; padding: 18px 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.dict-card > div { min-width: 0; }
+.dict-card:hover { border-color: var(--red); }
+.dict-card:hover h3 { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.dict-card h3 { margin-top: 4px; font-size: 1.12rem; overflow-wrap: anywhere; }
+.dict-card img { flex: none; width: 84px; height: 84px; border-radius: 10px; background: #fff; object-fit: cover; }
+.dict-pair { color: var(--muted); font-size: 0.94rem; font-weight: 500; }
+.dict-pair span { margin-left: 8px; padding: 2px 9px; border-radius: 7px; background: var(--soft); color: var(--fg); font-size: 0.86rem; }
+.dict-about { margin-top: 6px; color: var(--muted); font-size: 0.94rem; line-height: 1.45; }
+.dict-words { margin-top: 10px; font-weight: 500; }
+.dict-none { margin-top: 40px; }
+
+.dict-page { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 36px 56px; }
+.dict-page > header { grid-column: 1 / -1; }
+.dict-page h1 { overflow-wrap: anywhere; }
+.dict-page header .dict-pair { margin-top: 12px; font-size: 1.05rem; }
+.dict-page h2 { font-size: 1.3rem; }
+.dict-side p { margin-top: 10px; }
+.dict-side h2:not(:first-child) { margin-top: 32px; }
+.dict-side .dict-credit { color: var(--muted); font-size: 0.88rem; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+.preview { margin-top: 14px; }
+.preview-popup { min-height: 320px; margin-top: 16px; border: 1px solid var(--border); border-top: 10px solid #ffb52e; border-radius: 14px; background: var(--bg); overflow: hidden; }
+
 .site-footer { background: var(--soft); }
 .site-footer > div { max-width: 1160px; margin: auto; padding: 32px 24px 40px; font-size: 0.94rem; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 14px; }
@@ -224,6 +270,7 @@ main .pager a { display: flex; align-items: center; gap: 8px; font-weight: 600; 
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; gap: 28px; }
   .guide-layout { display: block; }
+  .dict-page { grid-template-columns: minmax(0, 1fr); }
   .guide-list { display: none; }
   .back { display: inline-flex; }
 }
@@ -234,8 +281,9 @@ main .pager a { display: flex; align-items: center; gap: 8px; font-weight: 600; 
   .site-bar-inner { gap: 12px; height: 58px; padding: 0 14px; }
   .brand { font-size: 0; }
   .brand img { width: 34px; height: 34px; }
-  .site-bar nav a { padding: 9px 15px; }
-  .get { font-size: 0.92rem; }
+  .site-bar nav { gap: 4px; }
+  .site-bar nav a { padding: 9px 10px; font-size: 0.92rem; }
+  .get { display: none; }
   .cat { width: 88px; height: 88px; }
   .hero-clip { padding-top: 66px; }
   .problems dl { grid-template-columns: 1fr; gap: 20px; }

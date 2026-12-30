@@ -1,0 +1,38 @@
+{
+ "entries": [
+  {
+   "word": "緣分",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>緣分</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CC-CEDICT Chinese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-2\">yuán</span> <span class=\"tone tone-4\">fèn</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· fate or chance that brings people together<br>· predestined affinity or relationship<br>· (Budd.) destiny</div></div></div></div></div></div>"
+  },
+  {
+   "word": "熱鬧",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>熱鬧</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CC-CEDICT Chinese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-4\">rè</span> <span class=\"tone tone-5\">nao</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· bustling with noise and excitement<br>· lively</div></div></div></div></div></div>"
+  },
+  {
+   "word": "麻煩",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>麻煩</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CC-CEDICT Chinese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-2\">má</span> <span class=\"tone tone-5\">fan</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· trouble; inconvenience<br>· inconvenient; troublesome; annoying<br>· to bother sb; to put sb to trouble</div></div></div></div></div></div>"
+  },
+  {
+   "word": "朋友",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>朋友</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CC-CEDICT Chinese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-2\">péng</span> <span class=\"tone tone-5\">you</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· friend<br>· CL: 個|个[gè], 位[wèi]</div></div></div></div></div></div>"
+  },
+  {
+   "word": "回憶",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>回憶</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CC-CEDICT Chinese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-2\">huí</span> <span class=\"tone tone-4\">yì</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· to recall<br>· memories<br>· CL: 個|个[gè]</div></div></div></div></div></div>"
+  },
+  {
+   "word": "溫柔",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>溫柔</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CC-CEDICT Chinese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-1\">wēn</span> <span class=\"tone tone-2\">róu</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>gentle and soft; tender; sweet (commonly used to describe a girl or woman)</div></div></div></div></div></div>"
+  },
+  {
+   "word": "努力",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>努力</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CC-CEDICT Chinese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-3\">nǔ</span> <span class=\"tone tone-4\">lì</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'>· to make an effort; to try hard; to strive<br>· hard-working; conscientious</div></div></div></div></div></div>"
+  },
+  {
+   "word": "故事",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>故事</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CC-CEDICT Chinese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-4\">gù</span> <span class=\"tone tone-4\">shì</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span></div>old practice</div></div></div></div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>CC-CEDICT Chinese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'><span class=\"pinyin\"><span class=\"tone tone-4\">gù</span> <span class=\"tone tone-5\">shi</span></span></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span></div>narrative; story; tale</div></div></div></div></div></div>"
+  }
+ ],
+ "css": "",
+ "credit": "CC BY-SA 4.0\nChanged for YomiLens (2026-12-23): Numbered pinyin inside the definitions changed to tone marks."
+}

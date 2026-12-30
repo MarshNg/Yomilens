@@ -1,0 +1,2600 @@
+[
+ {
+  "id": "hanviet-final",
+  "title": "HanViet Final (Hán–Việt)",
+  "description": "Comprehensive Chinese–Vietnamese dictionary",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/HanViet.Final.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "愛",
+   "心",
+   "道",
+   "夢",
+   "花",
+   "月",
+   "人",
+   "學"
+  ],
+  "picture": null,
+  "updated": "2026-12-26T16:36:41Z"
+ },
+ {
+  "id": "en-wordnet",
+  "title": "English (WordNet)",
+  "description": "152k words with meanings, example sentences, synonyms and IPA — Open English WordNet (CC BY 4.0)",
+  "size": 12,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.3/english-wordnet.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "wisdom",
+   "thunder"
+  ],
+  "picture": null,
+  "updated": "2026-12-22T17:55:54Z"
+ },
+ {
+  "id": "en-en-dict",
+  "title": "English Dictionary (EN→EN)",
+  "description": "466k words, including rare ones, with IPA. Short definitions written by AI — MongoDB english-words-definitions (Apache 2.0)",
+  "size": 25,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.3/english-dictionary.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "wisdom",
+   "thunder"
+  ],
+  "picture": null,
+  "updated": "2026-12-22T17:56:01Z"
+ },
+ {
+  "id": "en-vi-dict",
+  "title": "English–Vietnamese Dictionary (EN→VI)",
+  "description": "103k words with IPA, examples and 9,700 idioms — Free Vietnamese Dictionary Project, Hồ Ngọc Đức (GPL v2)",
+  "size": 6,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/en-vi-v1.0/english-vietnamese.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "wisdom",
+   "thunder"
+  ],
+  "picture": null,
+  "updated": "2026-12-22T18:10:04Z"
+ },
+ {
+  "id": "en-zh-dict",
+  "title": "English–Chinese (Wiktionary)",
+  "description": "50k words with Traditional and Simplified Chinese meanings and pinyin — Wiktionary, CC-CEDICT (CC BY-SA 4.0)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.3/english-chinese-wiktionary.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "wisdom",
+   "thunder"
+  ],
+  "picture": null,
+  "updated": "2026-12-22T17:56:55Z"
+ },
+ {
+  "id": "en-zh-wordnet",
+  "title": "English–Chinese (WordNet)",
+  "description": "62k words, with Traditional and Simplified Chinese for each WordNet meaning, and pinyin — Chinese Open Wordnet, CC-CEDICT (CC BY-SA 4.0)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/english-v1.3/english-chinese-wordnet.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "thunder",
+   "gather"
+  ],
+  "picture": null,
+  "updated": "2026-12-22T17:56:55Z"
+ },
+ {
+  "id": "ecdict-en-zh-cn",
+  "title": "英汉词典 · 简体 (ECDICT)",
+  "description": "728k English words and technical terms with Simplified Chinese meanings, pronunciation and exam labels (CET, TOEFL, IELTS, GRE) — ECDICT (MIT)",
+  "size": 19,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/english-chinese-ecdict-cn.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "wisdom",
+   "thunder"
+  ],
+  "picture": null,
+  "updated": "2026-12-28T09:48:28Z"
+ },
+ {
+  "id": "ecdict-en-zh-tw",
+  "title": "英漢詞典 · 繁體 (ECDICT)",
+  "description": "728k English words and technical terms with Traditional Chinese meanings, pronunciation and exam labels (CET, TOEFL, IELTS, GRE) — ECDICT (MIT)",
+  "size": 19,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/english-chinese-ecdict-tw.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "wisdom",
+   "thunder"
+  ],
+  "picture": null,
+  "updated": "2026-12-28T09:48:28Z"
+ },
+ {
+  "id": "wikdict-en-es",
+  "title": "English–Spanish (WikDict)",
+  "description": "84k English words and phrases with Spanish translations for each meaning — WikDict, from Wiktionary (CC BY-SA 4.0)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/english-spanish.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "es"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "wisdom",
+   "thunder"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:29:40Z"
+ },
+ {
+  "id": "ejdict-en-ja",
+  "title": "英和辞典 (EJDict)",
+  "description": "47k English words with Japanese meanings, pronunciation and part of speech — ejdict-hand (public domain)",
+  "size": 3,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/english-japanese.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "ja"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "wisdom",
+   "thunder"
+  ],
+  "picture": null,
+  "updated": "2026-12-28T09:33:05Z"
+ },
+ {
+  "id": "nikl-en-ko",
+  "title": "영한사전 (국립국어원)",
+  "description": "224k English words and terms with Korean equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+  "size": 20,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/english-korean.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "ko"
+  ],
+  "kind": "",
+  "words": [
+   "whisper",
+   "dream",
+   "curious",
+   "wander",
+   "promise",
+   "gentle",
+   "wisdom",
+   "thunder"
+  ],
+  "picture": null,
+  "updated": "2026-12-28T09:33:05Z"
+ },
+ {
+  "id": "astronomy-en",
+  "title": "Astronomy (EN)",
+  "description": "327 astronomy words with 65 diagrams, from the OpenStax textbook Astronomy by Fraknoi, Morrison and Wolff, 2016 (CC BY 4.0)",
+  "size": 2,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/astronomy-en.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "black hole",
+   "solar eclipse",
+   "Milky Way Galaxy",
+   "phases of the Moon",
+   "meteor shower",
+   "Oort cloud",
+   "white dwarf",
+   "parallax"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "physical-geology-en",
+  "title": "Physical Geology (EN)",
+  "description": "590 geology words with 129 photos and diagrams, from Physical Geology by Steven Earle, BCcampus, 2019 (CC BY 4.0)",
+  "size": 11,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/physical-geology-en.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "tsunami",
+   "subduction zone",
+   "karst",
+   "syncline",
+   "barrier reef",
+   "rock cycle",
+   "lahar",
+   "gabbro"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "botanical-morphology-en",
+  "title": "Botanical Morphology (EN)",
+  "description": "1,766 words for the parts and shapes of plants, with drawings, from Asa Gray (1887), and some Vietnamese names. Historical",
+  "size": 2,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/botanical-morphology-en.zip",
+  "group": "en",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "raceme",
+   "pedicel",
+   "kidney shaped",
+   "cotyledons",
+   "rhizoma",
+   "bulb",
+   "hastate",
+   "calyptra"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "medical-en-illustrated",
+  "title": "Illustrated Medical Dictionary (EN)",
+  "description": "27k medical terms, 11,800 pictures — MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
+  "size": 112,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.5/medical-en-illustrated.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "Pictures",
+  "words": [
+   "heart",
+   "migraine",
+   "pneumonia",
+   "cerebellum",
+   "malaria",
+   "femur",
+   "asthma",
+   "stomach"
+  ],
+  "picture": "1.webp",
+  "updated": "2026-12-25T14:38:00Z"
+ },
+ {
+  "id": "anatomy-3d",
+  "title": "3D Anatomy (EN)",
+  "description": "1,400 bones, muscles, vessels, brain parts and organs, each with a 3D picture — BodyParts3D, © DBCLS (CC BY 4.0). Definitions for about a third. Not medical advice",
+  "size": 29,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.7/anatomy-3d.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "heart",
+   "skull",
+   "hippocampus",
+   "femur",
+   "liver",
+   "scapula",
+   "cerebellum",
+   "aorta"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "gray-1918-en",
+  "title": "Gray's Anatomy 1918 (EN)",
+  "description": "About 2,270 body structures explained in the words and engravings of the 1918 book, also found by many of today's names. Historical: some names and facts have changed. Not medical advice",
+  "size": 49,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.8/gray-1918-en.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "heart",
+   "skull",
+   "scapula",
+   "femur",
+   "clavicle",
+   "patella",
+   "trachea",
+   "hippocampus"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "skin-1909-en",
+  "title": "Skin Diseases 1909 (EN)",
+  "description": "203 skin diseases and rash words from a 1909 book, with 80 black and white pictures of real skin diseases, also found by many everyday names. Historical, treatments left out. Not medical advice",
+  "size": 7,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.9/skin-1909-en.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "ringworm",
+   "shingles",
+   "freckles",
+   "acne",
+   "scabies",
+   "impetigo",
+   "chloasma",
+   "psoriasis"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "cdc-infection-pictures-en",
+  "title": "CDC Infection Pictures (EN)",
+  "description": "691 bacteria, viruses, parasites and infections with 1,067 pictures. Some show real illness. Not medical advice — CDC Public Health Image Library (public domain), definitions from MeSH 2027, NLM",
+  "size": 39,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.10/cdc-infection-pictures-en.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "malaria",
+   "influenza",
+   "Hard Tick",
+   "tuberculosis",
+   "cholera",
+   "rabies",
+   "anthrax",
+   "measles"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "hpo-symptoms",
+  "title": "Signs and Symptoms (HPO)",
+  "description": "19,000 signs and symptoms in English with plain-language names, plus Simplified Chinese and Japanese names — Human Phenotype Ontology, version 2026-12-09",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.3/hpo-symptoms.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "Symptoms",
+  "words": [
+   "fever",
+   "vertigo",
+   "insomnia",
+   "cough",
+   "tachycardia",
+   "jaundice",
+   "eczema",
+   "seizure"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "medlineplus-en",
+  "title": "MedlinePlus Health Topics (EN)",
+  "description": "1,000 health topics explained in easy English — courtesy of MedlinePlus from the National Library of Medicine. Not medical advice",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.3/medlineplus-en.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "Health topics",
+  "words": [
+   "migraine",
+   "asthma",
+   "insomnia",
+   "anemia",
+   "vertigo",
+   "measles",
+   "headache",
+   "hypertension"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "ncit-en",
+  "title": "Biomedical Terms (EN, data from NCI)",
+  "description": "103k medical terms with English definitions: cancers, drugs, tests, genes and more — based on the NCI Thesaurus™ (CC BY 4.0). Not medical advice",
+  "size": 16,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.6/ncit-en.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "asthma",
+   "heart",
+   "malaria",
+   "liver",
+   "measles",
+   "vertigo",
+   "seizure",
+   "femur"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "medical-vi",
+  "title": "Từ điển y khoa tiếng Việt (có hình)",
+  "description": "5,900 medical terms in Vietnamese and English, 5,000 pictures — Wikipedia (CC BY-SA 4.0), MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
+  "size": 50,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.5/medical-vi.zip",
+  "group": "medicine",
+  "from": [
+   "vi",
+   "en"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "Pictures",
+  "words": [
+   "tim",
+   "đau đầu",
+   "loãng xương",
+   "hen phế quản",
+   "mất ngủ",
+   "viêm phổi",
+   "đái tháo đường",
+   "migraine"
+  ],
+  "picture": "1.webp",
+  "updated": "2026-12-25T14:38:00Z"
+ },
+ {
+  "id": "medical-en-zhtw",
+  "title": "Medical Terms English–Traditional Chinese (NAER)",
+  "description": "Official Taiwanese names for medical, anatomy and pharmacy terms, searchable both ways — NAER (Open Government Data License)",
+  "size": 2,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.1/medical-en-zhtw.zip",
+  "group": "medicine",
+  "from": [
+   "en",
+   "zh"
+  ],
+  "to": [
+   "zh",
+   "en"
+  ],
+  "kind": "Term names",
+  "words": [
+   "肺炎",
+   "asthma",
+   "高血壓",
+   "diaphragm",
+   "氣喘",
+   "tachycardia",
+   "psoriasis",
+   "貧血"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "icd10-zhtw-en",
+  "title": "ICD-10-CM 2023 Chinese–English (Taiwan NHI)",
+  "description": "Official Taiwanese names for diseases and injuries, searchable in Traditional Chinese, English or by code — NHI Taiwan (Open Government Data License)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/medical-v1.2/icd10-zhtw-en.zip",
+  "group": "medicine",
+  "from": [
+   "en",
+   "zh"
+  ],
+  "to": [
+   "zh",
+   "en"
+  ],
+  "kind": "Disease names",
+  "words": [
+   "肺炎",
+   "appendicitis",
+   "偏頭痛",
+   "cough",
+   "痛風",
+   "malaria",
+   "高血壓",
+   "J18.9"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "tfda-medicines",
+  "title": "Taiwan Medicines (TFDA 藥品)",
+  "description": "Medicines licensed in Taiwan by Chinese name, English brand or ingredient, explained in Chinese — Taiwan FDA, December 2026 (Open Government Data License). Not medical advice",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/tfda-medicines.zip",
+  "group": "medicine",
+  "from": [
+   "zh",
+   "en"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "Medicines",
+  "words": [
+   "普拿疼",
+   "aspirin",
+   "ibuprofen",
+   "metformin",
+   "立普妥",
+   "amoxicillin",
+   "nebivolol",
+   "保麗膚"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "medicinal-plants-en",
+  "title": "Medicinal Plants, Illustrated (EN)",
+  "description": "270 medicinal plants with 283 colour plates from Köhler (1887), names in Latin, English, Chinese and Vietnamese, old uses, and quotes from Culpeper (1653) and 本草綱目 (1596). Historical. Not medical advice",
+  "size": 18,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-061348/medicinal-plants-en.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "foxglove",
+   "saffron",
+   "opium poppy",
+   "chamomile",
+   "cacao",
+   "ginger",
+   "licorice",
+   "common tobacco"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "medicinal-plants-vi",
+  "title": "Cây thuốc có hình (Tiếng Việt)",
+  "description": "270 cây thuốc với 283 tranh màu của Köhler (1887), tên Latin, Anh, Trung, Việt, công dụng xưa, trích Culpeper (1653) và Bản thảo cương mục (1596). Chuyện xưa, không phải lời khuyên y khoa",
+  "size": 18,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-061348/medicinal-plants-vi.zip",
+  "group": "medicine",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "nghệ",
+   "gừng",
+   "quế",
+   "lô hội",
+   "thuốc phiện",
+   "cacao",
+   "saffron",
+   "foxglove"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "tarot-vietnamese",
+  "title": "Tarot (Tiếng Việt)",
+  "description": "78 tarot cards with pictures, meanings and every picture detail in Vietnamese; search in Vietnamese, English or Chinese — A. E. Waite and other open sources",
+  "size": 24,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/tarot-v1.2/tarot-vietnamese.zip",
+  "group": "tarot",
+  "from": [
+   "vi",
+   "en",
+   "zh"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "Pictures",
+  "words": [
+   "gã khờ",
+   "ngôi sao",
+   "mặt trăng",
+   "nữ tư tế",
+   "bánh xe số phận",
+   "tòa tháp",
+   "ba kiếm",
+   "ác quỷ"
+  ],
+  "picture": "1.webp",
+  "updated": "2026-12-20T16:50:27Z"
+ },
+ {
+  "id": "tarot-english",
+  "title": "Tarot (English)",
+  "description": "78 tarot cards with pictures, meanings, every picture detail, symbols and spreads in English — A. E. Waite and other open sources",
+  "size": 24,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/tarot-v1.2/tarot-english.zip",
+  "group": "tarot",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "Pictures",
+  "words": [
+   "the fool",
+   "the star",
+   "the moon",
+   "the high priestess",
+   "wheel of fortune",
+   "the tower",
+   "three of swords",
+   "the hermit"
+  ],
+  "picture": "1.webp",
+  "updated": "2026-12-20T16:50:27Z"
+ },
+ {
+  "id": "cedict-en",
+  "title": "CC-CEDICT Chinese–English",
+  "description": "~199,000 entries (CC BY-SA 4.0)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/cedict-en.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "緣分",
+   "熱鬧",
+   "麻煩",
+   "朋友",
+   "回憶",
+   "溫柔",
+   "努力",
+   "故事"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "cedict-fr",
+  "title": "CFDICT Chinese–French",
+  "description": "~89,000 entries (CC BY-SA 4.0)",
+  "size": 2,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/cedict-fr.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "fr"
+  ],
+  "kind": "",
+  "words": [
+   "緣分",
+   "熱鬧",
+   "麻煩",
+   "朋友",
+   "回憶",
+   "溫柔",
+   "努力",
+   "故事"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "wiktionary-zh-fr",
+  "title": "Chinois–français (Wiktionnaire)",
+  "description": "13k words with French meanings, word class, etymology and pinyin — French Wiktionary (CC BY-SA 4.0)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/more-v1.0/wiktionary-zh-fr.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "fr"
+  ],
+  "kind": "",
+  "words": [
+   "麻煩",
+   "朋友",
+   "努力",
+   "故事",
+   "圖書館",
+   "音樂",
+   "健康",
+   "幸福"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "cedict-vi",
+  "title": "CVDICT Chinese–Vietnamese",
+  "description": "~199,000 entries (CC BY-SA 4.0)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/cedict-vi.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "緣分",
+   "熱鬧",
+   "麻煩",
+   "朋友",
+   "回憶",
+   "溫柔",
+   "努力",
+   "故事"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "cc-canto-yue-en",
+  "title": "Cantonese–English (CC-Canto)",
+  "description": "About 33,000 Cantonese entries with Jyutping and English meanings, plus Jyutping for the words of CC-CEDICT — Pleco Software (CC BY-SA 3.0)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/cantonese-english.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "鍾意",
+   "唔該",
+   "靚",
+   "食飯",
+   "幸福",
+   "努力",
+   "學習",
+   "朋友"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:00:41Z"
+ },
+ {
+  "id": "nikl-zh-ko",
+  "title": "중한사전 (국립국어원)",
+  "description": "Chinese words, Simplified and Traditional, with pinyin, Korean equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/chinese-korean.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "ko"
+  ],
+  "kind": "",
+  "words": [
+   "緣分",
+   "熱鬧",
+   "麻煩",
+   "朋友",
+   "回憶",
+   "溫柔",
+   "努力",
+   "故事"
+  ],
+  "picture": null,
+  "updated": "2026-12-28T09:33:05Z"
+ },
+ {
+  "id": "nikl-zh-ja",
+  "title": "中日辞典 (NIKL)",
+  "description": "Chinese words, Simplified and Traditional, with pinyin, Japanese equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/chinese-japanese.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "ja"
+  ],
+  "kind": "",
+  "words": [
+   "緣分",
+   "熱鬧",
+   "麻煩",
+   "朋友",
+   "回憶",
+   "溫柔",
+   "努力",
+   "故事"
+  ],
+  "picture": null,
+  "updated": "2026-12-28T09:33:05Z"
+ },
+ {
+  "id": "moe-concised",
+  "title": "教育部《國語辭典簡編本》",
+  "description": "45k entries, Chinese–Chinese, easier for learners — Ministry of Education, Taiwan (CC BY-ND 3.0 TW)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/moe-v1.0/moe-concised.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "緣分",
+   "熱鬧",
+   "麻煩",
+   "朋友",
+   "回憶",
+   "溫柔",
+   "努力",
+   "故事"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "moe-revised",
+  "title": "教育部《重編國語辭典修訂本》",
+  "description": "164k entries, Chinese–Chinese, full dictionary — Ministry of Education, Taiwan (CC BY-ND 3.0 TW)",
+  "size": 21,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/moe-v1.0/moe-revised.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "緣分",
+   "熱鬧",
+   "麻煩",
+   "朋友",
+   "回憶",
+   "溫柔",
+   "努力",
+   "故事"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "moe-idioms",
+  "title": "教育部《成語典》",
+  "description": "5,489 idioms with origins and examples — Ministry of Education, Taiwan (CC BY-ND 3.0 TW)",
+  "size": 6,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/moe-v1.0/moe-idioms.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "Idioms",
+  "words": [
+   "畫蛇添足",
+   "守株待兔",
+   "井底之蛙",
+   "塞翁失馬",
+   "對牛彈琴",
+   "狐假虎威",
+   "自相矛盾",
+   "一鳴驚人"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "buddhist-terms-zh-en",
+  "title": "Buddhist Terms (ZH–EN)",
+  "description": "27,600 Buddhist words, texts, people and places in Chinese, with English, Sanskrit, Pali and Tibetan — Fo Guang Shan, NTI Reader (CC BY-SA 3.0)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/buddhist-terms-zh-en.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "緣起",
+   "般若",
+   "涅槃",
+   "菩薩",
+   "慈悲",
+   "無常",
+   "禪",
+   "觀音"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "chinese-offices-zh-en",
+  "title": "Chinese Offices (ZH–EN)",
+  "description": "16,300 official titles of imperial China by dynasty, many with English names — China Biographical Database, 2024 (CC BY-NC-SA 4.0, noncommercial use only)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/chinese-offices-zh-en.zip",
+  "group": "zh",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "禮部",
+   "宰相",
+   "太監",
+   "知縣",
+   "御史",
+   "翰林院",
+   "大司成",
+   "司天監"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "jitendex",
+  "title": "Jitendex Japanese–English",
+  "description": "432k entries — JMdict (CC BY-SA 4.0)",
+  "size": 39,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/jitendex.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "懐かしい",
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢"
+  ],
+  "picture": null,
+  "updated": "2026-12-20T12:19:39Z"
+ },
+ {
+  "id": "jmdict-english",
+  "title": "JMdict Japanese–English",
+  "description": "~400k entries — EDRDG (CC BY-SA 4.0)",
+  "size": 15,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/JMdict_english.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "懐かしい",
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "ja-zh-wordnet-cn",
+  "title": "日中辞典 · 简体 (WordNet)",
+  "description": "69k words with Simplified Chinese for each meaning and a short Japanese explanation, matched automatically — Japanese WordNet, Chinese Open Wordnet, CC-CEDICT, JMdict (CC BY-SA 4.0)",
+  "size": 3,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/ja-zh-wordnet-cn.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢",
+   "元気"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "ja-zh-wordnet-tw",
+  "title": "日中辞典 · 繁體 (WordNet)",
+  "description": "69k words with Traditional Chinese for each meaning and a short Japanese explanation, matched automatically — Japanese WordNet, Chinese Open Wordnet, CC-CEDICT, JMdict (CC BY-SA 4.0)",
+  "size": 3,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/ja-zh-wordnet-tw.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢",
+   "元気"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "wiktionary-ja-zh-cn",
+  "title": "日中辞典 · 简体 (Wiktionary)",
+  "description": "14k words with Simplified Chinese meanings, some with examples; many basic words are missing — Chinese Wiktionary (CC BY-SA 4.0)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/wiktionary-ja-zh-cn.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "桜",
+   "可愛い",
+   "山",
+   "風",
+   "魂",
+   "光",
+   "河童",
+   "将棋"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "wiktionary-ja-zh-tw",
+  "title": "日中辞典 · 繁體 (Wiktionary)",
+  "description": "14k words with Traditional Chinese meanings, some with examples; many basic words are missing — Chinese Wiktionary (CC BY-SA 4.0)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/wiktionary-ja-zh-tw.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "桜",
+   "可愛い",
+   "山",
+   "風",
+   "魂",
+   "光",
+   "河童",
+   "将棋"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "jmnedict",
+  "title": "JMnedict Japanese Names",
+  "description": "~700k proper names — EDRDG (CC BY-SA 4.0)",
+  "size": 11,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/JMnedict.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "Names",
+  "words": [
+   "宮崎駿",
+   "富士山",
+   "東京",
+   "田中",
+   "花子",
+   "夏目漱石",
+   "京都",
+   "桜"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "kanjidic-en",
+  "title": "KANJIDIC English",
+  "description": "13k kanji with readings & meanings — EDRDG (CC BY-SA 4.0)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/KANJIDIC_english.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "Kanji",
+  "words": [
+   "愛",
+   "夢",
+   "桜",
+   "雨",
+   "道",
+   "食",
+   "心",
+   "海"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "kanjidic-fr",
+  "title": "KANJIDIC French",
+  "description": "13k kanji with French meanings — EDRDG (CC BY-SA 4.0)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/KANJIDIC_french.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "fr"
+  ],
+  "kind": "Kanji",
+  "words": [
+   "愛",
+   "夢",
+   "桜",
+   "雨",
+   "道",
+   "食",
+   "心",
+   "海"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "kanjidic-vi",
+  "title": "KANJIDIC Vietnamese (Hán–Việt)",
+  "description": "10k kanji with Hán–Việt readings and Vietnamese meanings — KanjiDictVN",
+  "size": 0.5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/KANJIDIC_vietnamese.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "Kanji",
+  "words": [
+   "愛",
+   "夢",
+   "桜",
+   "雨",
+   "道",
+   "食",
+   "心",
+   "海"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "kanjium-pitch-accents",
+  "title": "Kanjium Pitch Accents",
+  "description": "Japanese pitch accent metadata — Kanjium (CC BY-SA 4.0)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/kanjium_pitch_accents.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [],
+  "kind": "Pitch accent",
+  "words": [
+   "橋",
+   "箸",
+   "端",
+   "雨",
+   "飴",
+   "食べる",
+   "約束",
+   "友達"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "nikl-ja-vi",
+  "title": "Từ điển Nhật – Việt (NIKL)",
+  "description": "59k Japanese words and phrases with Vietnamese equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/japanese-vietnamese.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "懐かしい",
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢"
+  ],
+  "picture": null,
+  "updated": "2026-12-28T09:33:05Z"
+ },
+ {
+  "id": "nikl-ja-ko",
+  "title": "일한사전 (국립국어원)",
+  "description": "58k Japanese words and phrases with Korean equivalents and explanations — National Institute of Korean Language (CC BY-SA)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/japanese-korean.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "ko"
+  ],
+  "kind": "",
+  "words": [
+   "懐かしい",
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢"
+  ],
+  "picture": null,
+  "updated": "2026-12-28T09:33:05Z"
+ },
+ {
+  "id": "krdict-ko-vi",
+  "title": "Từ điển Hàn – Việt (한국어기초사전)",
+  "description": "56k entries with Vietnamese meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 14,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/krdict-ko-vi.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "krdict-ko-en",
+  "title": "Korean–English Learners' Dictionary (한국어기초사전)",
+  "description": "56k entries with English meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 14,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/krdict-ko-en.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "krdict-ko-fr",
+  "title": "Dictionnaire coréen–français (한국어기초사전)",
+  "description": "56k entries with French meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 14,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/more-v1.0/krdict-ko-fr.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "fr"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "krdict-ko-zh-cn",
+  "title": "韩中词典 · 简体 (한국어기초사전)",
+  "description": "56k entries with Simplified Chinese meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 13,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/krdict-ko-zh-cn.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "krdict-ko-zh-tw",
+  "title": "韓中詞典 · 繁體 (한국어기초사전)",
+  "description": "56k entries with Traditional Chinese meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 13,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/cjk-v1.0/krdict-ko-zh-tw.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "krdict-ko-ja",
+  "title": "韓日辞典 (한국어기초사전)",
+  "description": "56k entries with Japanese meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 14,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/krdict-ko-ja.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "ja"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-26T21:05:00Z"
+ },
+ {
+  "id": "stdict-ko-ko",
+  "title": "표준국어대사전 (국립국어원)",
+  "description": "436k entries explained in Korean, with Hanja, related words, proverbs and word origins; takes about 430 MB once installed — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 40,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/stdict-ko-ko.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "ko"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-26T21:05:00Z"
+ },
+ {
+  "id": "krdict-ko-ru",
+  "title": "Корейско-русский словарь (한국어기초사전)",
+  "description": "56k entries with Russian meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 14,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/krdict-ko-ru.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "ru"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "krdict-ko-es",
+  "title": "Diccionario coreano–español (한국어기초사전)",
+  "description": "56k entries with Spanish meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 14,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/krdict-ko-es.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "es"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "krdict-ko-ar",
+  "title": "قاموس كوري–عربي (한국어기초사전)",
+  "description": "56k entries with Arabic meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 14,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/krdict-ko-ar.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "arabic"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "krdict-ko-th",
+  "title": "พจนานุกรมเกาหลี–ไทย (한국어기초사전)",
+  "description": "56k entries with Thai meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 15,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/krdict-ko-th.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "th"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "krdict-ko-id",
+  "title": "Kamus Korea–Indonesia (한국어기초사전)",
+  "description": "56k entries with Indonesian meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 13,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/krdict-ko-id.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "id"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "krdict-ko-mn",
+  "title": "Солонгос–монгол толь (한국어기초사전)",
+  "description": "56k entries with Mongolian meanings, examples and levels — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 14,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/krdict-ko-mn.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "mongolian"
+  ],
+  "kind": "",
+  "words": [
+   "사랑",
+   "친구",
+   "바람",
+   "꿈",
+   "기억",
+   "아름답다",
+   "재미있다",
+   "약속"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "opendict-north-korean",
+  "title": "북한어 사전 (우리말샘)",
+  "description": "66k North Korean words and sayings explained in Korean, with the South Korean word and its English meaning where known — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/north-korean.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "ko"
+  ],
+  "kind": "",
+  "words": [
+   "곽밥",
+   "손기척",
+   "살결물",
+   "달린옷",
+   "직승기",
+   "로동",
+   "녀성",
+   "래일"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "opendict-old-korean",
+  "title": "옛말 사전 (우리말샘)",
+  "description": "12k Old Korean words explained in Korean, with the present-day word and examples from old texts — National Institute of Korean Language (CC BY-SA 2.0 KR)",
+  "size": 3,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/old-korean.zip",
+  "group": "ko",
+  "from": [
+   "ko"
+  ],
+  "to": [
+   "ko"
+  ],
+  "kind": "",
+  "words": [
+   "ᄆᆞᅀᆞᆷ",
+   "하ᄂᆞᆯ",
+   "사ᄅᆞᆷ",
+   "나모",
+   "ᄀᆞᄅᆞᆷ",
+   "ᄇᆞᄅᆞᆷ",
+   "곶",
+   "어리다"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "wiktionary-fr-en",
+  "title": "French–English (Wiktionary)",
+  "description": "French words with English meanings — Wiktionary (CC BY-SA 4.0)",
+  "size": 8,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-fr-en.zip",
+  "group": "fr",
+  "from": [
+   "fr"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "papillon",
+   "lumière",
+   "musique",
+   "maison",
+   "ami",
+   "manger",
+   "toujours",
+   "santé"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "wiktionary-fr-vi",
+  "title": "Từ điển Pháp – Việt (Wiktionary)",
+  "description": "Short Vietnamese meanings for French words — Vietnamese Wiktionary (CC BY-SA 4.0)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-fr-vi.zip",
+  "group": "fr",
+  "from": [
+   "fr"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "monde",
+   "apprendre",
+   "courage",
+   "maison",
+   "oublier",
+   "fenêtre",
+   "ami",
+   "heureux"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "nikl-cfdict-fr-zh",
+  "title": "Français – chinois (NIKL + CFDICT)",
+  "description": "84k French words and phrases with Chinese (Traditional, Simplified, pinyin) — National Institute of Korean Language, CFDICT (CC BY-SA)",
+  "size": 8,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/french-chinese.zip",
+  "group": "fr",
+  "from": [
+   "fr"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "papillon",
+   "lumière",
+   "musique",
+   "maison",
+   "ami",
+   "jamais",
+   "toujours",
+   "santé"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:29:40Z"
+ },
+ {
+  "id": "nikl-fr-ja",
+  "title": "Français – japonais (NIKL)",
+  "description": "53k French words and phrases with Japanese equivalents and explanations in French — National Institute of Korean Language (CC BY-SA)",
+  "size": 6,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/french-japanese.zip",
+  "group": "fr",
+  "from": [
+   "fr"
+  ],
+  "to": [
+   "ja"
+  ],
+  "kind": "",
+  "words": [
+   "beau",
+   "maison",
+   "monde",
+   "lumière",
+   "heureux",
+   "courage",
+   "espoir",
+   "fenêtre"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "wiktionary-de-en",
+  "title": "German–English (Wiktionary)",
+  "description": "German words with English meanings — Wiktionary (CC BY-SA 4.0)",
+  "size": 11,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-de-en.zip",
+  "group": "de",
+  "from": [
+   "de"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "Wetter",
+   "mutig",
+   "Heimat",
+   "schön",
+   "Freiheit",
+   "Welt",
+   "Himmel",
+   "Glück"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "ding-de-en",
+  "title": "German–English (Ding / BEOLINGUS)",
+  "description": "250k German words and phrases with gender, plurals, verb forms and examples — Frank Richter, TU Chemnitz (GPL 2+)",
+  "size": 23,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/new-v1.6/ding-de-en.zip",
+  "group": "de",
+  "from": [
+   "de"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "mutig",
+   "Geschichte",
+   "ruhig",
+   "Glück",
+   "vergessen",
+   "suchen",
+   "Sehnsucht",
+   "Wetter"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "wiktionary-es-en",
+  "title": "Spanish–English (Wiktionary)",
+  "description": "Spanish words with English meanings — Wiktionary (CC BY-SA 4.0)",
+  "size": 13,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-es-en.zip",
+  "group": "es",
+  "from": [
+   "es"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "corazón",
+   "feliz",
+   "ventana",
+   "lluvia",
+   "cielo",
+   "ciudad",
+   "salud",
+   "olvidar"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "wiktionary-ru-en",
+  "title": "Russian–English (Wiktionary)",
+  "description": "Russian words with English meanings — Wiktionary (CC BY-SA 4.0)",
+  "size": 11,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-ru-en.zip",
+  "group": "ru",
+  "from": [
+   "ru"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "небо",
+   "дождь",
+   "музыка",
+   "дом",
+   "друг",
+   "луна",
+   "любовь",
+   "погода"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "openrussian-ru-en",
+  "title": "Russian–English (OpenRussian)",
+  "description": "46k entries with stress marks, verb pairs, declension and conjugation tables — OpenRussian.org (CC BY-SA 4.0)",
+  "size": 7,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/russian-english-openrussian.zip",
+  "group": "ru",
+  "from": [
+   "ru"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "погода",
+   "смелый",
+   "дом",
+   "библиотека",
+   "искать",
+   "мир",
+   "небо",
+   "счастье"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:00:41Z"
+ },
+ {
+  "id": "wiktionary-ru-vi",
+  "title": "Từ điển Nga – Việt (Wiktionary)",
+  "description": "Short Vietnamese meanings for Russian words — Vietnamese Wiktionary (CC BY-SA 4.0)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-ru-vi.zip",
+  "group": "ru",
+  "from": [
+   "ru"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "погода",
+   "друг",
+   "воспоминание",
+   "мечта",
+   "смелый",
+   "луна",
+   "любовь",
+   "здоровье"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "wiktionary-it-en",
+  "title": "Italian–English (Wiktionary)",
+  "description": "Italian words with English meanings — Wiktionary (CC BY-SA 4.0)",
+  "size": 10,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-it-en.zip",
+  "group": "it",
+  "from": [
+   "it"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "ridere",
+   "sempre",
+   "cielo",
+   "amico",
+   "cercare",
+   "imparare",
+   "mangiare",
+   "speranza"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "wiktionary-pt-en",
+  "title": "Portuguese–English (Wiktionary)",
+  "description": "Portuguese words with English meanings — Wiktionary (CC BY-SA 4.0)",
+  "size": 8,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-pt-en.zip",
+  "group": "pt",
+  "from": [
+   "pt"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "aprender",
+   "esquecer",
+   "céu",
+   "história",
+   "amigo",
+   "viagem",
+   "lua",
+   "procurar"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "wiktionary-th-en",
+  "title": "Thai–English (Wiktionary)",
+  "description": "Thai words with English meanings — Wiktionary (CC BY-SA 4.0)",
+  "size": 3,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-th-en.zip",
+  "group": "th",
+  "from": [
+   "th"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "อากาศ",
+   "รัก",
+   "หา",
+   "ห้องสมุด",
+   "ความหวัง",
+   "โลก",
+   "ฝน",
+   "ความสุข"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "wiktionary-id-en",
+  "title": "Indonesian–English (Wiktionary)",
+  "description": "Indonesian words with English meanings — Wiktionary (CC BY-SA 4.0)",
+  "size": 3,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-id-en.zip",
+  "group": "id",
+  "from": [
+   "id"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "musik",
+   "tertawa",
+   "cuaca",
+   "belajar",
+   "rumah",
+   "keluarga",
+   "teman",
+   "langit"
+  ],
+  "picture": null,
+  "updated": "2026-12-23T11:28:25Z"
+ },
+ {
+  "id": "wiktionary-vi-vi",
+  "title": "Từ điển tiếng Việt (Wiktionary)",
+  "description": "41k Vietnamese words explained in Vietnamese, with examples, synonyms and origins — Vietnamese Wiktionary (CC BY-SA 4.0)",
+  "size": 3,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/more-v1.0/wiktionary-vi-vi.zip",
+  "group": "vi",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "duyên",
+   "nhớ",
+   "quê hương",
+   "dịu dàng",
+   "cà phê",
+   "mưa",
+   "bạn bè",
+   "dũng cảm"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "fvdp-vi-vi",
+  "title": "Từ điển tiếng Việt (Hồ Ngọc Đức)",
+  "description": "30k Vietnamese words, people and places explained in Vietnamese, with examples — Free Vietnamese Dictionary Project (GPL v2+)",
+  "size": 2,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/vietnamese-v1.0/vietnamese-fvdp.zip",
+  "group": "vi",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "duyên",
+   "nhớ",
+   "quê hương",
+   "dịu dàng",
+   "cà phê",
+   "mưa",
+   "dũng cảm",
+   "cố gắng"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "fvdp-vi-en",
+  "title": "Vietnamese–English Dictionary (Hồ Ngọc Đức)",
+  "description": "23k words with English meanings, word class and examples — Free Vietnamese Dictionary Project (GPL v2+)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/vietnamese-v1.0/vietnamese-english-fvdp.zip",
+  "group": "vi",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "duyên",
+   "nhớ",
+   "quê hương",
+   "dịu dàng",
+   "cà phê",
+   "mưa",
+   "bạn bè",
+   "dũng cảm"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "vnedict-vi-en",
+  "title": "VNEDICT Vietnamese–English",
+  "description": "54k words and phrases with short English meanings — VNEDICT by Paul Denisowski (CC BY 3.0)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/vietnamese-v1.0/vnedict-vi-en.zip",
+  "group": "vi",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "duyên",
+   "nhớ",
+   "quê hương",
+   "dịu dàng",
+   "cà phê",
+   "mưa",
+   "bạn bè",
+   "dũng cảm"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "nikl-vi-ko",
+  "title": "Từ điển Việt – Hàn (한국어기초사전)",
+  "description": "71k Vietnamese words and phrases with Korean equivalents and explanations in Vietnamese — National Institute of Korean Language (CC BY-SA)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/vietnamese-korean.zip",
+  "group": "vi",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "ko"
+  ],
+  "kind": "",
+  "words": [
+   "duyên",
+   "nhớ",
+   "quê hương",
+   "dịu dàng",
+   "cà phê",
+   "bạn bè",
+   "dũng cảm",
+   "du lịch"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:29:40Z"
+ },
+ {
+  "id": "nikl-vi-ja",
+  "title": "Từ điển Việt – Nhật (NIKL)",
+  "description": "69k Vietnamese words and phrases with Japanese equivalents and explanations in Vietnamese — National Institute of Korean Language (CC BY-SA)",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/vietnamese-japanese.zip",
+  "group": "vi",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "ja"
+  ],
+  "kind": "",
+  "words": [
+   "duyên",
+   "nhớ",
+   "quê hương",
+   "dịu dàng",
+   "cà phê",
+   "bạn bè",
+   "dũng cảm",
+   "gia đình"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:29:40Z"
+ },
+ {
+  "id": "nikl-cvdict-vi-zh",
+  "title": "Từ điển Việt – Trung (NIKL + CVDICT)",
+  "description": "134k Vietnamese words and phrases with Chinese (Traditional, Simplified, pinyin) — National Institute of Korean Language, CVDICT (CC BY-SA)",
+  "size": 9,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/vietnamese-chinese.zip",
+  "group": "vi",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "duyên",
+   "nhớ",
+   "quê hương",
+   "dịu dàng",
+   "cà phê",
+   "mưa",
+   "bạn bè",
+   "dũng cảm"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:29:40Z"
+ },
+ {
+  "id": "nikl-vi-es",
+  "title": "Từ điển Việt – Tây Ban Nha (NIKL)",
+  "description": "69k Vietnamese words and phrases with Spanish equivalents and explanations in Vietnamese — National Institute of Korean Language (CC BY-SA)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/vietnamese-spanish.zip",
+  "group": "vi",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "es"
+  ],
+  "kind": "",
+  "words": [
+   "duyên",
+   "nhớ",
+   "quê hương",
+   "dịu dàng",
+   "cà phê",
+   "bạn bè",
+   "dũng cảm",
+   "gia đình"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "nikl-vi-th",
+  "title": "Từ điển Việt – Thái (NIKL)",
+  "description": "71k Vietnamese words and phrases with Thai equivalents and explanations in Vietnamese — National Institute of Korean Language (CC BY-SA)",
+  "size": 6,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/vietnamese-thai.zip",
+  "group": "vi",
+  "from": [
+   "vi"
+  ],
+  "to": [
+   "th"
+  ],
+  "kind": "",
+  "words": [
+   "duyên",
+   "nhớ",
+   "quê hương",
+   "dịu dàng",
+   "cà phê",
+   "bạn bè",
+   "dũng cảm",
+   "du lịch"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:47:15Z"
+ },
+ {
+  "id": "liddell-scott-grc-en",
+  "title": "Ancient Greek–English (Liddell & Scott)",
+  "description": "34k full entries, 66k short definitions and 122k inflected forms — Perseus, Logeion (CC BY-SA 3.0 US)",
+  "size": 7,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/ancient-greek-english.zip",
+  "group": "grc",
+  "from": [
+   "grc"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "ἥλιος",
+   "σελήνη",
+   "ἵππος",
+   "σοφία",
+   "φίλος",
+   "ἐλπίς",
+   "κόσμος",
+   "ἄνθρωπος"
+  ],
+  "picture": null,
+  "updated": "2026-12-26T14:06:00Z"
+ },
+ {
+  "id": "lewis-short-la-en",
+  "title": "Latin–English (Lewis & Short)",
+  "description": "51,600 entries with examples from Latin authors, short definitions and inflected forms — Perseus Digital Library (CC BY-SA 4.0)",
+  "size": 17,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/latin-english.zip",
+  "group": "latin",
+  "from": [
+   "latin"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "salus",
+   "amo",
+   "quaero",
+   "felix",
+   "spes",
+   "mundus",
+   "pluvia",
+   "amor"
+  ],
+  "picture": null,
+  "updated": "2026-12-27T08:00:41Z"
+ },
+ {
+  "id": "steingass-fa-en",
+  "title": "Persian–English (Steingass 1892)",
+  "description": "70k entries for classical Persian with transliteration; many modern words are missing — public domain",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/persian-english.zip",
+  "group": "fa",
+  "from": [
+   "fa"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "ماه",
+   "گل",
+   "بلبل",
+   "کتاب",
+   "دوست",
+   "سفر",
+   "خواب",
+   "دریا"
+  ],
+  "picture": null,
+  "updated": "2026-12-26T14:06:00Z"
+ }
+]

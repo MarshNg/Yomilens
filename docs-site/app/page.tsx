@@ -58,7 +58,7 @@ export default function Home() {
         </ol>
         <p>
           There are free dictionaries for many languages, and for medicine and
-          tarot. <a href={links.dictionaries}>See the full list</a>.
+          tarot. <Link href="/dictionaries/">See them all and look inside</Link>.
         </p>
       </section>
 
