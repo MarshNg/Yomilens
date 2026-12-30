@@ -3,9 +3,11 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { asset } from "../asset";
-import { about, dictionaries, languageName, pairName, sortLanguages, type Dictionary } from "./data";
+import { about, dictionaries, languageName, pairName, sortLanguages, subjects, type Dictionary } from "./data";
 
 const groups = sortLanguages(dictionaries.map(({ group }) => group));
+const languageGroups = groups.filter((code) => !subjects.includes(code));
+const subjectGroups = groups.filter((code) => subjects.includes(code));
 const plain = (text: string) => text.normalize("NFD").replace(/\p{M}/gu, "").replace(/[đĐ]/g, "d").toLowerCase();
 const searchable = new Map(dictionaries.map((dictionary) => [
   dictionary.id,
@@ -63,13 +65,15 @@ export default function DictionaryList() {
   return (
     <>
       <div className="dict-filters">
-        <div className="chips" role="group" aria-label="What do you want to look up?">
-          {["", ...groups].map((code) => (
-            <button type="button" className="chip" aria-pressed={group === code} onClick={() => choose(code, explained)} key={code}>
-              {code ? languageName(code) : "All"}
-            </button>
-          ))}
-        </div>
+        {[{ label: "Languages", codes: ["", ...languageGroups] }, { label: "Subjects", codes: subjectGroups }].map(({ label, codes }) => (
+          <div className="chips" role="group" aria-label={label} key={label}>
+            {codes.map((code) => (
+              <button type="button" className="chip" aria-pressed={group === code} onClick={() => choose(code, explained)} key={code}>
+                {code ? languageName(code) : "All"}
+              </button>
+            ))}
+          </div>
+        ))}
         <div className="dict-fields">
           <label>
             Explained in
@@ -97,7 +101,7 @@ export default function DictionaryList() {
           </section>
         );
       })}
-      {!shown.length && <p className="dict-none">No dictionary matches. Clear the search or choose another language.</p>}
+      {!shown.length && <p className="dict-none">No dictionary matches. Clear the search or choose another section.</p>}
     </>
   );
 }

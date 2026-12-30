@@ -244,6 +244,7 @@ main .pager a { display: flex; align-items: center; gap: 8px; font-weight: 600; 
 .chip[aria-pressed="true"] { background: var(--button); color: var(--button-fg); }
 
 .dict-filters { margin-top: 28px; }
+.dict-filters .chips + .chips { margin-top: 16px; }
 .dict-fields { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 18px; }
 .dict-fields label { display: flex; align-items: center; gap: 10px; font-weight: 500; }
 .dict-fields :is(select, input) {

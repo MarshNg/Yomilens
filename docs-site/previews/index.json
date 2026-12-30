@@ -297,87 +297,6 @@
   "updated": "2026-12-28T09:33:05Z"
  },
  {
-  "id": "astronomy-en",
-  "title": "Astronomy (EN)",
-  "description": "327 astronomy words with 65 diagrams, from the OpenStax textbook Astronomy by Fraknoi, Morrison and Wolff, 2016 (CC BY 4.0)",
-  "size": 2,
-  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/astronomy-en.zip",
-  "group": "en",
-  "from": [
-   "en"
-  ],
-  "to": [
-   "en"
-  ],
-  "kind": "",
-  "words": [
-   "black hole",
-   "solar eclipse",
-   "Milky Way Galaxy",
-   "phases of the Moon",
-   "meteor shower",
-   "Oort cloud",
-   "white dwarf",
-   "parallax"
-  ],
-  "picture": "1.webp",
-  "updated": ""
- },
- {
-  "id": "physical-geology-en",
-  "title": "Physical Geology (EN)",
-  "description": "590 geology words with 129 photos and diagrams, from Physical Geology by Steven Earle, BCcampus, 2019 (CC BY 4.0)",
-  "size": 11,
-  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/physical-geology-en.zip",
-  "group": "en",
-  "from": [
-   "en"
-  ],
-  "to": [
-   "en"
-  ],
-  "kind": "",
-  "words": [
-   "tsunami",
-   "subduction zone",
-   "karst",
-   "syncline",
-   "barrier reef",
-   "rock cycle",
-   "lahar",
-   "gabbro"
-  ],
-  "picture": "1.webp",
-  "updated": ""
- },
- {
-  "id": "botanical-morphology-en",
-  "title": "Botanical Morphology (EN)",
-  "description": "1,766 words for the parts and shapes of plants, with drawings, from Asa Gray (1887), and some Vietnamese names. Historical",
-  "size": 2,
-  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/botanical-morphology-en.zip",
-  "group": "en",
-  "from": [
-   "en"
-  ],
-  "to": [
-   "en"
-  ],
-  "kind": "",
-  "words": [
-   "raceme",
-   "pedicel",
-   "kidney shaped",
-   "cotyledons",
-   "rhizoma",
-   "bulb",
-   "hastate",
-   "calyptra"
-  ],
-  "picture": "1.webp",
-  "updated": ""
- },
- {
   "id": "medical-en-illustrated",
   "title": "Illustrated Medical Dictionary (EN)",
   "description": "27k medical terms, 11,800 pictures — MeSH 2027 (NLM), Wikimedia Commons. Pictures need the latest YomiLens version",
@@ -762,6 +681,60 @@
   "updated": ""
  },
  {
+  "id": "culpeper-herbal-en",
+  "title": "Culpeper’s Complete Herbal (EN)",
+  "description": "328 herbs from Nicholas Culpeper (1653) with their ruling planet and sign, virtues, modern plant names and colour plates from Köhler (1887). Historical. Not medical advice",
+  "size": 5,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-075410/culpeper-herbal-en.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "rosemary",
+   "lavender",
+   "sage",
+   "nettle",
+   "wormwood",
+   "garlic",
+   "dandelion",
+   "foxglove"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "kings-dispensatory-en",
+  "title": "King’s American Dispensatory 1898 (EN)",
+  "description": "556 plants and natural drugs from the big handbook of the American Eclectic doctors: old uses, description, history, modern names, with Köhler plates. Doses left out. Historical. Not medical advice",
+  "size": 13,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-081742/kings-dispensatory-en.zip",
+  "group": "medicine",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "ginger",
+   "cinnamon",
+   "peppermint",
+   "digitalis",
+   "saffron",
+   "licorice",
+   "aloe",
+   "ginseng"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
   "id": "tarot-vietnamese",
   "title": "Tarot (Tiếng Việt)",
   "description": "78 tarot cards with pictures, meanings and every picture detail in Vietnamese; search in Vietnamese, English or Chinese — A. E. Waite and other open sources",
@@ -816,6 +789,222 @@
   ],
   "picture": "1.webp",
   "updated": "2026-12-20T16:50:27Z"
+ },
+ {
+  "id": "astronomy-en",
+  "title": "Astronomy (EN)",
+  "description": "327 astronomy words with 65 diagrams, from the OpenStax textbook Astronomy by Fraknoi, Morrison and Wolff, 2016 (CC BY 4.0)",
+  "size": 2,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/astronomy-en.zip",
+  "group": "science",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "black hole",
+   "solar eclipse",
+   "Milky Way Galaxy",
+   "phases of the Moon",
+   "meteor shower",
+   "Oort cloud",
+   "white dwarf",
+   "parallax"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "physical-geology-en",
+  "title": "Physical Geology (EN)",
+  "description": "590 geology words with 129 photos and diagrams, from Physical Geology by Steven Earle, BCcampus, 2019 (CC BY 4.0)",
+  "size": 11,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/physical-geology-en.zip",
+  "group": "science",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "tsunami",
+   "subduction zone",
+   "karst",
+   "syncline",
+   "barrier reef",
+   "rock cycle",
+   "lahar",
+   "gabbro"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "botanical-morphology-en",
+  "title": "Botanical Morphology (EN)",
+  "description": "1,766 words for the parts and shapes of plants, with drawings, from Asa Gray (1887), and some Vietnamese names. Historical",
+  "size": 2,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/botanical-morphology-en.zip",
+  "group": "science",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "raceme",
+   "pedicel",
+   "kidney shaped",
+   "cotyledons",
+   "rhizoma",
+   "bulb",
+   "hastate",
+   "calyptra"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "old-astrology-en",
+  "title": "Old Astrology (EN)",
+  "description": "710 astrology terms as explained in three old books, side by side: Moxon 1679, Wilson 1819 and Alan Leo 1929 (public domain). Historical",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-124622/old-astrology-en.zip",
+  "group": "astrology",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "ascendant",
+   "retrograde",
+   "combust",
+   "trine",
+   "horoscope",
+   "conjunction",
+   "zodiac",
+   "Saturn"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "star-lore-en",
+  "title": "Star Lore (EN)",
+  "description": "270 stars and constellations with their names, myths and old astrological meanings, from R. H. Allen 1899 and V. E. Robson 1923 (public domain). Historical",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-124622/star-lore-en.zip",
+  "group": "astrology",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "Sirius",
+   "Orion",
+   "Pleiades",
+   "Algol",
+   "Vega",
+   "Polaris",
+   "Aldebaran",
+   "Andromeda"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "kaiyuan-zhanjing-zh",
+  "title": "開元占經 (ZH)",
+  "description": "881 entries on sky omens from Tang China: the 28 lunar mansions, star groups, planets, comets, eclipses and strange events, in classical Chinese without punctuation — Kanseki Repository (CC BY-SA 4.0). Historical",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-124622/kaiyuan-zhanjing-zh.zip",
+  "group": "astrology",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "彗星",
+   "日蝕",
+   "月蝕",
+   "熒惑",
+   "歲星",
+   "北斗",
+   "織女",
+   "流星"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "buddhist-terms-zh-en",
+  "title": "Buddhist Terms (ZH–EN)",
+  "description": "27,600 Buddhist words, texts, people and places in Chinese, with English, Sanskrit, Pali and Tibetan — Fo Guang Shan, NTI Reader (CC BY-SA 3.0)",
+  "size": 4,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/buddhist-terms-zh-en.zip",
+  "group": "humanities",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "緣起",
+   "般若",
+   "涅槃",
+   "菩薩",
+   "慈悲",
+   "無常",
+   "禪",
+   "觀音"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "chinese-offices-zh-en",
+  "title": "Chinese Offices (ZH–EN)",
+  "description": "16,300 official titles of imperial China by dynasty, many with English names — China Biographical Database, 2024 (CC BY-NC-SA 4.0, noncommercial use only)",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/chinese-offices-zh-en.zip",
+  "group": "humanities",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "禮部",
+   "宰相",
+   "太監",
+   "知縣",
+   "御史",
+   "翰林院",
+   "大司成",
+   "司天監"
+  ],
+  "picture": null,
+  "updated": ""
  },
  {
   "id": "cedict-en",
@@ -1083,60 +1272,6 @@
    "狐假虎威",
    "自相矛盾",
    "一鳴驚人"
-  ],
-  "picture": null,
-  "updated": ""
- },
- {
-  "id": "buddhist-terms-zh-en",
-  "title": "Buddhist Terms (ZH–EN)",
-  "description": "27,600 Buddhist words, texts, people and places in Chinese, with English, Sanskrit, Pali and Tibetan — Fo Guang Shan, NTI Reader (CC BY-SA 3.0)",
-  "size": 4,
-  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/buddhist-terms-zh-en.zip",
-  "group": "zh",
-  "from": [
-   "zh"
-  ],
-  "to": [
-   "en"
-  ],
-  "kind": "",
-  "words": [
-   "緣起",
-   "般若",
-   "涅槃",
-   "菩薩",
-   "慈悲",
-   "無常",
-   "禪",
-   "觀音"
-  ],
-  "picture": null,
-  "updated": ""
- },
- {
-  "id": "chinese-offices-zh-en",
-  "title": "Chinese Offices (ZH–EN)",
-  "description": "16,300 official titles of imperial China by dynasty, many with English names — China Biographical Database, 2024 (CC BY-NC-SA 4.0, noncommercial use only)",
-  "size": 1,
-  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-063111/chinese-offices-zh-en.zip",
-  "group": "zh",
-  "from": [
-   "zh"
-  ],
-  "to": [
-   "en"
-  ],
-  "kind": "",
-  "words": [
-   "禮部",
-   "宰相",
-   "太監",
-   "知縣",
-   "御史",
-   "翰林院",
-   "大司成",
-   "司天監"
   ],
   "picture": null,
   "updated": ""
