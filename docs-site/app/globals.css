@@ -19,7 +19,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --bg: #25231f;
     --surface: #302d28;
     --fg: #f1ece4;
@@ -34,6 +34,25 @@
     --button: #ffb52e;
     --button-fg: #1d1b18;
   }
+}
+
+/* The same colors for the preview window inside Anki, which follows Anki and not the device. */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #25231f;
+  --surface: #302d28;
+  --fg: #f1ece4;
+  --muted: #b5a998;
+  --border: #423d36;
+  --bar: #1d1b18;
+  --tab: #302d28;
+  --bar-fg: #f1ece4;
+  --soft: #453c2b;
+  --red: #f0705f;
+  --link: #ffc55c;
+  --button: #ffb52e;
+  --button-fg: #1d1b18;
 }
 
 html { scroll-padding-top: 88px; }
@@ -258,10 +277,22 @@ main .pager a { display: flex; align-items: center; gap: 8px; font-weight: 600; 
 .dict-page header .dict-pair { margin-top: 12px; font-size: 1.05rem; }
 .dict-page h2 { font-size: 1.3rem; }
 .dict-side p { margin-top: 10px; }
-.dict-side h2:not(:first-child) { margin-top: 32px; }
+.dict-side section + h2 { margin-top: 32px; }
 .dict-side .dict-credit { color: var(--muted); font-size: 0.88rem; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
 .preview { margin-top: 14px; }
 .preview-popup { min-height: 320px; margin-top: 16px; border: 1px solid var(--border); border-top: 10px solid #ffb52e; border-radius: 14px; background: var(--bg); overflow: hidden; }
+
+/* The preview window of YomiLens Settings has its own title and buttons. */
+[data-view="anki"] :is(.site-bar, .site-footer, .skip, .back, .dict-get) { display: none; }
+[data-view="anki"] body { --preview-height: none; font-size: 15px; }
+[data-view="anki"] .page { display: block; padding: 20px 20px 28px; }
+[data-view="anki"] h1 { font-size: 1.5rem; }
+[data-view="anki"] .summary { margin-top: 6px; font-size: 1rem; }
+[data-view="anki"] .dict-sample { margin-top: 18px; }
+[data-view="anki"] .dict-sample h2 { display: none; }
+[data-view="anki"] .preview-popup { min-height: 0; }
+[data-view="anki"] .dict-side { margin-top: 24px; }
+[data-view="anki"] .dict-side h2 { margin-top: 0; font-size: 1.05rem; }
 
 .site-footer { background: var(--soft); }
 .site-footer > div { max-width: 1160px; margin: auto; padding: 32px 24px 40px; font-size: 0.94rem; }

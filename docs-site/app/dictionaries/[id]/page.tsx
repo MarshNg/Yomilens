@@ -50,17 +50,19 @@ export default async function DictionaryPage({ params }: Props) {
       </section>
 
       <aside className="dict-side">
-        <h2>Get this dictionary</h2>
-        <p>
-          In Anki, open <strong>Tools → YomiLens Settings → Dictionaries</strong>,
-          choose <strong>{languageName(dictionary.group)}</strong> and
-          click <strong>Download</strong> next to its name.
-        </p>
-        <p><Link href="/guides/install-dictionary/">Show me how</Link></p>
-        <p>
-          <a href={dictionary.url}>Download the ZIP</a> ({dictionary.size} MB) to use it in Yomitan or
-          import it yourself.
-        </p>
+        <section className="dict-get">
+          <h2>Get this dictionary</h2>
+          <p>
+            In Anki, open <strong>Tools → YomiLens Settings → Dictionaries</strong>,
+            choose <strong>{languageName(dictionary.group)}</strong> and
+            click <strong>Download</strong> next to its name.
+          </p>
+          <p><Link href="/guides/install-dictionary/">Show me how</Link></p>
+          <p>
+            <a href={dictionary.url}>Download the ZIP</a> ({dictionary.size} MB) to use it in Yomitan or
+            import it yourself.
+          </p>
+        </section>
         <h2>Source and license</h2>
         {source && <p>{source}</p>}
         {sample.credit && <p className="dict-credit"><Linked>{sample.credit}</Linked></p>}

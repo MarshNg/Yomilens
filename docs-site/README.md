@@ -47,5 +47,6 @@ has to be done here after a dictionary is published.
   `sample_words.py` are copies from the add-on, and `popup_css.py` takes the
   styles out of its popup. Update them when the popup changes, then run
   `build_previews.py --all`.
-- YomiLens Settings links to `/dictionaries/<id>/`. The id comes from the
+- YomiLens Settings shows `/dictionaries/<id>/?view=anki`, the same page without
+  the site around it, in a window inside Anki. The id comes from the
   download list.

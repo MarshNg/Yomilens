@@ -29,8 +29,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body>
+        {/* YomiLens Settings shows a dictionary page in its own window with ?view=anki&theme=dark. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: 'var q=new URLSearchParams(location.search);if(q.get("view")==="anki"){document.documentElement.dataset.view="anki";document.documentElement.dataset.theme=q.get("theme")==="dark"?"dark":"light"}',
+          }}
+        />
         <a className="skip" href="#content">Skip to content</a>
         <header className="site-bar">
           <div className="site-bar-inner">

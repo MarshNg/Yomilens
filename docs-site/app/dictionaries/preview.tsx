@@ -19,7 +19,7 @@ export default function Preview({ id, entries, css }: Props) {
       <link rel="stylesheet" href="${asset("dict-previews/popup.css")}">
       <style>
         .popup { background: var(--bg); }
-        .wrap { max-width: none; height: auto; max-height: min(620px, 75vh); border-radius: 0; padding: 6px 14px 8px; overflow: auto; }
+        .wrap { max-width: none; height: auto; max-height: var(--preview-height, min(620px, 75vh)); border-radius: 0; padding: 6px 14px 8px; overflow: auto; }
         .kanji-card { margin: 8px 0; }
         .reading-group:not(:has(.r:not(:empty))) { grid-template-columns: minmax(0, 1fr); }
         a:not([href]) { color: inherit; text-decoration: none; cursor: default; }
@@ -30,7 +30,9 @@ export default function Preview({ id, entries, css }: Props) {
 
     const dark = window.matchMedia("(prefers-color-scheme: dark)");
     const setTheme = () => {
-      root.querySelector(".popup")!.className = `popup theme-yomi_cat${dark.matches ? "_night" : ""}`;
+      const { theme } = document.documentElement.dataset; // set in the preview window inside Anki
+      const night = theme ? theme === "dark" : dark.matches;
+      root.querySelector(".popup")!.className = `popup theme-yomi_cat${night ? "_night" : ""}`;
     };
     setTheme();
     dark.addEventListener("change", setTheme);
