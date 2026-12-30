@@ -1169,6 +1169,114 @@
   "updated": ""
  },
  {
+  "id": "art-archaeology-en",
+  "title": "Art & Archaeology (EN)",
+  "description": "6,600 old words for buildings, armour, costume, vases, lace, pigments, heraldry and Christian symbols, with 694 engravings, from J. W. Mollett’s illustrated dictionary of 1883 (public domain)",
+  "size": 19,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-180748/art-archaeology-en.zip",
+  "group": "humanities",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "hippocampus",
+   "heart",
+   "tibia",
+   "patella",
+   "bay",
+   "thymela",
+   "carbonates of copper",
+   "chorus"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "hobson-jobson-en",
+  "title": "Hobson-Jobson (EN)",
+  "description": "Where English got tea, curry, mandarin, typhoon and 2,400 other words and place names of Asia, with dated quotations from old travellers — Yule and Burnell, 1903 edition (public domain). Historical, colonial in tone",
+  "size": 3,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-180748/hobson-jobson-en.zip",
+  "group": "humanities",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "burra-beebee",
+   "inglees",
+   "rupee",
+   "lat",
+   "rajah",
+   "bichana",
+   "kubber",
+   "Divan"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "shiwu-jiyuan-zh-en",
+  "title": "事物紀原 Origins of Things (ZH–EN)",
+  "description": "Where did chopsticks, kites, exams, spinach or New Year firecrackers come from? 1,758 origin notes by the Song scholar Gao Cheng, with short English labels — Kanripo (CC BY-SA 4.0). Old text without punctuation",
+  "size": 1,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-180748/shiwu-jiyuan-zh-en.zip",
+  "group": "humanities",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "書",
+   "火",
+   "人",
+   "学",
+   "二八作",
+   "龙茶",
+   "太常",
+   "义仓"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "bible-people-en-vi",
+  "title": "Bible People (EN, tên tiếng Việt)",
+  "description": "Who is who in the Bible: about 3,100 people, with namesakes kept apart, family links, name meanings, verses, life stories and old pictures of 208 of them. Look up in English or by Vietnamese name — STEPBible.org (CC BY 4.0), Easton, Smith, Hitchcock (public domain)",
+  "size": 8,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261230-201036/bible-people-en-vi.zip",
+  "group": "humanities",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "Moses",
+   "David",
+   "Ruth",
+   "Solomon",
+   "Goliath",
+   "Peter",
+   "Mary Magdalene",
+   "Phi-e-rơ"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
   "id": "cedict-en",
   "title": "CC-CEDICT Chinese–English",
   "description": "~199,000 entries (CC BY-SA 4.0)",
