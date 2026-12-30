@@ -41,13 +41,14 @@ const names: Record<string, string> = {
   science: "Science",
   humanities: "Humanities",
   astrology: "Astrology",
+  divination: "Divination",
   tarot: "Tarot",
   arabic: "Arabic",
   mongolian: "Mongolian",
 };
 const order = Object.keys(names);
 /** Groups that are not a language. */
-export const subjects = ["medicine", "science", "humanities", "astrology", "tarot"];
+export const subjects = ["medicine", "science", "humanities", "astrology", "divination", "tarot"];
 const place = (code: string) => (order.includes(code) ? order.indexOf(code) : order.length);
 
 export const languageName = (code: string) => names[code] ?? code.charAt(0).toUpperCase() + code.slice(1);
