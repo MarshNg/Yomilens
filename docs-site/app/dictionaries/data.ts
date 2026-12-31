@@ -37,6 +37,8 @@ const names: Record<string, string> = {
   grc: "Ancient Greek",
   latin: "Latin",
   fa: "Persian",
+  hindi: "Hindi",
+  sanskrit: "Sanskrit",
   medicine: "Medicine",
   science: "Science",
   humanities: "Humanities",
