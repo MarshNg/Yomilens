@@ -99,6 +99,8 @@ WORDS = {
     "tay-du-ky-zh-vi-en": _words("孫悟空,豬八戒,唐僧,牛魔王,鐵扇公主,人參果,五行山,芭蕉扇"),
     "thuy-hu-zh-vi-en": _words("宋江,武松,魯智深,林沖,李逵,潘金蓮,智取生辰綱,替天行道"),
     "lieu-trai-zh-vi-en": _words("聶小倩,畫皮,嬰寧,勞山道士,促織,陸判,阿寶,燕赤霞"),
+    "than-khuc-en-vi": _words("Beatrice,Virgil,Francesca da Rimini,Charon,Ugolino,limbo,Minos,Celestial Rose"),
+    "shakespeare-en-vi": _words("Hamlet,Falstaff,Lady Macbeth,Caliban,green-eyed monster,wherefore,sea change,all the world's a stage"),
     "encyclopaedia-of-occultism-en": _words("witchcraft,kabala,John Dee,Abraxas,Paracelsus,Cagliostro,pentagram,grimoire"),
     "ten-thousand-dreams-en": _words("snakes,teeth,water,flying,cat,fire,wedding,ghost"),
     "palmistry-cheiro-en": _words("line of life,line of head,line of heart,line of destiny,thumb,mount of Venus,square hand,girdle of Venus"),
