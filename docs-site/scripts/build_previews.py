@@ -86,6 +86,8 @@ WORDS = {
     "greek-roman-mythology-en": _words("Zeus,Athena,Medusa,Hercules,Persephone,Orpheus,Achilles,Minotaur"),
     "norse-mythology-en": _words("Odin,Thor,Loki,Freyja,Ragnarok,Fenrir,Valkyries,Valhalla"),
     "egyptian-mythology-en": _words("Osiris,Isis,Anubis,Ra,Thoth,Horus,Bastet,Hathor"),
+    "chinese-mythology-zh-en": _words("嫦娥,盤古,女媧,白澤,精衛,相柳,西王母,龍馬"),
+    "hindu-mythology-en": _words("Shiva,Vishnu,Ganesha,Rama,Draupadi,Surya,Kalki,Hanuman"),
     "hong-lau-mong-zh-vi-en": _words("林黛玉,賈寶玉,薛寶釵,王熙鳳,通靈寶玉,金陵十二釵,葬花吟,劉姥姥"),
     "truyen-kieu-vi-en": _words("Thúy Kiều,Kim Trọng,Từ Hải,Hoạn Thư,Sở Khanh,Tú Bà,bể dâu,Đạm Tiên"),
     "tam-quoc-zh-vi-en": _words("關羽,曹操,諸葛亮,貂蟬,桃園結義,空城計,三顧茅廬,赤兔馬"),
