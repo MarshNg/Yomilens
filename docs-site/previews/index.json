@@ -3142,7 +3142,7 @@
   "title": "Hindi–English (Wiktionary)",
   "description": "18,400 words with romanisation, gender, pronunciation, examples and Urdu spelling, plus inflected forms — English Wiktionary (CC BY-SA 4.0)",
   "size": 3,
-  "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/hindi-english.zip",
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261231-062343/hindi-english.zip",
   "group": "hindi",
   "from": [
    "hindi"
@@ -3169,7 +3169,7 @@
   "title": "Sanskrit–English (DCS)",
   "description": "147,900 words in Devanagari and romanisation with short meanings, plus inflected forms and joined words split into their parts — Digital Corpus of Sanskrit, Oliver Hellwig (CC BY 4.0)",
   "size": 25,
-  "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/sanskrit-english.zip",
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261231-062343/sanskrit-english.zip",
   "group": "sanskrit",
   "from": [
    "sanskrit"
@@ -3187,6 +3187,87 @@
    "शान्ति",
    "गच्छति",
    "योगश्चित्तवृत्तिनिरोधः"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "mitra-sa-zh",
+  "title": "梵漢佛典詞典（MITRA）",
+  "description": "28,500 Buddhist Sanskrit words with the classical Chinese translations used for them, how often, and examples from the sutras, plus inflected forms — MITRA-lexicon (CC BY-SA 4.0)",
+  "size": 9,
+  "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/sanskrit-chinese.zip",
+  "group": "sanskrit",
+  "from": [
+   "sanskrit"
+  ],
+  "to": [
+   "zh"
+  ],
+  "kind": "",
+  "words": [
+   "निर्वाण",
+   "करुणा",
+   "बोधिसत्त्व",
+   "कुलपुत्र",
+   "प्रज्ञा",
+   "शून्यता",
+   "तथागत",
+   "गच्छति"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "mitra-sa-vi",
+  "title": "Phạn–Việt (Phật điển)",
+  "description": "28,500 Buddhist Sanskrit words with Vietnamese meanings for the common ones (translated with AI help), Hán Việt readings, Chinese translations and examples, plus inflected forms — MITRA-lexicon (CC BY-SA 4.0)",
+  "size": 10,
+  "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/sanskrit-vietnamese.zip",
+  "group": "sanskrit",
+  "from": [
+   "sanskrit"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "निर्वाण",
+   "करुणा",
+   "बोधिसत्त्व",
+   "कुलपुत्र",
+   "प्रज्ञा",
+   "शून्यता",
+   "तथागत",
+   "गच्छति"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "wiktionary-hi-vi",
+  "title": "Hindi–Việt (Wiktionary)",
+  "description": "The 3,300 most common Hindi words with Vietnamese meanings (translated with AI help), romanisation, gender and examples, plus inflected forms — English Wiktionary (CC BY-SA 4.0)",
+  "size": 1,
+  "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/hindi-vietnamese.zip",
+  "group": "hindi",
+  "from": [
+   "hindi"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "पानी",
+   "दोस्त",
+   "किताब",
+   "ख़ुशी",
+   "सपना",
+   "चाँद",
+   "सीखना",
+   "लड़कों"
   ],
   "picture": null,
   "updated": ""
