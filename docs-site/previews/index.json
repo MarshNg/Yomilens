@@ -1358,6 +1358,60 @@
   "updated": ""
  },
  {
+  "id": "chinese-mythology-zh-en",
+  "title": "中國神話 Chinese Mythology (ZH–EN)",
+  "description": "Gods, immortals, sages, sacred animals and strange creatures of Chinese myth: 328 entries with short summaries, 80 pictures and quotes from old Chinese books. Find them by characters, pinyin, English or Vietnamese name — Werner, 1922, 山海經 and other old books (public domain)",
+  "size": 2,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261231-043807/chinese-mythology-zh-en.zip",
+  "group": "humanities",
+  "from": [
+   "zh"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "嫦娥",
+   "盤古",
+   "女媧",
+   "白澤",
+   "精衛",
+   "相柳",
+   "西王母",
+   "龍馬"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "hindu-mythology-en",
+  "title": "Hindu Mythology (EN)",
+  "description": "Gods, avatars, heroes, sages, demons, places and books of Hindu tradition: 1,865 entries, the main ones with a short summary, and 44 pictures, among them colour prints of the Ravi Varma Press. Find them by old or modern spelling (Siva, Shiva) — Dowson, 1879, and Mackenzie, 1913 (public domain)",
+  "size": 2,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261231-043807/hindu-mythology-en.zip",
+  "group": "humanities",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "en"
+  ],
+  "kind": "",
+  "words": [
+   "Shiva",
+   "Vishnu",
+   "Ganesha",
+   "Rama",
+   "Draupadi",
+   "Surya",
+   "Kalki",
+   "Hanuman"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
   "id": "cedict-en",
   "title": "CC-CEDICT Chinese–English",
   "description": "~199,000 entries (CC BY-SA 4.0)",
