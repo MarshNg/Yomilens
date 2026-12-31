@@ -3196,7 +3196,7 @@
   "title": "梵漢佛典詞典（MITRA）",
   "description": "28,500 Buddhist Sanskrit words with the classical Chinese translations used for them, how often, and examples from the sutras, plus inflected forms — MITRA-lexicon (CC BY-SA 4.0)",
   "size": 9,
-  "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/sanskrit-chinese.zip",
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261231-071311/sanskrit-chinese.zip",
   "group": "sanskrit",
   "from": [
    "sanskrit"
@@ -3223,7 +3223,7 @@
   "title": "Phạn–Việt (Phật điển)",
   "description": "28,500 Buddhist Sanskrit words with Vietnamese meanings for the common ones (translated with AI help), Hán Việt readings, Chinese translations and examples, plus inflected forms — MITRA-lexicon (CC BY-SA 4.0)",
   "size": 10,
-  "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/sanskrit-vietnamese.zip",
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261231-071311/sanskrit-vietnamese.zip",
   "group": "sanskrit",
   "from": [
    "sanskrit"
@@ -3250,7 +3250,7 @@
   "title": "Hindi–Việt (Wiktionary)",
   "description": "The 3,300 most common Hindi words with Vietnamese meanings (translated with AI help), romanisation, gender and examples, plus inflected forms — English Wiktionary (CC BY-SA 4.0)",
   "size": 1,
-  "url": "https://raw.githubusercontent.com/MarshNg/yomilens-dictionaries/main/hindi-vietnamese.zip",
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261231-071311/hindi-vietnamese.zip",
   "group": "hindi",
   "from": [
    "hindi"
@@ -3430,6 +3430,60 @@
    "陸判",
    "阿寶",
    "燕赤霞"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "than-khuc-en-vi",
+  "title": "Thần Khúc · Divine Comedy (EN–VI)",
+  "description": "Companion to Dante’s Divine Comedy: 198 characters and where Dante meets them, 105 circles, terraces, heavens, images and famous lines, with the Italian verse and Longfellow’s translation, and 110 Gustave Doré pictures; fates stay hidden until you open them. Explained in Vietnamese and English by YomiLens (AI-assisted)",
+  "size": 7,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261231-071705/than-khuc-en-vi.zip",
+  "group": "humanities",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "Beatrice",
+   "Virgil",
+   "Francesca da Rimini",
+   "Charon",
+   "Ugolino",
+   "limbo",
+   "Minos",
+   "Celestial Rose"
+  ],
+  "picture": "1.webp",
+  "updated": ""
+ },
+ {
+  "id": "shakespeare-en-vi",
+  "title": "Shakespeare (EN–VI)",
+  "description": "Companion to Shakespeare: 38 plays and the sonnets, 174 characters, 131 famous lines and phrases, 496 old words with lines from the plays, and 104 old pictures; endings stay hidden until you open them. Explained in Vietnamese and English by YomiLens (AI-assisted)",
+  "size": 3,
+  "url": "https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261231-071705/shakespeare-en-vi.zip",
+  "group": "humanities",
+  "from": [
+   "en"
+  ],
+  "to": [
+   "vi"
+  ],
+  "kind": "",
+  "words": [
+   "Hamlet",
+   "Falstaff",
+   "Lady Macbeth",
+   "Caliban",
+   "green-eyed monster",
+   "wherefore",
+   "sea change",
+   "all the world's a stage"
   ],
   "picture": "1.webp",
   "updated": ""
