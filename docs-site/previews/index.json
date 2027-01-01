@@ -1952,6 +1952,114 @@
   "updated": "2026-12-23T11:28:25Z"
  },
  {
+  "id": "jmdict-german",
+  "title": "JMdict Japanese–German",
+  "description": "171k words, the largest after English — JMdict, EDRDG; German meanings: WaDoku, Ulrich Apel (free non-commercial use)",
+  "size": 6,
+  "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_german.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "de"
+  ],
+  "kind": "",
+  "words": [
+   "懐かしい",
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "jmdict-russian",
+  "title": "JMdict Japanese–Russian",
+  "description": "93k words, many with usage notes — JMdict, EDRDG; Russian meanings: Warodai (CC BY-NC-ND 3.0)",
+  "size": 3,
+  "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_russian.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "ru"
+  ],
+  "kind": "",
+  "words": [
+   "懐かしい",
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "jmdict-dutch",
+  "title": "JMdict Japanese–Dutch",
+  "description": "57k words with detailed meanings — JMdict, EDRDG; Dutch meanings: Waran Jiten, KU Leuven (Creative Commons, non-commercial)",
+  "size": 3,
+  "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_dutch.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "dutch"
+  ],
+  "kind": "",
+  "words": [
+   "懐かしい",
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "jmdict-spanish",
+  "title": "JMdict Japanese–Spanish",
+  "description": "47k words — JMdict, EDRDG; Spanish meanings: Hispadic and RUI",
+  "size": 1,
+  "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/JMdict_spanish.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "es"
+  ],
+  "kind": "",
+  "words": [
+   "懐かしい",
+   "約束",
+   "食べる",
+   "桜",
+   "頑張る",
+   "優しい",
+   "図書館",
+   "夢"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
   "id": "ja-zh-wordnet-cn",
   "title": "日中辞典 · 简体 (WordNet)",
   "description": "69k words with Simplified Chinese for each meaning and a short Japanese explanation, matched automatically — Japanese WordNet, Chinese Open Wordnet, CC-CEDICT, JMdict (CC BY-SA 4.0)",
@@ -2136,6 +2244,48 @@
    "食",
    "心",
    "海"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "kanjidic-es",
+  "title": "KANJIDIC Spanish",
+  "description": "2.5k kanji with Spanish meanings — EDRDG (CC BY-SA 4.0)",
+  "size": 0.3,
+  "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/KANJIDIC_spanish.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "es"
+  ],
+  "kind": "Kanji",
+  "words": [
+   "桜",
+   "夢"
+  ],
+  "picture": null,
+  "updated": ""
+ },
+ {
+  "id": "kanjidic-pt",
+  "title": "KANJIDIC Portuguese",
+  "description": "1.9k kanji with Portuguese meanings — EDRDG (CC BY-SA 4.0)",
+  "size": 0.3,
+  "url": "https://github.com/yomidevs/jmdict-yomitan/releases/latest/download/KANJIDIC_portuguese.zip",
+  "group": "ja",
+  "from": [
+   "ja"
+  ],
+  "to": [
+   "pt"
+  ],
+  "kind": "Kanji",
+  "words": [
+   "桜",
+   "夢"
   ],
   "picture": null,
   "updated": ""

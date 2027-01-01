@@ -1,0 +1,14 @@
+{
+ "entries": [
+  {
+   "word": "桜",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>桜</div><div class='kanji-main'><div class='kanji-meaning'>cerezo; flor de cerezo</div><div class='kanji-row'><span class='kanji-label'>On:</span> オウ ヨウ</div><div class='kanji-row'><span class='kanji-label'>Kun:</span> さくら</div><div class='kanji-row'><span class='kanji-label'>Tags:</span> jouyou</div><div class='kanji-meta'><span class='kanji-pill'>strokes: 10</span><span class='kanji-pill'>grade: 5</span><span class='kanji-pill'>jlpt: 1</span><span class='kanji-pill'>freq: 1237</span><span class='kanji-pill'>skip: 1-4-6</span></div><div class='kanji-src'>KANJIDIC Spanish</div></div></div></div>"
+  },
+  {
+   "word": "夢",
+   "html": "<div class='kanji-card'><div class='kanji-head'><div class='kanji-char'>夢</div><div class='kanji-main'><div class='kanji-meaning'>sueño; visión; ilusión</div><div class='kanji-row'><span class='kanji-label'>On:</span> ム ボウ</div><div class='kanji-row'><span class='kanji-label'>Kun:</span> ゆめ ゆめ.みる くら.い</div><div class='kanji-row'><span class='kanji-label'>Tags:</span> jouyou</div><div class='kanji-meta'><span class='kanji-pill'>strokes: 13</span><span class='kanji-pill'>grade: 5</span><span class='kanji-pill'>jlpt: 2</span><span class='kanji-pill'>freq: 943</span><span class='kanji-pill'>skip: 2-8-5</span></div><div class='kanji-src'>KANJIDIC Spanish</div></div></div></div>"
+  }
+ ],
+ "css": "",
+ "credit": "This publication has included material from the JMdict (EDICT, etc.) dictionary files in accordance with the licence provisions of the Electronic Dictionaries Research Group. See http://www.edrdg.org/"
+}

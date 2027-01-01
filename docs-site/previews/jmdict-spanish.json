@@ -1,0 +1,38 @@
+{
+ "entries": [
+  {
+   "word": "懐かしい",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>懐かしい</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>JMdict Japanese–Spanish</div></div><div class='reading-group'><div class='reading-column'><span class='r'>なつかしい</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>adj-i</span><span class='entry-tag'>⭐ ichi news12k</span></div>extrañarechar de menos</div></div></div></div></div></div>"
+  },
+  {
+   "word": "約束",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>約束</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>JMdict Japanese–Spanish</div></div><div class='reading-group'><div class='reading-column'><span class='r'>やくそく</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n vs vt</span><span class='entry-tag'>⭐ ichi news3k</span></div>promesacitacompromiso</div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>n vs vt</span><span class='entry-tag'>⭐ ichi news3k</span></div>convenciónregla</div></div></div></div></div></div>"
+  },
+  {
+   "word": "食べる",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>食べる</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>JMdict Japanese–Spanish</div></div><div class='reading-group'><div class='reading-column'><span class='r'>たべる</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>v1 vt</span><span class='entry-tag'>⭐ ichi news13k</span></div>comer</div></div></div></div></div></div>"
+  },
+  {
+   "word": "桜",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>桜</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>JMdict Japanese–Spanish</div></div><div class='reading-group'><div class='reading-column'><span class='r'>さくら</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n</span><span class='entry-tag'>⭐ ichi news2k</span></div>cerezo</div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>n</span><span class='entry-tag'>⭐ ichi news2k</span></div>señuelocómplice</div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>3.</span><span class='entry-tag'>n</span><span class='entry-tag'>⭐ ichi news2k</span></div>aplaudiente escondido</div></div></div></div></div></div>"
+  },
+  {
+   "word": "頑張る",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>頑張る</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>JMdict Japanese–Spanish</div></div><div class='reading-group'><div class='reading-column'><span class='r'>がんばる</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>v5r vi</span><span class='entry-tag'>⭐ ichi news12k ateji</span></div>persistirinsistirmantenerse firmedar lo mejor de uno mismo</div></div></div></div></div></div>"
+  },
+  {
+   "word": "優しい",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>優しい</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>JMdict Japanese–Spanish</div></div><div class='reading-group'><div class='reading-column'><span class='r'>やさしい</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>adj-i</span><span class='entry-tag'>⭐ ichi news7k</span></div>tiernobuenogentilagraciadoafectuosoamableafable</div></div></div></div></div></div>"
+  },
+  {
+   "word": "図書館",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>図書館</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>JMdict Japanese–Spanish</div></div><div class='reading-group'><div class='reading-column'><span class='r'>としょかん</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n</span><span class='entry-tag'>⭐ ichi news3k</span></div>biblioteca</div></div></div></div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>JMdict Japanese–Spanish</div></div><div class='reading-group'><div class='reading-column'><span class='r'>ずしょかん</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>n</span><span class='entry-tag'>⛬</span></div>biblioteca</div></div></div></div></div></div>"
+  },
+  {
+   "word": "夢",
+   "html": "<div class='term'><div class='term-title-row'><div class='t'>夢</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>JMdict Japanese–Spanish</div></div><div class='reading-group'><div class='reading-column'><span class='r'>ゆめ</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span><span class='entry-tag'>⭐ ichi news1k</span></div>sueño</div></div></div></div></div></div>"
+  }
+ ],
+ "css": "",
+ "credit": "This publication has included material from the JMdict (EDICT, etc.) dictionary files in accordance with the licence provisions of the Electronic Dictionaries Research Group. See http://www.edrdg.org/"
+}
