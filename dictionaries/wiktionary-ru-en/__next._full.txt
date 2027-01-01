@@ -1,0 +1,338 @@
+1:"$Sreact.fragment"
+2:I[22016,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],""]
+3:I[36929,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+4:I[39756,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+5:I[37457,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+7:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+b:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"ViewportBoundary"]
+d:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"MetadataBoundary"]
+f:I[68027,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default",1]
+:HL["/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","style"]
+:HC["/",""]
+:HL["/Yomilens/favicon.svg","image"]
+:HL["/Yomilens/cat/not-found.svg","image"]
+0:{"P":null,"c":["","dictionaries","wiktionary-ru-en",""],"q":"","i":false,"f":[[["",{"children":["dictionaries",{"children":[["id","wiktionary-ru-en","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"var q=new URLSearchParams(location.search);if(q.get(\"view\")===\"anki\"){document.documentElement.dataset.view=\"anki\";document.documentElement.dataset.theme=q.get(\"theme\")===\"dark\"?\"dark\":\"light\"}"}}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],["$","header",null,{"className":"site-bar","children":["$","div",null,{"className":"site-bar-inner","children":[["$","$L2",null,{"className":"brand","href":"/","children":[["$","img",null,{"src":"/Yomilens/favicon.svg","width":36,"height":36,"alt":""}],"YomiLens"]}],["$","$L3",null,{}],["$","a",null,{"className":"get","href":"https://ankiweb.net/shared/info/1807906393","children":"Get the add-on"}]]}]}],["$","main",null,{"id":"content","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"page","children":["$","header",null,{"className":"page-head","children":[["$","div",null,{"children":[["$","h1",null,{"children":"This page is not here"}],["$","p",null,{"children":["A dictionary added today may not have its page yet. See ",["$","$L2",null,{"href":"/dictionaries/","children":"all dictionaries"}]," or ",["$","$L2",null,{"href":"/guides/","children":"all guides"}],"."]}]]}],["$","img",null,{"className":"cat ","src":"/Yomilens/cat/not-found.svg","alt":""}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"children":[["$","p",null,{"children":"YomiLens reads Yomitan and Yomichan dictionaries. Dictionary data comes from EDRDG, Jitendex, CC-CEDICT, Open English WordNet, LingLook / Phong Phan, Free Vietnamese Dictionary Project, LisaanMasry and other open projects."}],["$","p",null,{"className":"footer-links","children":[["$","a",null,{"href":"https://ankiweb.net/shared/info/1807906393","children":"AnkiWeb"}],["$","$L2",null,{"href":"/dictionaries/","children":"Dictionaries"}],["$","a",null,{"href":"https://github.com/MarshNg/Yomilens","children":"GitHub"}],["$","a",null,{"href":"https://github.com/MarshNg/Yomilens/issues","children":"Report a problem"}]]}]]}]}]]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/179omaqz8~.u0.js","async":true,"nonce":"$undefined"}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],{},null,false,null]},null,false,"$@a"]},null,false,"$@a"]},null,false,null],["$","$1","h",{"children":[null,["$","$Lb",null,{"children":"$Lc"}],["$","div",null,{"hidden":true,"children":["$","$Ld",null,{"children":["$","$8",null,{"name":"Next.Metadata","children":"$Le"}]}]}],null]}],false]],"m":"$undefined","G":["$f",[["$","link","0",{"rel":"stylesheet","href":"/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qgZkb8IFhNYr0-r19AgW4"}
+10:[]
+a:"$W10"
+11:I[5014,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+12:I[90002,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+13:T1802,<div class='term'><div class='term-title-row'><div class='t'>небо</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Russian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'>не́бо</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n inanim neut</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">не́бо • (nébo) n inan (genitive не́ба, nominative plural небеса́, genitive plural небе́с, relational adjective небе́сный)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Borrowed from Old Church Slavonic небо (nebo), from Proto-Slavic *nebo. Doublet of нёбо (njóbo), the inherited East Slavic form.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>sky<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">на <span data-sc-content="bold-text" class="yomi-bold-text">не́бе</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">in the sky</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">копти́ть <span data-sc-content="bold-text" class="yomi-bold-text">не́бо</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">to waste one's life (lit. to soot the sky)</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">небо</span> в кле́точку</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">the <span data-sc-content="bold-text" class="yomi-bold-text">sky</span> seen through a checkered grid of bars (in a prison)</div></div></div></details></div></li><li><div>heaven, firmament<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">О́тче наш, су́щий на <span data-sc-content="bold-text" class="yomi-bold-text">небеса́х</span>!</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">Our Father, who art in <span data-sc-content="bold-text" class="yomi-bold-text">heaven</span>!</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">ме́жду <span data-sc-content="bold-text" class="yomi-bold-text">не́бом</span> и землёй</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">between heaven and earth; in an uncertain situation</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">как <span data-sc-content="bold-text" class="yomi-bold-text">не́бо</span> и земля́ / отлича́ться как <span data-sc-content="bold-text" class="yomi-bold-text">не́бо</span> от земли́</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">worlds apart; like night and day</div></div></div></details></div></li><li><div>air<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">под откры́тым <span data-sc-content="bold-text" class="yomi-bold-text">не́бом</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">in the open (air); under the open sky</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">с <span data-sc-content="bold-text" class="yomi-bold-text">не́ба</span> свали́ться</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">to appear out of the blue</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/небо#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>14:Tda1,<div class='term'><div class='term-title-row'><div class='t'>дождь</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Russian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n inanim masc</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">дождь • (doždʹ) m inan (genitive дождя́, nominative plural дожди́, genitive plural дожде́й, relational adjective дождево́й, diminutive до́ждик or до́ждичек, augmentative дожди́на or дожди́ще)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Old East Slavic дъждь (dŭždĭ), from Proto-Slavic *dъždžь, with spelling from Church Slavonic.<br>Doublet of дожж (dožž, “rain (obsolete)”), from дъжжь (dŭžžĭ), from the same Proto-Slavic etymon.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>rain<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">Дождь</span> идёт.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">It’s raining.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">Мы прие́хали в Жене́ву под <span data-sc-content="bold-text" class="yomi-bold-text">дождё́м</span>, но́чью, но к рассве́ту от <span data-sc-content="bold-text" class="yomi-bold-text">дождя́</span> оста́лась то́лько све́жесть в во́здухе.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">We came to Geneva in the <span data-sc-content="bold-text" class="yomi-bold-text">rain</span>, by night; yet at dawn there was left from the <span data-sc-content="bold-text" class="yomi-bold-text">rain</span> only freshness in the air.</div><div data-sc-content="example-sentence-c" class="yomi-example-sentence-c" lang="en">1901, Иван Бунин [Ivan Bunin], Тишина [Silence]</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/дождь#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>15:Td3d,<div class='term'><div class='term-title-row'><div class='t'>музыка</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Russian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'>му́зыка</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem inanim</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">му́зыка • (múzyka) f inan (genitive му́зыки, nominative plural му́зыки, genitive plural му́зык, relational adjective музыка́льный, diminutive му́зычка, expressive term музло́ or музо́н)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Borrowed from Polish muzyka. Further from Latin mūsica, from Ancient Greek μουσική (mousikḗ). Also a dated poetic variant музы́ка is known (via French, now humorous and expressive). Displaced гудьба́ (gudʹbá) (a verbal noun of гуде́ть (gudétʹ), akin to гудо́к (gudók), гу́сли (gúsli); compare Czech hudba, Polish gędźba).<br>Note natively formed Serbo-Croatian глазба, Slovene glasba (i.e. гласьба (голосьба), a verbal noun of гласи́ть (glasítʹ) (голоси́ть (golosítʹ)), akin to глас (glas) (го́лос (gólos))).</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>music<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">Бетхо́вен жив и <span data-sc-content="bold-text" class="yomi-bold-text">му́зыка</span> лети́т сквозь этажи́<br>Сего́дня у́тром так прекра́сна жизнь</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">Beethoven is alive and the music is flying through the floors<br>So beautiful is life this morning</div><div data-sc-content="example-sentence-c" class="yomi-example-sentence-c" lang="en">2007, “Бетхо́вен [Betxóven, Beethoven]”, performed by Сплин (Splean)</div></div></div></details></div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="register" class="yomi-tag">col</span></div>business</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/музыка#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>16:T23e6,<div class='term'><div class='term-title-row'><div class='t'>дом</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Russian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n inanim masc</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">дом • (dom) m inan (genitive до́ма, nominative plural дома́ or до́мы^*, genitive plural домо́в, relational adjective дома́шний or домово́й or домо́вый, diminutive до́мик or домо́к or дому́шка, augmentative доми́ще or доми́на, pejorative доми́шко)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Old East Slavic домъ (domŭ, “house; home”), from Proto-Slavic *dȍmъ (“house; home”), from Proto-Balto-Slavic *damús, from Proto-Indo-European *dṓm (“home; house”)</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>house, building (a residential building)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">обы́скивать <span data-sc-content="bold-text" class="yomi-bold-text">дом</span> за <span data-sc-content="bold-text" class="yomi-bold-text">до́мом</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">to search <span data-sc-content="bold-text" class="yomi-bold-text">house</span> by <span data-sc-content="bold-text" class="yomi-bold-text">house</span></div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">кварти́рный <span data-sc-content="bold-text" class="yomi-bold-text">дом</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">apartment <span data-sc-content="bold-text" class="yomi-bold-text">building</span>; <span data-sc-content="bold-text" class="yomi-bold-text">block</span> of flats</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">Дом</span> име́л тот немно́го неве́рный вид, како́й быва́ет, когда́ там, внутри́, спят лю́ди.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">The <span data-sc-content="bold-text" class="yomi-bold-text">house</span> had that slightly uncertain look that can happen when there are people sleeping inside.</div></div></div></details></div></li><li><div>house, home (as part of a name of an establishment)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">изда́тельский <span data-sc-content="bold-text" class="yomi-bold-text">дом</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">publishing <span data-sc-content="bold-text" class="yomi-bold-text">house</span></div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">сумасше́дший <span data-sc-content="bold-text" class="yomi-bold-text">дом</span> / дур<span data-sc-content="bold-text" class="yomi-bold-text">до́м</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">insane <span data-sc-content="bold-text" class="yomi-bold-text">asylum</span>; mad<span data-sc-content="bold-text" class="yomi-bold-text">house</span></div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">дом</span> о́тдыха</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">holiday <span data-sc-content="bold-text" class="yomi-bold-text">resort</span></div></div></div></details></div></li><li><div>plot (in some street addresses: a group of buildings sharing the same street number)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">Моско́вское шоссе́, <span data-sc-content="bold-text" class="yomi-bold-text">дом</span> 123, ко́рпус 2, кварти́ра 10</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">123 Moskovskoye highway, building 2, apartment 10</div></div></div></details></div></li><li><div>home<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">родно́й <span data-sc-content="bold-text" class="yomi-bold-text">дом</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">native <span data-sc-content="bold-text" class="yomi-bold-text">home</span></div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">Дом</span> англича́нина — его́ кре́пость.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">An Englishman's <span data-sc-content="bold-text" class="yomi-bold-text">home</span> is his castle.</div></div></div></details></div></li><li><div>dynasty, noble house<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">дом</span> Рома́новых</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">the Romanov <span data-sc-content="bold-text" class="yomi-bold-text">dynasty</span></div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">чума́ на о́ба ва́ши <span data-sc-content="bold-text" class="yomi-bold-text">до́ма</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">a plague on both your <span data-sc-content="bold-text" class="yomi-bold-text">houses</span></div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/дом#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>17:T17c3,<div class='term'><div class='term-title-row'><div class='t'>друг</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Russian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n animate masc</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">друг • (drug) m anim (genitive дру́га, nominative plural друзья́, genitive plural друзе́й, female equivalent подру́га, relational adjective дру́жеский, diminutive дружо́к, augmentative дружи́ще, expressive term друга́н)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Proto-Slavic *drugъ, from Proto-Balto-Slavic *draugás, from Proto-Indo-European *dʰrewgʰ-.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>close friend<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">Я хочу́ име́ть <span data-sc-content="bold-text" class="yomi-bold-text">друзе́й</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">I want to have friends.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">бли́зкий <span data-sc-content="bold-text" class="yomi-bold-text">друг</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">close friend</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">стари́нный <span data-sc-content="bold-text" class="yomi-bold-text">друг</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">very old friend</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/друг#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>n animate masc uncount</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">друг • (drug) m anim (genitive дру́га, uncountable)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Originally the predicative (short) form of друго́й (drugój, “another”).</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>other, another<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">друг в дру́га</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">one another; each other</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">друг дру́га</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">one another; each other</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">друг дру́гу</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">to one another; to each other</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/друг#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>3.</span></div><div class='structured-gloss'><div data-sc-content="wt-form" class="yomi-wt-form">→ <a href="?q=подруга&amp;wildcards=off">подруга</a><span data-sc-content="wt-inf" class="yomi-wt-inf"> masculine</span></div></div></div></div></div></div></div></div>18:Tc05,<div class='term'><div class='term-title-row'><div class='t'>луна</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Russian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'>луна́</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem inanim</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">луна́ • (luná) f inan (genitive луны́, nominative plural лу́ны, genitive plural лун, relational adjective лу́нный)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Old East Slavic луна (luna, “moon”), from Proto-Slavic *luna (“moon”).</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>moon (the Moon, the satellite of planet Earth)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">Звонки́ телефо́нные под <span data-sc-content="bold-text" class="yomi-bold-text">луно́й</span>,<br>Грани́цы усло́вные, я с тобо́й...</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">Zemfira</div><div data-sc-content="example-sentence-c" class="yomi-example-sentence-c" lang="en">2007, Земфира [Zemfira], “Мы разбиваемся [My razbivajemsja]”, in Спасибо</div></div></div></details></div></li><li><div>moon (any substantially sized natural satellite of a planet)</div></li></ol><div data-sc-content="related-words" class="yomi-related-words" lang="ru"><div data-sc-content="synonyms" class="yomi-synonyms"><ul data-sc-content="synonyms-list" class="yomi-synonyms-list"><li data-sc-content="synonym-item" class="yomi-synonym-item">Луна́</li><li data-sc-content="synonym-item" class="yomi-synonym-item">ме́сяц</li><li data-sc-content="synonym-item" class="yomi-synonym-item">есте́ственный спу́тник</li></ul></div></div><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/луна#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>19:T6e4,<div class='term'><div class='term-title-row'><div class='t'>любовь</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Russian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'>любо́вь</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem inanim</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">любо́вь • (ljubóvʹ) f inan (genitive любви́, nominative plural любви́, genitive plural любве́й, relational adjective любо́вный)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Old East Slavic любꙑ (ljuby), from Proto-Slavic *ľuby, from Proto-Indo-European *lewbʰ-.<br>Cognates include Sanskrit लोभ (lobha, “desire, cupidity”) and English love.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>love</div></li><li><div>affection</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/любовь#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>1a:T79d,<div class='term'><div class='term-title-row'><div class='t'>погода</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Russian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'>пого́да</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem inanim</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">пого́да • (pogóda) f inan (genitive пого́ды, nominative plural пого́ды, genitive plural пого́д, relational adjective пого́дный, diminutive пого́дка)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Old East Slavic погода (pogoda), from Proto-Slavic *pogoda.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">meteo</span></div>weather</div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="usage" class="yomi-tag">dialect</span></div>bad weather</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/погода#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>1b:T2d53,/* Tags: top-level and inner tags share one chip look.
+   Category colouring is only valid for top-level tags
+   https://github.com/yomidevs/yomitan/blob/master/docs/making-yomitan-dictionaries.md
+   So we need to add them again for the relevant categories used in inner tags.
+   The dictionary tag keeps Yomitan's own pill and purple.
+   Data-category is locale independent. */
+.tag:not([data-category$='dictionary']) .tag-label,
+div[data-sc-content="tags"] span {
+    background-color: rgba(128, 128, 128, 0.2);
+    border: 1px solid rgba(128, 128, 128, 0.45);
+    border-radius: 1em;
+    color: inherit;
+}
+.tag:not([data-category$='dictionary']) .tag-label {
+    padding: 0.1em 0.55em;
+}
+.tag {
+    min-height: 0;
+}
+.tag:not([data-category$='dictionary']) .tag-label-content {
+    font-size: 0.9em;
+    font-weight: normal;
+    line-height: 1.2;
+}
+div[data-sc-content="tags"] {
+    display: inline;
+}
+div[data-sc-content="tags"]:has(> span:nth-child(4)) {
+    display: block;
+    margin-bottom: 0.15em;
+}
+div[data-sc-content="tags"] span {
+    font-size: 0.8em;
+    color: var(--text-color-light3, #777);
+    padding: 0.1em 0.55em;
+    word-break: keep-all;
+    cursor: help;
+    margin-right: 0.4em;
+}
+.tag[data-category='frequent'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="frequent"] {
+    background-color: rgba(91, 192, 222, 0.25);
+    border-color: rgba(91, 192, 222, 0.65);
+}
+.tag[data-category='archaism'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="archaism"] {
+    background-color: rgba(217, 83, 79, 0.22);
+    border-color: rgba(217, 83, 79, 0.65);
+}
+.tag[data-category='gender-feminine'] .tag-label {
+    background-color: rgba(202, 77, 147, 0.22);
+    border-color: rgba(202, 77, 147, 0.65);
+}
+.tag[data-category='gender-masculine'] .tag-label {
+    background-color: rgba(77, 130, 232, 0.22);
+    border-color: rgba(77, 130, 232, 0.65);
+}
+.tag[data-category='gender-neuter'] .tag-label {
+    background-color: rgba(64, 172, 101, 0.22);
+    border-color: rgba(64, 172, 101, 0.65);
+}
+div[data-sc-content="extra-info"] {
+    margin-left: 0.5em;
+}
+div[data-sc-content="example-sentence"] {
+    background-color: color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent);
+    border-color: var(--text-color, var(--fg, #333));
+    border-style: none none none solid;
+    border-radius: 0.4rem;
+    border-width: calc(3em / var(--font-size-no-units, 14));
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.1rem 0.5rem;
+}
+span[data-sc-content="bold-text"] {
+    font-weight: bold;
+    color: #2e9e2e;
+    color: color-mix(in srgb, lime, var(--text-color, var(--fg, #333)));
+}
+div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+div[data-sc-content="example-sentence-b"] {
+    font-size: 0.8em;
+}
+div[data-sc-content="example-sentence-c"] {
+    font-size: 0.75em;
+    text-align: right;
+}
+/* CJK glyphs are denser, so they get larger sizes and more line height.
+   Wiktionary does the same per script: Hani/Hans/Hant, Hira/Jpan/Kana and Hang/Kore are 120%
+   (with line-height 1 on the span), while Latin, Cyrillic and Greek are left alone
+   https://en.wiktionary.org/wiki/MediaWiki:Gadget-LanguagesAndScripts.css
+   wty writes an explicit lang on these containers, so the rules select on the real language. */
+div[data-sc-content="example-sentence-a"]:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+    line-height: 1.19;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)),
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+}
+/* Keep the sizes of what is nested in a CJK gloss, so they do not grow with it */
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"] {
+    font-size: 0.6667em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"] {
+    font-size: 0.625em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span,
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span {
+    font-size: 0.6667em;
+}
+details[data-sc-content^="details-entry"] {
+    padding-left: 0;
+}
+summary[data-sc-content="summary-entry"] {
+    user-select: none;
+    width: max-content;
+    padding: 0.1em 0.2em;
+}
+[data-sc-content="summary-entry"]::marker {
+    color: var(--checkbox-disabled-color);
+}
+
+/* Gloss numbers as muted numerals, drawn in CSS so they do not depend on the font */
+ol[data-sc-content="glosses"] {
+    list-style: none;
+    counter-reset: gloss;
+}
+ol[data-sc-content="glosses"] > li {
+    position: relative;
+    counter-increment: gloss;
+}
+ol[data-sc-content="glosses"] > li::before {
+    content: counter(gloss) ".";
+    position: absolute;
+    left: -2em;
+    top: 0.2em;
+    width: 1.6em;
+    font-size: 0.85em;
+    line-height: 1.5;
+    text-align: right;
+    color: var(--text-color-light3, #777);
+}
+
+summary[data-sc-content="summary-entry"] {
+    list-style-position: inside;
+    color: var(--text-color-light4);
+}
+
+/* Synonyms (blue) and antonyms (red) as chips on one line, aligned with the gloss text */
+div[data-sc-content="related-words"] {
+    padding-left: var(--list-padding2, 1.4em);
+}
+div[data-sc-content="synonyms"],
+div[data-sc-content="antonyms"],
+div[data-sc-content="coordinate-terms"],
+div[data-sc-content="synonyms"] ul[data-sc-content="synonyms-list"],
+div[data-sc-content="antonyms"] ul[data-sc-content="antonyms-list"],
+div[data-sc-content="coordinate-terms"] ul[data-sc-content="coordinate-terms-list"] {
+    display: inline;
+    list-style: none;
+    padding-left: 0;
+}
+div[data-sc-content="synonyms"] li,
+div[data-sc-content="antonyms"] li,
+div[data-sc-content="coordinate-terms"] li {
+    display: inline-block;
+    padding: 0 0.55em;
+    margin: 0.35em 0.3em 0.1em 0;
+    border-radius: 1em;
+}
+div[data-sc-content="synonyms"] li {
+    background-color: rgba(66, 153, 225, 0.22);
+    border: 1px solid rgba(66, 153, 225, 0.6);
+}
+div[data-sc-content="antonyms"] li {
+    background-color: rgba(229, 83, 75, 0.22);
+    border: 1px solid rgba(229, 83, 75, 0.6);
+}
+div[data-sc-content="coordinate-terms"] li {
+    background-color: rgba(160, 160, 160, 0.22);
+    border: 1px solid rgba(160, 160, 160, 0.6);
+}
+
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"] {
+    color: var(--text-color);
+}
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"]::marker {
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"]:hover {
+    border-radius: 0.4em;
+    background-color: var(--notification-background-color-lighter);
+    cursor: pointer;
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"] ~ div {
+    margin: 0.5em 0;
+}
+div[data-sc-content="backlink"] {
+    font-size: 0.7em;
+    text-align: right;
+}
+
+/* Glossary dictionary only */
+/* None of this interferes with other dictionaries, but if in the future it does,
+*  then consider making a separate css file for each dictionary. */
+div[data-sc-content="sense-label"] {
+    color: #777;
+}
+/* These two are for compact mode. Unfortunately, due to css insertion rules,
+*  we can't select [data-glossary-layout-mode^=compact] as Yomitan does */
+/* Remove the gloss separator */
+.gloss-item:has(.structured-content) ~ .gloss-item:not(:first-child)::before {
+    display: none;
+}
+/* Remove the newline left by the now empty gloss separator */
+.gloss-separator {
+    display: none !important;
+}
+
+/* Grammar and Etymology toggles share one row; an opened one takes the full row */
+div[data-sc-content="preamble"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.75em;
+}
+div[data-sc-content="preamble"] > details[open] {
+    flex: 1 1 100%;
+}
+/* Where supported, they behave like tabs: toggles stay in one row, content opens below */
+@supports selector(::details-content) {
+    div[data-sc-content="preamble"] {
+        display: grid;
+        grid-template-columns: max-content max-content 1fr;
+        column-gap: 0.75em;
+    }
+    div[data-sc-content="preamble"] > details {
+        display: contents;
+    }
+    div[data-sc-content="preamble"] > details > summary {
+        grid-row: 1;
+    }
+    div[data-sc-content="preamble"] > details::details-content {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Grammar and Etymology toggles share the accent color of the examples toggle */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {
+    color: var(--link-color, #1a73e8);
+}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {
+    color: var(--link-color, #1a73e8);
+}
+
+/* The examples toggle is an accent glyph at the end of the gloss line, open or closed */
+details[data-sc-content="details-entry-examples"] {
+    display: inline;
+}
+details[data-sc-content="details-entry-examples"] > summary {
+    display: inline;
+    font-size: 0;
+}
+details[data-sc-content="details-entry-examples"] > summary::before {
+    content: "▸";
+    display: inline-block;
+    width: 1.1em;
+    margin-left: 0.3rem;
+    font-size: 0.85rem;
+    text-align: center;
+    border-radius: 0.3em;
+    color: var(--link-color, #1a73e8);
+}
+details[data-sc-content="details-entry-examples"]:lang(ja) > summary::before {
+    margin-left: 0;
+}
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    content: "▾";
+}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    background-color: rgba(26, 115, 232, 0.14);
+}
+
+[data-sc-content="wt-inf"]{font-size:.85em;opacity:.7}
+
+/* YomiLens: toggles, links and chips follow the theme */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {color:inherit;opacity:.7;font-size:.88em}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {color:inherit}
+details[data-sc-content="details-entry-examples"] > summary::before {color:inherit;opacity:.65}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {background-color:rgba(128,128,128,.18)}
+div[data-sc-content="tags"] span {color:inherit}
+ol[data-sc-content="glosses"] {margin-top:.35em;margin-bottom:.35em}
+ol[data-sc-content="glosses"] > li {margin-bottom:.2em}
+ol[data-sc-content="glosses"] > li::before {color:inherit;opacity:.65}
+div[data-sc-content="synonyms"] li {background-color:rgba(128,128,128,.15);border-color:rgba(128,128,128,.45)}
+span[data-sc-content="bold-text"] {color:inherit}
+div[data-sc-content="backlink"] a {color:inherit;opacity:.6}
+a:has(+ [data-sc-content="wt-inf"]) {color:inherit}
+6:["$","div",null,{"className":"page dict-page","children":[["$","header",null,{"children":[["$","$L2",null,{"className":"back shown","href":"/dictionaries/?lang=ru","children":[["$","$L11",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"$undefined","size":18,"aria-hidden":"true"}]," ","Russian"," dictionaries"]}],["$","h1",null,{"children":"Russian–English (Wiktionary)"}],["$","p",null,{"className":"dict-pair","children":["Russian → English",""]}],["$","p",null,{"className":"summary","children":"Russian words with English meanings"}]]}],["$","section",null,{"className":"dict-sample","children":[["$","h2",null,{"children":"See inside"}],["$","$L12",null,{"id":"wiktionary-ru-en","entries":[{"word":"небо","html":"$13"},{"word":"дождь","html":"$14"},{"word":"музыка","html":"$15"},{"word":"дом","html":"$16"},{"word":"друг","html":"$17"},{"word":"луна","html":"$18"},{"word":"любовь","html":"$19"},{"word":"погода","html":"$1a"}],"css":"$1b"}]]}],"$L1c"]}]
+1c:["$","aside",null,{"className":"dict-side","children":[["$","section",null,{"className":"dict-get","children":[["$","h2",null,{"children":"Get this dictionary"}],["$","p",null,{"children":["In Anki, open ",["$","strong",null,{"children":"Tools → YomiLens Settings → Dictionaries"}],", choose ",["$","strong",null,{"children":"Russian"}]," and click ",["$","strong",null,{"children":"Download"}]," next to its name."]}],["$","p",null,{"children":["$","$L2",null,{"href":"/guides/install-dictionary/","children":"Show me how"}]}],["$","p",null,{"children":[["$","a",null,{"href":"https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-ru-en.zip","children":"Download the ZIP"}]," (",11," MB) to use it in Yomitan or import it yourself."]}]]}],["$","h2",null,{"children":"Source and license"}],["$","p",null,{"children":"Wiktionary (CC BY-SA 4.0)"}],["$","p",null,{"className":"dict-credit","children":["Wiktionary contributors (",["$","a","1",{"href":"https://en.wiktionary.org/","children":"https://en.wiktionary.org/"}],"), CC BY-SA 4.0, via Kaikki/wiktextract (",["$","a","3",{"href":"https://kaikki.org/","children":"https://kaikki.org/"}],") and wty by yomidevs (",["$","a","5",{"href":"https://github.com/yomidevs/wiktionary-to-yomitan","children":"https://github.com/yomidevs/wiktionary-to-yomitan"}],"). Adapted; shared under CC BY-SA 4.0.\nChanged for YomiLens (2026-12-23): Colours follow the theme."]}]]}]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffb52e","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1d1b18","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]
+1d:I[27201,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"IconMark"]
+9:null
+e:[["$","title","0",{"children":"Russian–English (Wiktionary) | YomiLens"}],["$","meta","1",{"name":"description","content":"Russian words with English meanings — Wiktionary (CC BY-SA 4.0)"}],["$","link","2",{"rel":"shortcut icon","href":"/Yomilens/favicon.svg"}],["$","link","3",{"rel":"icon","href":"/Yomilens/favicon.svg"}],["$","$L1d","4",{}]]

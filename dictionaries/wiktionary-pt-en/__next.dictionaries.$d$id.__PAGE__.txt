@@ -1,0 +1,324 @@
+1:"$Sreact.fragment"
+2:I[22016,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],""]
+3:I[5014,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+4:I[90002,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+11:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+12:"$Sreact.suspense"
+5:Td46,<div class='term'><div class='term-title-row'><div class='t en-term'>aprender</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Portuguese–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>v</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">aprender (first-person singular present aprendo, first-person singular preterite aprendi, past participle aprendido)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Old Galician-Portuguese aprender, from Latin apprendere, alternative form of apprehendere. Doublet of apreender, a borrowing. Compare Galician aprender.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="partOfSpeech" class="yomi-tag">vt</span></div>to learn, to acquire knowledge<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Em dois anos, <span data-sc-content="bold-text" class="yomi-bold-text">aprendi</span> francês.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">In two years, I <span data-sc-content="bold-text" class="yomi-bold-text">learned</span> French.</div></div></div></details></div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="partOfSpeech" class="yomi-tag">vi</span></div>to be able to learn<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Meu filho caçula <span data-sc-content="bold-text" class="yomi-bold-text">aprende</span> mais rápido que o irmão.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">My youngest son <span data-sc-content="bold-text" class="yomi-bold-text">learns</span> faster than his brother.</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/aprender#Portuguese" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>6:Taff,<div class='term'><div class='term-title-row'><div class='t en-term'>esquecer</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Portuguese–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>v</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">esquecer (first-person singular present esqueço, first-person singular preterite esqueci, past participle esquecido)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From earlier esqueecer, from Old Galician-Portuguese escaecer, from Vulgar Latin *excadescere, derived ultimately from Latin cadere (“fall”). Compare Galician esquecer.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>to forget<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt"><span data-sc-content="bold-text" class="yomi-bold-text">Esqueci-me</span> das chaves!</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">I <span data-sc-content="bold-text" class="yomi-bold-text">forgot</span> the keys!</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Nunca <span data-sc-content="bold-text" class="yomi-bold-text">me esquecerei de</span> ti.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">I will never <span data-sc-content="bold-text" class="yomi-bold-text">forget</span> you.</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/esquecer#Portuguese" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>7:T1440,<div class='term'><div class='term-title-row'><div class='t en-term'>céu</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Portuguese–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n masc</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">céu m (plural céus)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Old Galician-Portuguese ceo (“sky; heaven”), from Latin caelum (“sky”), from Proto-Italic *kailom, from Proto-Indo-European *keh₂i-lom (“whole”), from *keh₂i-.<br>Cognate with Galician ceo, Spanish cielo, Catalan cel, Occitan cèl, French ciel, Italian cielo and Romanian cer.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>sky<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">O <span data-sc-content="bold-text" class="yomi-bold-text">céu</span> é azul.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">The <span data-sc-content="bold-text" class="yomi-bold-text">sky</span> is blue.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Tocou o braço da mulher, apontou o <span data-sc-content="bold-text" class="yomi-bold-text">ceo</span>, ficaram os dois algum tempo aguentando a claridade do sol.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">He touched his wife’s arm, pointed at the <span data-sc-content="bold-text" class="yomi-bold-text">sky</span>, and the two stayed for some time putting up with the sun’s brightness.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Então continuaram a estudar enquanto o <span data-sc-content="bold-text" class="yomi-bold-text">céu</span> lá fora se tornava gradualmente mais escuro.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">Then they continued to study while the <span data-sc-content="bold-text" class="yomi-bold-text">sky</span> outside was becoming gradually darker.</div><div data-sc-content="example-sentence-c" class="yomi-example-sentence-c" lang="en">2003, J. K. Rowling, Lia Wyler, Harry Potter e a Ordem da Fênix, Rocco, page 246</div></div></div></details></div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">🛐</span></div>heaven<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Ir para o <span data-sc-content="bold-text" class="yomi-bold-text">céu</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">To go to <span data-sc-content="bold-text" class="yomi-bold-text">heaven</span>.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Como é bom ir para o <span data-sc-content="bold-text" class="yomi-bold-text">céo</span>! Nunca mais hei-de ter frio!</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">It feels so good to go to <span data-sc-content="bold-text" class="yomi-bold-text">heaven</span>! I’ll never feel cold again!</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/céu#Portuguese" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>8:T6e9,<div class='term'><div class='term-title-row'><div class='t en-term'>história</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Portuguese–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">história f (plural histórias)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Learned borrowing from Latin historia (“history”), from Ancient Greek ἱστορία (historía, “learning through research, narration of what is learned”), from ἱστορέω (historéō, “to learn through research, to inquire”), from ἵστωρ (hístōr, “the one who knows, the expert, the judge”). Doublet of estória and story.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>history</div></li><li><div>story</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/história#Portuguese" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>9:T2436,<div class='term'><div class='term-title-row'><div class='t en-term'>amigo</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Portuguese–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n masc</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">amigo m (plural amigos, feminine amiga, feminine plural amigas)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Old Galician-Portuguese amigo, from Latin amīcus (“friend; friendly”), from amō (“to love”) + -icus. Compare Catalan amic, French ami, Italian amico, Romanian amic and Spanish amigo.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>friend (person whose company one enjoys)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">João e Maria são meus <span data-sc-content="bold-text" class="yomi-bold-text">amigos</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">John and Mary are my <span data-sc-content="bold-text" class="yomi-bold-text">friends</span>.</div></div></div></details></div></li><li><div>friend (an associate or thing which provides assistance)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Sou <span data-sc-content="bold-text" class="yomi-bold-text">amigo</span> da natureza.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">I’m a <span data-sc-content="bold-text" class="yomi-bold-text">friend</span> of nature.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Perseverança é a melhor <span data-sc-content="bold-text" class="yomi-bold-text">amiga</span> do conhecimento.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">Perseverance is knowledge’s best <span data-sc-content="bold-text" class="yomi-bold-text">friend</span>.</div></div></div></details></div></li><li><div>a state with good relations with another state<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">O Canadá é <span data-sc-content="bold-text" class="yomi-bold-text">amigo</span> dos Estados Unidos.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">Canada is the United States’ <span data-sc-content="bold-text" class="yomi-bold-text">friend</span>.</div></div></div></details></div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="variety" class="yomi-tag">🇧🇷</span><span data-sc-content="tag" data-sc-category="register" class="yomi-tag">col</span></div>A term of address for someone</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/amigo#Portuguese" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>adj</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">amigo (feminine amiga, masculine plural amigos, feminine plural amigas, comparable, comparative mais amigo, superlative o mais amigo or amiguíssimo or amicíssimo)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Old Galician-Portuguese amigo, from Latin amīcus (“friend; friendly”), from amō (“to love”) + -icus. Compare Catalan amic, French ami, Italian amico, Romanian amic and Spanish amigo.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>friendly (characteristic of friendliness)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Abraço <span data-sc-content="bold-text" class="yomi-bold-text">amigo</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en"><span data-sc-content="bold-text" class="yomi-bold-text">Friendly</span> hug.</div></div></div></details></div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">mil</span><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">polit</span></div>friendly (of or relating to friendlies)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Fogo <span data-sc-content="bold-text" class="yomi-bold-text">amigo</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en"><span data-sc-content="bold-text" class="yomi-bold-text">Friendly</span> fire.</div></div></div></details></div></li><li><div>beneficial (helpful or good to something or someone)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Preço <span data-sc-content="bold-text" class="yomi-bold-text">amigo</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en"><span data-sc-content="bold-text" class="yomi-bold-text">Cheap</span> price.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Conselho <span data-sc-content="bold-text" class="yomi-bold-text">amigo</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en"><span data-sc-content="bold-text" class="yomi-bold-text">Helpful</span> advice.</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/amigo#Portuguese" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>3.</span></div><div class='structured-gloss'><div data-sc-content="wt-form" class="yomi-wt-form">→ <a href="?q=amigar&amp;wildcards=off">amigar</a><span data-sc-content="wt-inf" class="yomi-wt-inf"> first-person singular present indicative</span></div></div></div></div></div></div></div></div>a:Tb35,<div class='term'><div class='term-title-row'><div class='t en-term'>viagem</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Portuguese–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">viagem f (plural viagens)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Old Galician-Portuguese viagem, viagen, viage, from Old Occitan viatge, from Latin viāticum. Compare Spanish viaje.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>trip, journey, voyage</div></li><li><div>travel</div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="variety" class="yomi-tag">🇧🇷</span><span data-sc-content="tag" data-sc-category="register" class="yomi-tag">sl</span></div>trip (period of time in which one experiences drug-induced reverie or hallucinations)</div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="variety" class="yomi-tag">🇧🇷</span><span data-sc-content="tag" data-sc-category="register" class="yomi-tag">inf</span></div>nonsense; far-fetchedness<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Véi, que <span data-sc-content="bold-text" class="yomi-bold-text">viagem</span> é essa, véi? Da onde veio essa miséria?</div><div data-sc-content="example-sentence-c" class="yomi-example-sentence-c" lang="en">2014 February 14, 10ocupados, 1:49 from the start, in O ANIVERSARIANTE, Lukas Lelé (actor), Salvador: YouTube</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/viagem#Portuguese" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>b:T104a,<div class='term'><div class='term-title-row'><div class='t en-term'>lua</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Portuguese–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">lua f (plural luas)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Old Galician-Portuguese lũa, from Latin lūna (“moon”), from Old Latin losna, from Proto-Italic *louksnā, from Proto-Indo-European *lówksneh₂, which is derived from Proto-Indo-European *lewk-.<br>Cognate with Galician lúa, Spanish, Italian, and Occitan luna, Catalan lluna, French lune, and Romanian lună.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>moonlight, moonshine<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Que bela vista da cidade sob a <span data-sc-content="bold-text" class="yomi-bold-text">lua</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">What a beautiful view of the city under the <span data-sc-content="bold-text" class="yomi-bold-text">moonlight</span>.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Mas a <span data-sc-content="bold-text" class="yomi-bold-text">lua</span>, furando o nosso zinco / Salpicava de estrelas nosso chão</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">But the <span data-sc-content="bold-text" class="yomi-bold-text">moon</span>, piercing our zinc roof, sprinkled stars on our floor.</div><div data-sc-content="example-sentence-c" class="yomi-example-sentence-c" lang="en">1937, Orestes Barbosa, “Chão de Estrelas [Floor of Stars]” (single), performed by Silvio Caldas, Odeon</div></div></div></details></div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">🔭</span></div>moon (any substantially sized natural satellite of a planet)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt">Marte tem duas <span data-sc-content="bold-text" class="yomi-bold-text">luas</span>, Fobos e Deimos.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">Mars has two <span data-sc-content="bold-text" class="yomi-bold-text">moons</span>, Phobos and Deimos.</div></div></div></details></div></li><li><div>moon (a lunar month)</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/lua#Portuguese" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>c:Tba5,<div class='term'><div class='term-title-row'><div class='t en-term'>procurar</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Portuguese–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>v</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">procurar (first-person singular present procuro, first-person singular preterite procurei, past participle procurado)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Old Galician-Portuguese procurar, from Late Latin prōcūrāre (“to manage, to administer”), from Latin prāre + cūrō (“to take care; to cure; to manage”). Cognate of English procure.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="partOfSpeech" class="yomi-tag">vt</span></div>to search; to seek; to look for</div></li><li><div>to reach out (attempt to initiate communication)</div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="transitivity" class="yomi-tag">aux</span></div>to try; to attempt<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="pt"><span data-sc-content="bold-text" class="yomi-bold-text">Procuro</span> sempre evitar comida apimentada.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">I always <span data-sc-content="bold-text" class="yomi-bold-text">try</span> to avoid spicy food.</div></div></div></details></div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="partOfSpeech" class="yomi-tag">vi</span></div>to work as a procurator (attorney or agent)</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/procurar#Portuguese" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>d:T2d53,/* Tags: top-level and inner tags share one chip look.
+   Category colouring is only valid for top-level tags
+   https://github.com/yomidevs/yomitan/blob/master/docs/making-yomitan-dictionaries.md
+   So we need to add them again for the relevant categories used in inner tags.
+   The dictionary tag keeps Yomitan's own pill and purple.
+   Data-category is locale independent. */
+.tag:not([data-category$='dictionary']) .tag-label,
+div[data-sc-content="tags"] span {
+    background-color: rgba(128, 128, 128, 0.2);
+    border: 1px solid rgba(128, 128, 128, 0.45);
+    border-radius: 1em;
+    color: inherit;
+}
+.tag:not([data-category$='dictionary']) .tag-label {
+    padding: 0.1em 0.55em;
+}
+.tag {
+    min-height: 0;
+}
+.tag:not([data-category$='dictionary']) .tag-label-content {
+    font-size: 0.9em;
+    font-weight: normal;
+    line-height: 1.2;
+}
+div[data-sc-content="tags"] {
+    display: inline;
+}
+div[data-sc-content="tags"]:has(> span:nth-child(4)) {
+    display: block;
+    margin-bottom: 0.15em;
+}
+div[data-sc-content="tags"] span {
+    font-size: 0.8em;
+    color: var(--text-color-light3, #777);
+    padding: 0.1em 0.55em;
+    word-break: keep-all;
+    cursor: help;
+    margin-right: 0.4em;
+}
+.tag[data-category='frequent'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="frequent"] {
+    background-color: rgba(91, 192, 222, 0.25);
+    border-color: rgba(91, 192, 222, 0.65);
+}
+.tag[data-category='archaism'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="archaism"] {
+    background-color: rgba(217, 83, 79, 0.22);
+    border-color: rgba(217, 83, 79, 0.65);
+}
+.tag[data-category='gender-feminine'] .tag-label {
+    background-color: rgba(202, 77, 147, 0.22);
+    border-color: rgba(202, 77, 147, 0.65);
+}
+.tag[data-category='gender-masculine'] .tag-label {
+    background-color: rgba(77, 130, 232, 0.22);
+    border-color: rgba(77, 130, 232, 0.65);
+}
+.tag[data-category='gender-neuter'] .tag-label {
+    background-color: rgba(64, 172, 101, 0.22);
+    border-color: rgba(64, 172, 101, 0.65);
+}
+div[data-sc-content="extra-info"] {
+    margin-left: 0.5em;
+}
+div[data-sc-content="example-sentence"] {
+    background-color: color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent);
+    border-color: var(--text-color, var(--fg, #333));
+    border-style: none none none solid;
+    border-radius: 0.4rem;
+    border-width: calc(3em / var(--font-size-no-units, 14));
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.1rem 0.5rem;
+}
+span[data-sc-content="bold-text"] {
+    font-weight: bold;
+    color: #2e9e2e;
+    color: color-mix(in srgb, lime, var(--text-color, var(--fg, #333)));
+}
+div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+div[data-sc-content="example-sentence-b"] {
+    font-size: 0.8em;
+}
+div[data-sc-content="example-sentence-c"] {
+    font-size: 0.75em;
+    text-align: right;
+}
+/* CJK glyphs are denser, so they get larger sizes and more line height.
+   Wiktionary does the same per script: Hani/Hans/Hant, Hira/Jpan/Kana and Hang/Kore are 120%
+   (with line-height 1 on the span), while Latin, Cyrillic and Greek are left alone
+   https://en.wiktionary.org/wiki/MediaWiki:Gadget-LanguagesAndScripts.css
+   wty writes an explicit lang on these containers, so the rules select on the real language. */
+div[data-sc-content="example-sentence-a"]:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+    line-height: 1.19;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)),
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+}
+/* Keep the sizes of what is nested in a CJK gloss, so they do not grow with it */
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"] {
+    font-size: 0.6667em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"] {
+    font-size: 0.625em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span,
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span {
+    font-size: 0.6667em;
+}
+details[data-sc-content^="details-entry"] {
+    padding-left: 0;
+}
+summary[data-sc-content="summary-entry"] {
+    user-select: none;
+    width: max-content;
+    padding: 0.1em 0.2em;
+}
+[data-sc-content="summary-entry"]::marker {
+    color: var(--checkbox-disabled-color);
+}
+
+/* Gloss numbers as muted numerals, drawn in CSS so they do not depend on the font */
+ol[data-sc-content="glosses"] {
+    list-style: none;
+    counter-reset: gloss;
+}
+ol[data-sc-content="glosses"] > li {
+    position: relative;
+    counter-increment: gloss;
+}
+ol[data-sc-content="glosses"] > li::before {
+    content: counter(gloss) ".";
+    position: absolute;
+    left: -2em;
+    top: 0.2em;
+    width: 1.6em;
+    font-size: 0.85em;
+    line-height: 1.5;
+    text-align: right;
+    color: var(--text-color-light3, #777);
+}
+
+summary[data-sc-content="summary-entry"] {
+    list-style-position: inside;
+    color: var(--text-color-light4);
+}
+
+/* Synonyms (blue) and antonyms (red) as chips on one line, aligned with the gloss text */
+div[data-sc-content="related-words"] {
+    padding-left: var(--list-padding2, 1.4em);
+}
+div[data-sc-content="synonyms"],
+div[data-sc-content="antonyms"],
+div[data-sc-content="coordinate-terms"],
+div[data-sc-content="synonyms"] ul[data-sc-content="synonyms-list"],
+div[data-sc-content="antonyms"] ul[data-sc-content="antonyms-list"],
+div[data-sc-content="coordinate-terms"] ul[data-sc-content="coordinate-terms-list"] {
+    display: inline;
+    list-style: none;
+    padding-left: 0;
+}
+div[data-sc-content="synonyms"] li,
+div[data-sc-content="antonyms"] li,
+div[data-sc-content="coordinate-terms"] li {
+    display: inline-block;
+    padding: 0 0.55em;
+    margin: 0.35em 0.3em 0.1em 0;
+    border-radius: 1em;
+}
+div[data-sc-content="synonyms"] li {
+    background-color: rgba(66, 153, 225, 0.22);
+    border: 1px solid rgba(66, 153, 225, 0.6);
+}
+div[data-sc-content="antonyms"] li {
+    background-color: rgba(229, 83, 75, 0.22);
+    border: 1px solid rgba(229, 83, 75, 0.6);
+}
+div[data-sc-content="coordinate-terms"] li {
+    background-color: rgba(160, 160, 160, 0.22);
+    border: 1px solid rgba(160, 160, 160, 0.6);
+}
+
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"] {
+    color: var(--text-color);
+}
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"]::marker {
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"]:hover {
+    border-radius: 0.4em;
+    background-color: var(--notification-background-color-lighter);
+    cursor: pointer;
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"] ~ div {
+    margin: 0.5em 0;
+}
+div[data-sc-content="backlink"] {
+    font-size: 0.7em;
+    text-align: right;
+}
+
+/* Glossary dictionary only */
+/* None of this interferes with other dictionaries, but if in the future it does,
+*  then consider making a separate css file for each dictionary. */
+div[data-sc-content="sense-label"] {
+    color: #777;
+}
+/* These two are for compact mode. Unfortunately, due to css insertion rules,
+*  we can't select [data-glossary-layout-mode^=compact] as Yomitan does */
+/* Remove the gloss separator */
+.gloss-item:has(.structured-content) ~ .gloss-item:not(:first-child)::before {
+    display: none;
+}
+/* Remove the newline left by the now empty gloss separator */
+.gloss-separator {
+    display: none !important;
+}
+
+/* Grammar and Etymology toggles share one row; an opened one takes the full row */
+div[data-sc-content="preamble"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.75em;
+}
+div[data-sc-content="preamble"] > details[open] {
+    flex: 1 1 100%;
+}
+/* Where supported, they behave like tabs: toggles stay in one row, content opens below */
+@supports selector(::details-content) {
+    div[data-sc-content="preamble"] {
+        display: grid;
+        grid-template-columns: max-content max-content 1fr;
+        column-gap: 0.75em;
+    }
+    div[data-sc-content="preamble"] > details {
+        display: contents;
+    }
+    div[data-sc-content="preamble"] > details > summary {
+        grid-row: 1;
+    }
+    div[data-sc-content="preamble"] > details::details-content {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Grammar and Etymology toggles share the accent color of the examples toggle */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {
+    color: var(--link-color, #1a73e8);
+}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {
+    color: var(--link-color, #1a73e8);
+}
+
+/* The examples toggle is an accent glyph at the end of the gloss line, open or closed */
+details[data-sc-content="details-entry-examples"] {
+    display: inline;
+}
+details[data-sc-content="details-entry-examples"] > summary {
+    display: inline;
+    font-size: 0;
+}
+details[data-sc-content="details-entry-examples"] > summary::before {
+    content: "▸";
+    display: inline-block;
+    width: 1.1em;
+    margin-left: 0.3rem;
+    font-size: 0.85rem;
+    text-align: center;
+    border-radius: 0.3em;
+    color: var(--link-color, #1a73e8);
+}
+details[data-sc-content="details-entry-examples"]:lang(ja) > summary::before {
+    margin-left: 0;
+}
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    content: "▾";
+}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    background-color: rgba(26, 115, 232, 0.14);
+}
+
+[data-sc-content="wt-inf"]{font-size:.85em;opacity:.7}
+
+/* YomiLens: toggles, links and chips follow the theme */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {color:inherit;opacity:.7;font-size:.88em}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {color:inherit}
+details[data-sc-content="details-entry-examples"] > summary::before {color:inherit;opacity:.65}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {background-color:rgba(128,128,128,.18)}
+div[data-sc-content="tags"] span {color:inherit}
+ol[data-sc-content="glosses"] {margin-top:.35em;margin-bottom:.35em}
+ol[data-sc-content="glosses"] > li {margin-bottom:.2em}
+ol[data-sc-content="glosses"] > li::before {color:inherit;opacity:.65}
+div[data-sc-content="synonyms"] li {background-color:rgba(128,128,128,.15);border-color:rgba(128,128,128,.45)}
+span[data-sc-content="bold-text"] {color:inherit}
+div[data-sc-content="backlink"] a {color:inherit;opacity:.6}
+a:has(+ [data-sc-content="wt-inf"]) {color:inherit}
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"page dict-page","children":[["$","header",null,{"children":[["$","$L2",null,{"className":"back shown","href":"/dictionaries/?lang=pt","children":[["$","$L3",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"size":18,"aria-hidden":"true"}]," ","Portuguese"," dictionaries"]}],["$","h1",null,{"children":"Portuguese–English (Wiktionary)"}],["$","p",null,{"className":"dict-pair","children":["Portuguese → English",""]}],["$","p",null,{"className":"summary","children":"Portuguese words with English meanings"}]]}],["$","section",null,{"className":"dict-sample","children":[["$","h2",null,{"children":"See inside"}],["$","$L4",null,{"id":"wiktionary-pt-en","entries":[{"word":"aprender","html":"$5"},{"word":"esquecer","html":"$6"},{"word":"céu","html":"$7"},{"word":"história","html":"$8"},{"word":"amigo","html":"$9"},{"word":"viagem","html":"$a"},{"word":"lua","html":"$b"},{"word":"procurar","html":"$c"}],"css":"$d"}]]}],"$Le"]}],["$Lf"],"$L10"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"qgZkb8IFhNYr0-r19AgW4"}
+e:["$","aside",null,{"className":"dict-side","children":[["$","section",null,{"className":"dict-get","children":[["$","h2",null,{"children":"Get this dictionary"}],["$","p",null,{"children":["In Anki, open ",["$","strong",null,{"children":"Tools → YomiLens Settings → Dictionaries"}],", choose ",["$","strong",null,{"children":"Portuguese"}]," and click ",["$","strong",null,{"children":"Download"}]," next to its name."]}],["$","p",null,{"children":["$","$L2",null,{"href":"/guides/install-dictionary/","children":"Show me how"}]}],["$","p",null,{"children":[["$","a",null,{"href":"https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-pt-en.zip","children":"Download the ZIP"}]," (",8," MB) to use it in Yomitan or import it yourself."]}]]}],["$","h2",null,{"children":"Source and license"}],["$","p",null,{"children":"Wiktionary (CC BY-SA 4.0)"}],["$","p",null,{"className":"dict-credit","children":["Wiktionary contributors (",["$","a","1",{"href":"https://en.wiktionary.org/","children":"https://en.wiktionary.org/"}],"), CC BY-SA 4.0, via Kaikki/wiktextract (",["$","a","3",{"href":"https://kaikki.org/","children":"https://kaikki.org/"}],") and wty by yomidevs (",["$","a","5",{"href":"https://github.com/yomidevs/wiktionary-to-yomitan","children":"https://github.com/yomidevs/wiktionary-to-yomitan"}],"). Adapted; shared under CC BY-SA 4.0.\nChanged for YomiLens (2026-12-23): Colours follow the theme."]}]]}]
+f:["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/179omaqz8~.u0.js","async":true}]
+10:["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]
+13:null

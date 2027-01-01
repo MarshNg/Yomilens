@@ -1,0 +1,5 @@
+:HL["/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","style"]
+:HC["/",""]
+:HL["/Yomilens/favicon.svg","image"]
+:HL["/Yomilens/cat/not-found.svg","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"dictionaries","param":null,"prefetchHints":0,"slots":{"children":{"name":"id","param":{"type":"d","key":"krdict-ko-mn","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"qgZkb8IFhNYr0-r19AgW4"}

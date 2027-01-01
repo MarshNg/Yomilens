@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[22016,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],""]
+3:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+:HL["/Yomilens/cat/not-found.svg","image"]
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"page","children":["$","header",null,{"className":"page-head","children":[["$","div",null,{"children":[["$","h1",null,{"children":"This page is not here"}],["$","p",null,{"children":["A dictionary added today may not have its page yet. See ",["$","$L2",null,{"href":"/dictionaries/","children":"all dictionaries"}]," or ",["$","$L2",null,{"href":"/guides/","children":"all guides"}],"."]}]]}],["$","img",null,{"className":"cat ","src":"/Yomilens/cat/not-found.svg","alt":""}]]}]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"qgZkb8IFhNYr0-r19AgW4"}
+5:null

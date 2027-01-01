@@ -1,0 +1,322 @@
+1:"$Sreact.fragment"
+2:I[22016,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],""]
+3:I[36929,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+4:I[39756,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+5:I[37457,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+7:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+b:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"ViewportBoundary"]
+d:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"MetadataBoundary"]
+f:I[68027,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default",1]
+:HL["/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","style"]
+:HC["/",""]
+:HL["/Yomilens/favicon.svg","image"]
+:HL["/Yomilens/cat/not-found.svg","image"]
+0:{"P":null,"c":["","dictionaries","jitendex",""],"q":"","i":false,"f":[[["",{"children":["dictionaries",{"children":[["id","jitendex","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"var q=new URLSearchParams(location.search);if(q.get(\"view\")===\"anki\"){document.documentElement.dataset.view=\"anki\";document.documentElement.dataset.theme=q.get(\"theme\")===\"dark\"?\"dark\":\"light\"}"}}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],["$","header",null,{"className":"site-bar","children":["$","div",null,{"className":"site-bar-inner","children":[["$","$L2",null,{"className":"brand","href":"/","children":[["$","img",null,{"src":"/Yomilens/favicon.svg","width":36,"height":36,"alt":""}],"YomiLens"]}],["$","$L3",null,{}],["$","a",null,{"className":"get","href":"https://ankiweb.net/shared/info/1807906393","children":"Get the add-on"}]]}]}],["$","main",null,{"id":"content","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"page","children":["$","header",null,{"className":"page-head","children":[["$","div",null,{"children":[["$","h1",null,{"children":"This page is not here"}],["$","p",null,{"children":["A dictionary added today may not have its page yet. See ",["$","$L2",null,{"href":"/dictionaries/","children":"all dictionaries"}]," or ",["$","$L2",null,{"href":"/guides/","children":"all guides"}],"."]}]]}],["$","img",null,{"className":"cat ","src":"/Yomilens/cat/not-found.svg","alt":""}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"children":[["$","p",null,{"children":"YomiLens reads Yomitan and Yomichan dictionaries. Dictionary data comes from EDRDG, Jitendex, CC-CEDICT, Open English WordNet, LingLook / Phong Phan, Free Vietnamese Dictionary Project, LisaanMasry and other open projects."}],["$","p",null,{"className":"footer-links","children":[["$","a",null,{"href":"https://ankiweb.net/shared/info/1807906393","children":"AnkiWeb"}],["$","$L2",null,{"href":"/dictionaries/","children":"Dictionaries"}],["$","a",null,{"href":"https://github.com/MarshNg/Yomilens","children":"GitHub"}],["$","a",null,{"href":"https://github.com/MarshNg/Yomilens/issues","children":"Report a problem"}]]}]]}]}]]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/179omaqz8~.u0.js","async":true,"nonce":"$undefined"}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],{},null,false,null]},null,false,"$@a"]},null,false,"$@a"]},null,false,null],["$","$1","h",{"children":[null,["$","$Lb",null,{"children":"$Lc"}],["$","div",null,{"hidden":true,"children":["$","$Ld",null,{"children":["$","$8",null,{"name":"Next.Metadata","children":"$Le"}]}]}],null]}],false]],"m":"$undefined","G":["$f",[["$","link","0",{"rel":"stylesheet","href":"/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qgZkb8IFhNYr0-r19AgW4"}
+10:[]
+a:"$W10"
+11:I[5014,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+12:I[90002,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+13:T71c,<div class='term'><div class='term-title-row'><div class='t'>懐かしい</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Jitendex Japanese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'>なつかしい</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>★</span></div><div class='structured-gloss'><div data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="adj-i" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">adjective</span><div data-sc-content="sense" class="yomi-sense"><ul data-sc-content="glossary" class="yomi-glossary"><li>dear (old)</li><li>fondly remembered</li><li>beloved</li><li>missed</li><li>nostalgic</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="懐かしい" data-sc-source="185153" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja"><span data-sc-content="example-keyword" class="yomi-example-keyword">懐かしい</span>１２小節のブルース。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">There go the twelve bars blues.</span></div></div></div></div></div></div><div data-sc-content="attribution" class="yomi-attribution"><a href="https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&amp;q=1200490" target="_blank" rel="noreferrer">JMdict</a> | <a href="https://tatoeba.org/en/sentences/show/185153" target="_blank" rel="noreferrer">Tatoeba</a></div></div></div></div></div></div></div></div>14:T12bc,<div class='term'><div class='term-title-row'><div class='t'>約束</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Jitendex Japanese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'>やくそく</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>★</span></div><div class='structured-gloss'><ul data-sc-content="sense-groups" class="yomi-sense-groups" lang="ja"><li data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="n" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">noun</span><span data-sc-class="tag" data-sc-code="vs" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">suru</span><span data-sc-class="tag" data-sc-code="vt" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">transitive</span><ol><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;①&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>promise</li><li>agreement</li><li>arrangement</li><li>one's word</li><li>contract</li><li>pact</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="約束" data-sc-source="149988" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja"><ruby>自<rt>じ</rt></ruby><ruby>分<rt>ぶん</rt></ruby>が<span data-sc-content="example-keyword" class="yomi-example-keyword"><ruby>約<rt>やく</rt></ruby><ruby>束<rt>そく</rt></ruby></span>したことはちゃんと<ruby>実<rt>じっ</rt></ruby><ruby>行<rt>こう</rt></ruby>するように<ruby>最<rt>さい</rt></ruby><ruby>善<rt>ぜん</rt></ruby>を<ruby>尽<rt>つ</rt></ruby>くすべきだ。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">You should do your best to carry out your promises.</span><span data-sc-content="attribution-footnote" class="yomi-attribution-footnote">[1]</span></div></div></div></div></li></ol></li><li data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="n" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">noun</span><ol><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;②&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>appointment</li><li>engagement</li><li>date</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="約束" data-sc-source="215992" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja">ジムは映画に行く<span data-sc-content="example-keyword" class="yomi-example-keyword">約束</span>をしたガールフレンドに待ちぼうけをくわされ、雨の中を一時間も待たされて頭にきている。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">Jim's angry because his date for the movie stood him up and he wasted an hour waiting for her in the rain.</span><span data-sc-content="attribution-footnote" class="yomi-attribution-footnote">[2]</span></div></div></div></div></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;③&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>convention</li><li>rule</li></ul></li></ol></li><li data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="n" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">noun</span><span data-sc-class="tag" data-sc-code="vs" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">suru</span><span data-sc-class="tag" data-sc-code="vt" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">transitive</span><ol><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;④&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>destiny</li><li>fate</li></ul></li></ol></li></ul><div data-sc-content="attribution" class="yomi-attribution"><a href="https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&amp;q=1538130" target="_blank" rel="noreferrer">JMdict</a> | Tatoeba <a href="https://tatoeba.org/en/sentences/show/149988" target="_blank" rel="noreferrer">[1]</a><a href="https://tatoeba.org/en/sentences/show/215992" target="_blank" rel="noreferrer">[2]</a></div></div></div></div></div></div></div></div>15:Td3c,<div class='term'><div class='term-title-row'><div class='t'>食べる</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Jitendex Japanese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'>たべる</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>★</span></div><div class='structured-gloss'><ul data-sc-content="sense-groups" class="yomi-sense-groups" lang="ja"><li data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="v1" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">1-dan</span><span data-sc-class="tag" data-sc-code="vt" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">transitive</span><ol><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;①&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>to eat</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="食べる" data-sc-source="193344" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja">もっと<ruby>果<rt>くだ</rt></ruby><ruby>物<rt>もの</rt></ruby>を<span data-sc-content="example-keyword" class="yomi-example-keyword"><ruby>食<rt>た</rt></ruby>べる</span>べきです。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">You should eat more fruit.</span><span data-sc-content="attribution-footnote" class="yomi-attribution-footnote">[1]</span></div></div></div></div></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;②&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>to live on (e.g. a salary)</li><li>to live off</li><li>to subsist on</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="食べて" data-sc-source="81964" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja"><ruby>僕<rt>ぼく</rt></ruby>は<ruby>脚<rt>きゃく</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>家<rt>か</rt></ruby>で<span data-sc-content="example-keyword" class="yomi-example-keyword"><ruby>食<rt>た</rt></ruby>べて</span>いく<ruby>決<rt>けっ</rt></ruby><ruby>心<rt>しん</rt></ruby>をした。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">I am determined to make a living as a playwright.</span><span data-sc-content="attribution-footnote" class="yomi-attribution-footnote">[2]</span></div></div></div></div></li></ol></li></ul><div data-sc-content="attribution" class="yomi-attribution"><a href="https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&amp;q=1358280" target="_blank" rel="noreferrer">JMdict</a> | Tatoeba <a href="https://tatoeba.org/en/sentences/show/193344" target="_blank" rel="noreferrer">[1]</a><a href="https://tatoeba.org/en/sentences/show/81964" target="_blank" rel="noreferrer">[2]</a></div></div></div></div></div></div></div></div>16:T173e,<div class='term'><div class='term-title-row'><div class='t'>桜</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Jitendex Japanese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'>さくら</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>★ priority form</span></div><div class='structured-gloss'><ul data-sc-content="sense-groups" class="yomi-sense-groups" lang="ja"><li data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="n" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">noun</span><ol><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;①&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>cherry tree</li><li>cherry blossom</li><li>sakura</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="桜" data-sc-source="75700" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja"><ruby>満<rt>まん</rt></ruby><ruby>開<rt>かい</rt></ruby>をチョイ<ruby>過<rt>す</rt></ruby>ぎた<ruby>感<rt>かん</rt></ruby>はありましたが、それでも、<ruby>美<rt>うつく</rt></ruby>しい<span data-sc-content="example-keyword" class="yomi-example-keyword"><ruby>桜<rt>さくら</rt></ruby></span>を<ruby>満<rt>まん</rt></ruby><ruby>喫<rt>きつ</rt></ruby>してきました。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">They seem a little past their peak, but even so we enjoyed the beautiful cherry blossoms.</span></div></div></div></div></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;②&quot;"><span data-sc-class="tag" data-sc-code="abbr" data-sc-content="misc-info" class="yomi-misc-info">abbr.</span><ul data-sc-content="glossary" class="yomi-glossary"><li>light pink</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="xref" class="yomi-xref"><div data-sc-content="xref-content" class="yomi-xref-content"><span data-sc-content="reference-label" class="yomi-reference-label" lang="en">See also</span><a lang="ja" href="?q=%E6%A1%9C%E8%89%B2&amp;wildcards=off&amp;primary_reading=%E3%81%95%E3%81%8F%E3%82%89%E3%81%84%E3%82%8D"><ruby>桜<rt>さくら</rt></ruby><ruby>色<rt>いろ</rt></ruby></a></div><div data-sc-content="xref-glossary" class="yomi-xref-glossary">light pink; pale pink; cherry blossom pink</div></div></div></div></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;③&quot;"><span data-sc-class="tag" data-sc-code="uk" data-sc-content="misc-info" class="yomi-misc-info">kana</span><ul data-sc-content="glossary" class="yomi-glossary"><li>fake buyer</li><li>paid audience</li><li>shill</li><li>seat filler</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-class="extra-box" data-sc-content="sense-note" class="yomi-sense-note"><div data-sc-class="extra-label" data-sc-content="sense-note-label" class="yomi-sense-note-label">Note</div><div data-sc-class="extra-content" data-sc-content="sense-note-content" class="yomi-sense-note-content">usu. サクラ; also written as 偽客</div></div></div></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;④&quot;"><span data-sc-class="tag" data-sc-code="uk" data-sc-content="misc-info" class="yomi-misc-info">kana</span><ul data-sc-content="glossary" class="yomi-glossary"><li>hired applauder</li></ul></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;⑤&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>horse meat</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-class="extra-box" data-sc-content="sense-note" class="yomi-sense-note"><div data-sc-class="extra-label" data-sc-content="sense-note-label" class="yomi-sense-note-label">Note</div><div data-sc-class="extra-content" data-sc-content="sense-note-content" class="yomi-sense-note-content">usu. in compounds</div></div><div><div data-sc-class="extra-box" data-sc-content="xref" class="yomi-xref"><div data-sc-content="xref-content" class="yomi-xref-content"><span data-sc-content="reference-label" class="yomi-reference-label" lang="en">See also</span><a lang="ja" href="?q=%E6%A1%9C%E8%82%89&amp;wildcards=off&amp;primary_reading=%E3%81%95%E3%81%8F%E3%82%89%E3%81%AB%E3%81%8F"><ruby>桜<rt>さくら</rt></ruby><ruby>肉<rt>にく</rt></ruby></a></div><div data-sc-content="xref-glossary" class="yomi-xref-glossary">horse meat</div></div><div data-sc-class="extra-box" data-sc-content="xref" class="yomi-xref"><div data-sc-content="xref-content" class="yomi-xref-content"><span data-sc-content="reference-label" class="yomi-reference-label" lang="en">See also</span><a lang="ja" href="?q=%E6%A1%9C%E9%8D%8B&amp;wildcards=off&amp;primary_reading=%E3%81%95%E3%81%8F%E3%82%89%E3%81%AA%E3%81%B9"><ruby>桜<rt>さくら</rt></ruby><ruby>鍋<rt>なべ</rt></ruby></a></div><div data-sc-content="xref-glossary" class="yomi-xref-glossary">horse meat hotpot</div></div></div></div></li></ol></li><li data-sc-content="forms" class="yomi-forms"><span data-sc-class="tag" data-sc-content="forms-label" class="yomi-forms-label">forms</span><ul><li>桜</li><li>サクラ</li></ul></li></ul><div data-sc-content="attribution" class="yomi-attribution"><a href="https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&amp;q=1593710" target="_blank" rel="noreferrer">JMdict</a> | <a href="https://tatoeba.org/en/sentences/show/75700" target="_blank" rel="noreferrer">Tatoeba</a></div></div></div></div></div></div></div></div>17:Tbe0,<div class='term'><div class='term-title-row'><div class='t'>頑張る</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Jitendex Japanese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'>がんばる</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>★ ateji form</span></div><div class='structured-gloss'><ul data-sc-content="sense-groups" class="yomi-sense-groups" lang="ja"><li data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="v5r" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">5-dan</span><span data-sc-class="tag" data-sc-code="vi" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">intransitive</span><ol><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;①&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>to persevere</li><li>to persist</li><li>to keep at it</li><li>to hang on</li><li>to hold out</li><li>to do one's best</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="頑張れば" data-sc-source="228503" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja">いや、<span data-sc-content="example-keyword" class="yomi-example-keyword"><ruby>頑<rt>がん</rt></ruby><ruby>張<rt>ば</rt></ruby>れば</span>できるよ。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">Yes, he can, if he tries hard.</span></div></div></div></div></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;②&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>to insist that</li><li>to stick to (one's opinion)</li></ul></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;③&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>to remain in a place</li><li>to stick to one's post</li><li>to refuse to budge</li></ul></li></ol></li><li data-sc-content="forms" class="yomi-forms"><span data-sc-class="tag" data-sc-content="forms-label" class="yomi-forms-label">forms</span><table><tr data-sc-content="forms-header-row" class="yomi-forms-header-row"><th></th><th><span><span data-sc-class="form-special">〈</span>頑張る<span data-sc-class="form-special">〉</span></span></th></tr><tr><th>がんばる</th><td data-sc-class="form-pri"><span></span></td></tr></table></li></ul><div data-sc-content="attribution" class="yomi-attribution"><a href="https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&amp;q=1217700" target="_blank" rel="noreferrer">JMdict</a> | <a href="https://tatoeba.org/en/sentences/show/228503" target="_blank" rel="noreferrer">Tatoeba</a></div></div></div></div></div></div></div></div>18:T819,<div class='term'><div class='term-title-row'><div class='t'>優しい</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Jitendex Japanese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'>やさしい</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>★</span></div><div class='structured-gloss'><div data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="adj-i" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">adjective</span><div data-sc-content="sense" class="yomi-sense"><ul data-sc-content="glossary" class="yomi-glossary"><li>tender</li><li>kind</li><li>gentle</li><li>graceful</li><li>affectionate</li><li>amiable</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="優しい" data-sc-source="115967" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja"><ruby>彼<rt>かれ</rt></ruby>の<span data-sc-content="example-keyword" class="yomi-example-keyword"><ruby>優<rt>やさ</rt></ruby>しい</span><ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>で<ruby>彼<rt>かの</rt></ruby><ruby>女<rt>じょ</rt></ruby>の<ruby>気<rt>き</rt></ruby><ruby>持<rt>も</rt></ruby>ちが<ruby>和<rt>やわ</rt></ruby>らいだ。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">She melted at his kind words.</span></div></div></div></div></div></div><div data-sc-content="attribution" class="yomi-attribution"><a href="https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&amp;q=1539040" target="_blank" rel="noreferrer">JMdict</a> | <a href="https://tatoeba.org/en/sentences/show/115967" target="_blank" rel="noreferrer">Tatoeba</a></div></div></div></div></div></div></div></div>19:T12af,<div class='term'><div class='term-title-row'><div class='t'>図書館</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Jitendex Japanese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'>としょかん</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>★ priority form</span></div><div class='structured-gloss'><div data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="n" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">noun</span><div data-sc-content="sense" class="yomi-sense"><ul data-sc-content="glossary" class="yomi-glossary"><li>library</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="図書館" data-sc-source="167040" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja"><ruby>私<rt>わたし</rt></ruby>たちの<ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>には<ruby>立<rt>りっ</rt></ruby><ruby>派<rt>ぱ</rt></ruby>な<span data-sc-content="example-keyword" class="yomi-example-keyword"><ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby></span>があります。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">We have a nice school library.</span></div></div></div></div></div></div><div data-sc-content="forms" class="yomi-forms"><span data-sc-class="tag" data-sc-content="forms-label" class="yomi-forms-label">forms</span><table><tr data-sc-content="forms-header-row" class="yomi-forms-header-row"><th></th><th>図書館</th></tr><tr><th>としょかん</th><td data-sc-class="form-pri"><span></span></td></tr><tr><th>ずしょかん</th><td data-sc-class="form-out"><span></span></td></tr></table></div><div data-sc-content="attribution" class="yomi-attribution"><a href="https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&amp;q=1370420" target="_blank" rel="noreferrer">JMdict</a> | <a href="https://tatoeba.org/en/sentences/show/167040" target="_blank" rel="noreferrer">Tatoeba</a></div></div></div></div></div></div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Jitendex Japanese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'>ずしょかん</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>obsolete reading</span></div><div class='structured-gloss'><div data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="n" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">noun</span><div data-sc-content="sense" class="yomi-sense"><ul data-sc-content="glossary" class="yomi-glossary"><li>library</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="図書館" data-sc-source="167040" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja"><ruby>私<rt>わたし</rt></ruby>たちの<ruby>学<rt>がっ</rt></ruby><ruby>校<rt>こう</rt></ruby>には<ruby>立<rt>りっ</rt></ruby><ruby>派<rt>ぱ</rt></ruby>な<span data-sc-content="example-keyword" class="yomi-example-keyword"><ruby>図<rt>と</rt></ruby><ruby>書<rt>しょ</rt></ruby><ruby>館<rt>かん</rt></ruby></span>があります。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">We have a nice school library.</span></div></div></div></div></div></div><div data-sc-content="forms" class="yomi-forms"><span data-sc-class="tag" data-sc-content="forms-label" class="yomi-forms-label">forms</span><table><tr data-sc-content="forms-header-row" class="yomi-forms-header-row"><th></th><th>図書館</th></tr><tr><th>としょかん</th><td data-sc-class="form-pri"><span></span></td></tr><tr><th>ずしょかん</th><td data-sc-class="form-out"><span></span></td></tr></table></div><div data-sc-content="attribution" class="yomi-attribution"><a href="https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&amp;q=1370420" target="_blank" rel="noreferrer">JMdict</a> | <a href="https://tatoeba.org/en/sentences/show/167040" target="_blank" rel="noreferrer">Tatoeba</a></div></div></div></div></div></div></div></div>1a:Tac1,<div class='term'><div class='term-title-row'><div class='t'>夢</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Jitendex Japanese–English</div></div><div class='reading-group'><div class='reading-column'><span class='r'>ゆめ</span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>★</span></div><div class='structured-gloss'><ul data-sc-content="sense-groups" class="yomi-sense-groups" lang="ja"><li data-sc-content="sense-group" class="yomi-sense-group"><span data-sc-class="tag" data-sc-code="n" data-sc-content="part-of-speech-info" class="yomi-part-of-speech-info">noun</span><ol><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;①&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>dream</li></ul><div data-sc-content="extra-info" class="yomi-extra-info"><div><div data-sc-class="extra-box" data-sc-content="example-sentence" data-sc-sentence-key="夢" data-sc-source="233006" data-sc-source-type="tat" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a"><span lang="ja">あなたの<span data-sc-content="example-keyword" class="yomi-example-keyword"><ruby>夢<rt>ゆめ</rt></ruby></span>がみんな<ruby>実<rt>じつ</rt></ruby><ruby>現<rt>げん</rt></ruby>されますように。</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b"><span lang="en">May all your dreams come true!</span></div></div></div></div></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;②&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>dream</li><li>hope</li><li>wish</li><li>aspiration</li><li>ambition</li></ul></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;③&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>unrealistic aspiration</li><li>daydream</li><li>pipe dream</li></ul></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;④&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>delusion</li><li>illusion</li></ul></li><li data-sc-content="sense" class="yomi-sense" style="list-style-type:&quot;⑤&quot;"><ul data-sc-content="glossary" class="yomi-glossary"><li>fleeting thing</li><li>something short-lived</li></ul></li></ol></li></ul><div data-sc-content="attribution" class="yomi-attribution"><a href="https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&amp;q=1529410" target="_blank" rel="noreferrer">JMdict</a> | <a href="https://tatoeba.org/en/sentences/show/233006" target="_blank" rel="noreferrer">Tatoeba</a></div></div></div></div></div></div></div></div>1b:T192c,span[title] {
+    cursor: help;
+}
+
+ul[data-sc-content="sense-groups"] {
+    list-style-type: "＊";
+}
+
+li[data-sc-content="sense-group"],
+li[data-sc-content="forms"] {
+    padding-left: 0.25em;
+}
+
+div[data-sc-content="sense-group"],
+li[data-sc-content="sense-group"]:first-child {
+    margin-top: 0.1em;
+}
+
+li[data-sc-content="sense-group"] + li[data-sc-content="sense-group"],
+div[data-sc-content="forms"],
+li[data-sc-content="forms"] {
+    margin-top: 0.5em;
+}
+
+li[data-sc-content="sense"] {
+    padding-left: 0.25em;
+    & ul[data-sc-content="glossary"] {
+        list-style-type: none;
+        padding-left: 0.25em;
+    }
+}
+
+span[data-sc-class="tag"] {
+    border-radius: 0.3em;
+    font-size: 0.8em;
+    font-weight: bold;
+    margin-right: 0.5em;
+    padding: 0.2em 0.3em;
+    vertical-align: text-bottom;
+    word-break: keep-all;
+}
+
+span[data-sc-content="part-of-speech-info"] {
+    background-color: #565656;
+    color: white;
+}
+
+span[data-sc-content="misc-info"] {
+    background-color: brown;
+    color: white;
+}
+
+span[data-sc-content="field-info"] {
+    background-color: purple;
+    color: white;
+}
+
+span[data-sc-content="dialect-info"] {
+    background-color: green;
+    color: white;
+}
+
+span[data-sc-content="lang-source-wasei"] {
+    background-color: orange;
+    color: black;
+    margin-left: 0.5em;
+    margin-right: 0;
+}
+
+span[data-sc-content="forms-label"] {
+    background-color: #565656;
+    color: white;
+}
+
+ul[data-sc-content="glossary"] {
+    list-style-type: disc;
+}
+
+span[data-sc-content="registered-trademark"] {
+    vertical-align: super;
+    font-size: 0.6em;
+}
+
+div[data-sc-class="extra-box"] {
+    border-radius: 0.4rem;
+    border-style: none none none solid;
+    border-width: calc(3em / var(--font-size-no-units, 14));
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    width: fit-content;
+}
+
+div[data-sc-class="extra-content"] {
+    margin-left: 0.5rem;
+}
+
+div[data-sc-content="info-gloss"] {
+    border-color: green;
+    background-color: color-mix(in srgb, green 5%, transparent);
+}
+
+div[data-sc-content="sense-note"] {
+    border-color: goldenrod;
+    background-color: color-mix(in srgb, goldenrod 5%, transparent);
+}
+
+div[data-sc-content="lang-source"] {
+    border-color: purple;
+    background-color: color-mix(in srgb, purple 5%, transparent);
+}
+
+div[data-sc-content="xref"] {
+    border-color: #1A73E8;
+    background-color: color-mix(in srgb, #1A73E8 5%, transparent);
+    & span[data-sc-content="reference-label"] {
+        color: #1A73E8;
+    }
+}
+
+div[data-sc-content="antonym"] {
+    border-color: brown;
+    background-color: color-mix(in srgb, brown 5%, transparent);
+    & span[data-sc-content="reference-label"] {
+        color: brown;
+    }
+}
+
+div[data-sc-content="example-sentence"] {
+    border-color: var(--text-color, var(--fg, #333));
+    background-color: color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent);
+}
+
+div[data-sc-content="extra-info"] {
+    margin-left: 0.5em;
+}
+
+div[data-sc-class="extra-label"] {
+    color: #777;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+span[data-sc-content="reference-label"] {
+    font-size: 0.8em;
+    margin-right: 0.5rem;
+}
+
+div[data-sc-content="xref-content"],
+div[data-sc-content="antonym-content"] {
+    font-size: 1.3em;
+}
+
+div[data-sc-content="xref-glossary"],
+div[data-sc-content="antonym-glossary"] {
+    font-size: 0.8rem;
+}
+
+div[data-sc-content="example-sentence-a"] {
+    font-size: 1.3em;
+}
+
+div[data-sc-content="example-sentence-b"] {
+    font-size: 0.8em;
+}
+
+span[data-sc-content="example-keyword"] {
+    color: color-mix(in srgb, lime, var(--text-color, var(--fg, #333)));
+}
+
+span[data-sc-content="attribution-footnote"] {
+    color: #777;
+    font-size: 0.8em;
+    margin-left: 0.25rem;
+    vertical-align: top;
+}
+
+div[data-sc-content="graphic"] {
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+    & .gloss-image-container {
+        border: solid calc(42em / var(--font-size-no-units, 14)) var(--text-color, var(--fg, #333));
+        border-radius: 3%;
+    }
+}
+
+div[data-sc-content="graphic-attribution"] {
+    font-size: 70%;
+    margin-top: 0.25rem;
+}
+
+/* The "forms" section may be contained in a <div> or a <li> depending on the content of the entry. */
+div[data-sc-content="forms"],
+li[data-sc-content="forms"] {
+    & ul {
+        font-size: 1.2em;
+        list-style-type: circle;
+    }
+    & table {
+        margin-top: 0.2em;
+    }
+    & tr {
+        border-width: 1px;
+    }
+    & th {
+        border-width: 1px;
+        font-weight: normal;
+        text-align: left;
+    }
+    & td {
+        border-width: 1px;
+        text-align: center;
+        & span {
+            clip-path: circle();
+            display: block;
+            font-weight: bold;
+            padding: 0 0.5em;
+        }
+    }
+}
+
+/* For the display of sense number restrictions in forms tables */
+th[data-sc-content="forms-row-senses"],
+tr[data-sc-content="forms-col-senses-row"] th {
+    text-align: center;
+}
+
+tr[data-sc-content="forms-header-row"] th {
+    font-size: 1.2em;
+    text-align: center;
+    vertical-align: text-bottom;
+    & span[data-sc-class="old-character"] {
+        text-emphasis-style: dot;
+    }
+}
+
+span[data-sc-class="form-special"] {
+    color: crimson;
+}
+
+td[data-sc-class="form-pri"] > span {
+    color: white;
+    background: radial-gradient(green 50%, white 100%);
+    &::before {
+        content: "△";
+    }
+}
+
+td[data-sc-class="form-irr"] > span {
+    color: white;
+    background: radial-gradient(crimson 50%, white 100%);
+    &::before {
+        content: "✕";
+    }
+}
+
+td[data-sc-class="form-out"] > span {
+    color: white;
+    background: radial-gradient(blue 50%, white 100%);
+    &::before {
+        content: "古";
+    }
+}
+
+td[data-sc-class="form-old"] > span {
+    color: white;
+    background: radial-gradient(blue 50%, white 100%);
+    &::before {
+        content: "旧";
+    }
+}
+
+td[data-sc-class="form-rare"] > span {
+    color: white;
+    background: radial-gradient(purple 50%, white 100%);
+    &::before {
+        content: "▽";
+    }
+}
+
+td[data-sc-class="form-valid"] > span {
+    color: var(--background-color, var(--canvas, #f8f9fa));
+    background: radial-gradient(var(--text-color, var(--fg, #333)) 50%, white 100%);
+    &::before {
+        content: "◇";
+    }
+}
+
+div[data-sc-content="attribution"] {
+    font-size: 0.7em;
+    text-align: right;
+}
+
+div[data-sc-content="redirect-glossary"] {
+    font-size: 180%;
+    margin-top: 0.2em;
+}
+6:["$","div",null,{"className":"page dict-page","children":[["$","header",null,{"children":[["$","$L2",null,{"className":"back shown","href":"/dictionaries/?lang=ja","children":[["$","$L11",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"$undefined","size":18,"aria-hidden":"true"}]," ","Japanese"," dictionaries"]}],["$","h1",null,{"children":"Jitendex Japanese–English"}],["$","p",null,{"className":"dict-pair","children":["Japanese → English",""]}],["$","p",null,{"className":"summary","children":"432k entries"}]]}],["$","section",null,{"className":"dict-sample","children":[["$","h2",null,{"children":"See inside"}],["$","$L12",null,{"id":"jitendex","entries":[{"word":"懐かしい","html":"$13"},{"word":"約束","html":"$14"},{"word":"食べる","html":"$15"},{"word":"桜","html":"$16"},{"word":"頑張る","html":"$17"},{"word":"優しい","html":"$18"},{"word":"図書館","html":"$19"},{"word":"夢","html":"$1a"}],"css":"$1b"}]]}],"$L1c"]}]
+1c:["$","aside",null,{"className":"dict-side","children":[["$","section",null,{"className":"dict-get","children":[["$","h2",null,{"children":"Get this dictionary"}],["$","p",null,{"children":["In Anki, open ",["$","strong",null,{"children":"Tools → YomiLens Settings → Dictionaries"}],", choose ",["$","strong",null,{"children":"Japanese"}]," and click ",["$","strong",null,{"children":"Download"}]," next to its name."]}],["$","p",null,{"children":["$","$L2",null,{"href":"/guides/install-dictionary/","children":"Show me how"}]}],["$","p",null,{"children":[["$","a",null,{"href":"https://github.com/MarshNg/yomilens-dictionaries/releases/download/files-20261228-134242/jitendex.zip","children":"Download the ZIP"}]," (",39," MB) to use it in Yomitan or import it yourself."]}]]}],["$","h2",null,{"children":"Source and license"}],["$","p",null,{"children":"JMdict (CC BY-SA 4.0)"}],["$","p",null,{"className":"dict-credit","children":["© Electronic Dictionary Research and Development Group (",["$","a","1",{"href":"https://www.edrdg.org/","children":"https://www.edrdg.org/"}],"), used under EDRDG licence."]}]]}]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffb52e","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1d1b18","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]
+1d:I[27201,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"IconMark"]
+9:null
+e:[["$","title","0",{"children":"Jitendex Japanese–English | YomiLens"}],["$","meta","1",{"name":"description","content":"432k entries — JMdict (CC BY-SA 4.0)"}],["$","link","2",{"rel":"shortcut icon","href":"/Yomilens/favicon.svg"}],["$","link","3",{"rel":"icon","href":"/Yomilens/favicon.svg"}],["$","$L1d","4",{}]]

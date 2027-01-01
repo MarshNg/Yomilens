@@ -1,0 +1,324 @@
+1:"$Sreact.fragment"
+2:I[22016,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],""]
+3:I[5014,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+4:I[90002,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+10:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+11:"$Sreact.suspense"
+5:T919,<div class='term'><div class='term-title-row'><div class='t'>погода</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Nga – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Thời tiết, tiết trời, trời.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">хорошая <span data-sc-content="bold-text" class="yomi-bold-text">погода</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">trời tốt, tốt trời, thời tiết tốt</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">плохая <span data-sc-content="bold-text" class="yomi-bold-text">погода</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">trời xấu, xấu trời, thời tiết xấu</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">бюро <span data-sc-content="bold-text" class="yomi-bold-text">погоды</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">khí tượng thuỷ văn</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/погода#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>6:T97b,<div class='term'><div class='term-title-row'><div class='t'>воспоминание</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Nga – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Hồi tưởng, hồi ức, nhớ lại.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">воспоминаниея</span> детства</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">những hồi ức (kỷ niệm) thời thơ ấu</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">воспоминаниея</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">(записки) hồi ký, hồi ức</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">воспоминание</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">chỉ còn vương lại một chút hồi ức mà thôi, không còn gì hết cả</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/воспоминание#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>7:Tb7f,<div class='term'><div class='term-title-row'><div class='t'>мечта</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Nga – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Ước mơ, mơ ước.</div></li><li><div>(предмет желаний) [điều] ước ao, ước mong, ước mơ, mong ước, mong muốn, ước vọng, khát vọng, hoài bão.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">его <span data-sc-content="bold-text" class="yomi-bold-text">мечта</span> стать капитаном корабля</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">điều ước ao của nó là trở thành thuyền trưởng</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">это не платье, а <span data-sc-content="bold-text" class="yomi-bold-text">мечта!</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">cái áo dài đó thì tuyệt đẹp</div></div></div></details></div></li><li><div>(о чём-л. нереальном) [điều] mơ mộng, mơ tưởng, mộng tưởng, ảo mộng, ảo tưởng.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">несбыточная, пустая <span data-sc-content="bold-text" class="yomi-bold-text">мечта</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">[điều] mơ mộng hão huyền, mơ tưởng viển vông, mộng tưởng bông lông</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/мечта#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>8:T953,<div class='term'><div class='term-title-row'><div class='t'>смелый</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Nga – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>adj</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Can đảm, bạo dạn, gan dạ, táo bạo, mạnh bạo; (храбрый) dũng cảm.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">смелый</span> наездник</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">kỵ sĩ can đảm</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">смелый</span> воин</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">chiến sĩ dũng cảm (gan dạ, can trường)</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">смелый</span> поступок</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">hành động gan dạ (can đảm, bạo dạn)</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/смелый#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>9:T5f3,<div class='term'><div class='term-title-row'><div class='t'>луна</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Nga – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Trăng, mặt trăng, nguyệt cầu, cung trăng; cung nga, ngọc thỏ, ông quảng, chị Hằng (поэт. ); ông giăng, ônh trăng (дет. ).<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">полная <span data-sc-content="bold-text" class="yomi-bold-text">луна</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">trăng tròn, trăng rằm</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/луна#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>a:T99e,<div class='term'><div class='term-title-row'><div class='t'>любовь</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Nga – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Tình yêu, ái tình, tình ái, luyến ái, ái ân, ân ái, tình.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">материнская <span data-sc-content="bold-text" class="yomi-bold-text">любовь</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">tình mẹ, tình mẫu tử</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">первая <span data-sc-content="bold-text" class="yomi-bold-text">любовь</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">mối tình đầu</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru"><span data-sc-content="bold-text" class="yomi-bold-text">любовь</span> к родине</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">lòng yêu nước, tình yêu tổ quốc, lòng ái quốc</div></div></div></details></div></li><li><div>(склонность, влечение) [sự] ham mê, ham thích, say mê.</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/любовь#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>b:Tc1d,<div class='term'><div class='term-title-row'><div class='t'>здоровье</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Nga – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Sức khỏe.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">слабое <span data-sc-content="bold-text" class="yomi-bold-text">здоровье</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">sức khỏe kém (yếu)</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">справляться о чьём-л <span data-sc-content="bold-text" class="yomi-bold-text">здоровье</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">hỏi thăm sức khỏe của ai</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">как ваше <span data-sc-content="bold-text" class="yomi-bold-text">здоровье?</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">anh có [được] khỏe không?, sức khỏe của anh thế nào?</div></div></div></details></div></li><li><div>.</div></li><li><div>Ваше ~! chúc sức khỏe của anh!, chúc anh khỏe mạnh.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="ru">на <span data-sc-content="bold-text" class="yomi-bold-text">здоровье!</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">(при еде) — chúc ngon miệng!</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/здоровье#Russian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>c:T2d53,/* Tags: top-level and inner tags share one chip look.
+   Category colouring is only valid for top-level tags
+   https://github.com/yomidevs/yomitan/blob/master/docs/making-yomitan-dictionaries.md
+   So we need to add them again for the relevant categories used in inner tags.
+   The dictionary tag keeps Yomitan's own pill and purple.
+   Data-category is locale independent. */
+.tag:not([data-category$='dictionary']) .tag-label,
+div[data-sc-content="tags"] span {
+    background-color: rgba(128, 128, 128, 0.2);
+    border: 1px solid rgba(128, 128, 128, 0.45);
+    border-radius: 1em;
+    color: inherit;
+}
+.tag:not([data-category$='dictionary']) .tag-label {
+    padding: 0.1em 0.55em;
+}
+.tag {
+    min-height: 0;
+}
+.tag:not([data-category$='dictionary']) .tag-label-content {
+    font-size: 0.9em;
+    font-weight: normal;
+    line-height: 1.2;
+}
+div[data-sc-content="tags"] {
+    display: inline;
+}
+div[data-sc-content="tags"]:has(> span:nth-child(4)) {
+    display: block;
+    margin-bottom: 0.15em;
+}
+div[data-sc-content="tags"] span {
+    font-size: 0.8em;
+    color: var(--text-color-light3, #777);
+    padding: 0.1em 0.55em;
+    word-break: keep-all;
+    cursor: help;
+    margin-right: 0.4em;
+}
+.tag[data-category='frequent'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="frequent"] {
+    background-color: rgba(91, 192, 222, 0.25);
+    border-color: rgba(91, 192, 222, 0.65);
+}
+.tag[data-category='archaism'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="archaism"] {
+    background-color: rgba(217, 83, 79, 0.22);
+    border-color: rgba(217, 83, 79, 0.65);
+}
+.tag[data-category='gender-feminine'] .tag-label {
+    background-color: rgba(202, 77, 147, 0.22);
+    border-color: rgba(202, 77, 147, 0.65);
+}
+.tag[data-category='gender-masculine'] .tag-label {
+    background-color: rgba(77, 130, 232, 0.22);
+    border-color: rgba(77, 130, 232, 0.65);
+}
+.tag[data-category='gender-neuter'] .tag-label {
+    background-color: rgba(64, 172, 101, 0.22);
+    border-color: rgba(64, 172, 101, 0.65);
+}
+div[data-sc-content="extra-info"] {
+    margin-left: 0.5em;
+}
+div[data-sc-content="example-sentence"] {
+    background-color: color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent);
+    border-color: var(--text-color, var(--fg, #333));
+    border-style: none none none solid;
+    border-radius: 0.4rem;
+    border-width: calc(3em / var(--font-size-no-units, 14));
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.1rem 0.5rem;
+}
+span[data-sc-content="bold-text"] {
+    font-weight: bold;
+    color: #2e9e2e;
+    color: color-mix(in srgb, lime, var(--text-color, var(--fg, #333)));
+}
+div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+div[data-sc-content="example-sentence-b"] {
+    font-size: 0.8em;
+}
+div[data-sc-content="example-sentence-c"] {
+    font-size: 0.75em;
+    text-align: right;
+}
+/* CJK glyphs are denser, so they get larger sizes and more line height.
+   Wiktionary does the same per script: Hani/Hans/Hant, Hira/Jpan/Kana and Hang/Kore are 120%
+   (with line-height 1 on the span), while Latin, Cyrillic and Greek are left alone
+   https://en.wiktionary.org/wiki/MediaWiki:Gadget-LanguagesAndScripts.css
+   wty writes an explicit lang on these containers, so the rules select on the real language. */
+div[data-sc-content="example-sentence-a"]:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+    line-height: 1.19;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)),
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+}
+/* Keep the sizes of what is nested in a CJK gloss, so they do not grow with it */
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"] {
+    font-size: 0.6667em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"] {
+    font-size: 0.625em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span,
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span {
+    font-size: 0.6667em;
+}
+details[data-sc-content^="details-entry"] {
+    padding-left: 0;
+}
+summary[data-sc-content="summary-entry"] {
+    user-select: none;
+    width: max-content;
+    padding: 0.1em 0.2em;
+}
+[data-sc-content="summary-entry"]::marker {
+    color: var(--checkbox-disabled-color);
+}
+
+/* Gloss numbers as muted numerals, drawn in CSS so they do not depend on the font */
+ol[data-sc-content="glosses"] {
+    list-style: none;
+    counter-reset: gloss;
+}
+ol[data-sc-content="glosses"] > li {
+    position: relative;
+    counter-increment: gloss;
+}
+ol[data-sc-content="glosses"] > li::before {
+    content: counter(gloss) ".";
+    position: absolute;
+    left: -2em;
+    top: 0.2em;
+    width: 1.6em;
+    font-size: 0.85em;
+    line-height: 1.5;
+    text-align: right;
+    color: var(--text-color-light3, #777);
+}
+
+summary[data-sc-content="summary-entry"] {
+    list-style-position: inside;
+    color: var(--text-color-light4);
+}
+
+/* Synonyms (blue) and antonyms (red) as chips on one line, aligned with the gloss text */
+div[data-sc-content="related-words"] {
+    padding-left: var(--list-padding2, 1.4em);
+}
+div[data-sc-content="synonyms"],
+div[data-sc-content="antonyms"],
+div[data-sc-content="coordinate-terms"],
+div[data-sc-content="synonyms"] ul[data-sc-content="synonyms-list"],
+div[data-sc-content="antonyms"] ul[data-sc-content="antonyms-list"],
+div[data-sc-content="coordinate-terms"] ul[data-sc-content="coordinate-terms-list"] {
+    display: inline;
+    list-style: none;
+    padding-left: 0;
+}
+div[data-sc-content="synonyms"] li,
+div[data-sc-content="antonyms"] li,
+div[data-sc-content="coordinate-terms"] li {
+    display: inline-block;
+    padding: 0 0.55em;
+    margin: 0.35em 0.3em 0.1em 0;
+    border-radius: 1em;
+}
+div[data-sc-content="synonyms"] li {
+    background-color: rgba(66, 153, 225, 0.22);
+    border: 1px solid rgba(66, 153, 225, 0.6);
+}
+div[data-sc-content="antonyms"] li {
+    background-color: rgba(229, 83, 75, 0.22);
+    border: 1px solid rgba(229, 83, 75, 0.6);
+}
+div[data-sc-content="coordinate-terms"] li {
+    background-color: rgba(160, 160, 160, 0.22);
+    border: 1px solid rgba(160, 160, 160, 0.6);
+}
+
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"] {
+    color: var(--text-color);
+}
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"]::marker {
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"]:hover {
+    border-radius: 0.4em;
+    background-color: var(--notification-background-color-lighter);
+    cursor: pointer;
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"] ~ div {
+    margin: 0.5em 0;
+}
+div[data-sc-content="backlink"] {
+    font-size: 0.7em;
+    text-align: right;
+}
+
+/* Glossary dictionary only */
+/* None of this interferes with other dictionaries, but if in the future it does,
+*  then consider making a separate css file for each dictionary. */
+div[data-sc-content="sense-label"] {
+    color: #777;
+}
+/* These two are for compact mode. Unfortunately, due to css insertion rules,
+*  we can't select [data-glossary-layout-mode^=compact] as Yomitan does */
+/* Remove the gloss separator */
+.gloss-item:has(.structured-content) ~ .gloss-item:not(:first-child)::before {
+    display: none;
+}
+/* Remove the newline left by the now empty gloss separator */
+.gloss-separator {
+    display: none !important;
+}
+
+/* Grammar and Etymology toggles share one row; an opened one takes the full row */
+div[data-sc-content="preamble"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.75em;
+}
+div[data-sc-content="preamble"] > details[open] {
+    flex: 1 1 100%;
+}
+/* Where supported, they behave like tabs: toggles stay in one row, content opens below */
+@supports selector(::details-content) {
+    div[data-sc-content="preamble"] {
+        display: grid;
+        grid-template-columns: max-content max-content 1fr;
+        column-gap: 0.75em;
+    }
+    div[data-sc-content="preamble"] > details {
+        display: contents;
+    }
+    div[data-sc-content="preamble"] > details > summary {
+        grid-row: 1;
+    }
+    div[data-sc-content="preamble"] > details::details-content {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Grammar and Etymology toggles share the accent color of the examples toggle */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {
+    color: var(--link-color, #1a73e8);
+}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {
+    color: var(--link-color, #1a73e8);
+}
+
+/* The examples toggle is an accent glyph at the end of the gloss line, open or closed */
+details[data-sc-content="details-entry-examples"] {
+    display: inline;
+}
+details[data-sc-content="details-entry-examples"] > summary {
+    display: inline;
+    font-size: 0;
+}
+details[data-sc-content="details-entry-examples"] > summary::before {
+    content: "▸";
+    display: inline-block;
+    width: 1.1em;
+    margin-left: 0.3rem;
+    font-size: 0.85rem;
+    text-align: center;
+    border-radius: 0.3em;
+    color: var(--link-color, #1a73e8);
+}
+details[data-sc-content="details-entry-examples"]:lang(ja) > summary::before {
+    margin-left: 0;
+}
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    content: "▾";
+}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    background-color: rgba(26, 115, 232, 0.14);
+}
+
+[data-sc-content="wt-inf"]{font-size:.85em;opacity:.7}
+
+/* YomiLens: toggles, links and chips follow the theme */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {color:inherit;opacity:.7;font-size:.88em}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {color:inherit}
+details[data-sc-content="details-entry-examples"] > summary::before {color:inherit;opacity:.65}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {background-color:rgba(128,128,128,.18)}
+div[data-sc-content="tags"] span {color:inherit}
+ol[data-sc-content="glosses"] {margin-top:.35em;margin-bottom:.35em}
+ol[data-sc-content="glosses"] > li {margin-bottom:.2em}
+ol[data-sc-content="glosses"] > li::before {color:inherit;opacity:.65}
+div[data-sc-content="synonyms"] li {background-color:rgba(128,128,128,.15);border-color:rgba(128,128,128,.45)}
+span[data-sc-content="bold-text"] {color:inherit}
+div[data-sc-content="backlink"] a {color:inherit;opacity:.6}
+a:has(+ [data-sc-content="wt-inf"]) {color:inherit}
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"page dict-page","children":[["$","header",null,{"children":[["$","$L2",null,{"className":"back shown","href":"/dictionaries/?lang=ru","children":[["$","$L3",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"size":18,"aria-hidden":"true"}]," ","Russian"," dictionaries"]}],["$","h1",null,{"children":"Từ điển Nga – Việt (Wiktionary)"}],["$","p",null,{"className":"dict-pair","children":["Russian → Vietnamese",""]}],["$","p",null,{"className":"summary","children":"Short Vietnamese meanings for Russian words"}]]}],["$","section",null,{"className":"dict-sample","children":[["$","h2",null,{"children":"See inside"}],["$","$L4",null,{"id":"wiktionary-ru-vi","entries":[{"word":"погода","html":"$5"},{"word":"друг","html":"<div class='term'><div class='term-title-row'><div class='t'>друг</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Nga – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='structured-gloss'><div data-sc-content=\"wt-form\" class=\"yomi-wt-form\">→ <a href=\"?q=подруга&amp;wildcards=off\">подруга</a><span data-sc-content=\"wt-inf\" class=\"yomi-wt-inf\"> masculine</span></div></div></div></div></div></div></div></div>"},{"word":"воспоминание","html":"$6"},{"word":"мечта","html":"$7"},{"word":"смелый","html":"$8"},{"word":"луна","html":"$9"},{"word":"любовь","html":"$a"},{"word":"здоровье","html":"$b"}],"css":"$c"}]]}],"$Ld"]}],["$Le"],"$Lf"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"qgZkb8IFhNYr0-r19AgW4"}
+d:["$","aside",null,{"className":"dict-side","children":[["$","section",null,{"className":"dict-get","children":[["$","h2",null,{"children":"Get this dictionary"}],["$","p",null,{"children":["In Anki, open ",["$","strong",null,{"children":"Tools → YomiLens Settings → Dictionaries"}],", choose ",["$","strong",null,{"children":"Russian"}]," and click ",["$","strong",null,{"children":"Download"}]," next to its name."]}],["$","p",null,{"children":["$","$L2",null,{"href":"/guides/install-dictionary/","children":"Show me how"}]}],["$","p",null,{"children":[["$","a",null,{"href":"https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-ru-vi.zip","children":"Download the ZIP"}]," (",5," MB) to use it in Yomitan or import it yourself."]}]]}],["$","h2",null,{"children":"Source and license"}],["$","p",null,{"children":"Vietnamese Wiktionary (CC BY-SA 4.0)"}],["$","p",null,{"className":"dict-credit","children":["Wiktionary contributors (",["$","a","1",{"href":"https://vi.wiktionary.org/","children":"https://vi.wiktionary.org/"}],"), CC BY-SA 4.0, via Kaikki/wiktextract (",["$","a","3",{"href":"https://kaikki.org/","children":"https://kaikki.org/"}],") and wty by yomidevs (",["$","a","5",{"href":"https://github.com/yomidevs/wiktionary-to-yomitan","children":"https://github.com/yomidevs/wiktionary-to-yomitan"}],"). Adapted; shared under CC BY-SA 4.0.\nChanged for YomiLens (2026-12-23): Colours follow the theme."]}]]}]
+e:["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/179omaqz8~.u0.js","async":true}]
+f:["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]
+12:null

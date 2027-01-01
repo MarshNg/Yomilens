@@ -1,0 +1,338 @@
+1:"$Sreact.fragment"
+2:I[22016,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],""]
+3:I[36929,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+4:I[39756,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+5:I[37457,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+7:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+b:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"ViewportBoundary"]
+d:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"MetadataBoundary"]
+f:I[68027,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default",1]
+:HL["/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","style"]
+:HC["/",""]
+:HL["/Yomilens/favicon.svg","image"]
+:HL["/Yomilens/cat/not-found.svg","image"]
+0:{"P":null,"c":["","dictionaries","wiktionary-id-en",""],"q":"","i":false,"f":[[["",{"children":["dictionaries",{"children":[["id","wiktionary-id-en","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"var q=new URLSearchParams(location.search);if(q.get(\"view\")===\"anki\"){document.documentElement.dataset.view=\"anki\";document.documentElement.dataset.theme=q.get(\"theme\")===\"dark\"?\"dark\":\"light\"}"}}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],["$","header",null,{"className":"site-bar","children":["$","div",null,{"className":"site-bar-inner","children":[["$","$L2",null,{"className":"brand","href":"/","children":[["$","img",null,{"src":"/Yomilens/favicon.svg","width":36,"height":36,"alt":""}],"YomiLens"]}],["$","$L3",null,{}],["$","a",null,{"className":"get","href":"https://ankiweb.net/shared/info/1807906393","children":"Get the add-on"}]]}]}],["$","main",null,{"id":"content","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"page","children":["$","header",null,{"className":"page-head","children":[["$","div",null,{"children":[["$","h1",null,{"children":"This page is not here"}],["$","p",null,{"children":["A dictionary added today may not have its page yet. See ",["$","$L2",null,{"href":"/dictionaries/","children":"all dictionaries"}]," or ",["$","$L2",null,{"href":"/guides/","children":"all guides"}],"."]}]]}],["$","img",null,{"className":"cat ","src":"/Yomilens/cat/not-found.svg","alt":""}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"children":[["$","p",null,{"children":"YomiLens reads Yomitan and Yomichan dictionaries. Dictionary data comes from EDRDG, Jitendex, CC-CEDICT, Open English WordNet, LingLook / Phong Phan, Free Vietnamese Dictionary Project, LisaanMasry and other open projects."}],["$","p",null,{"className":"footer-links","children":[["$","a",null,{"href":"https://ankiweb.net/shared/info/1807906393","children":"AnkiWeb"}],["$","$L2",null,{"href":"/dictionaries/","children":"Dictionaries"}],["$","a",null,{"href":"https://github.com/MarshNg/Yomilens","children":"GitHub"}],["$","a",null,{"href":"https://github.com/MarshNg/Yomilens/issues","children":"Report a problem"}]]}]]}]}]]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/179omaqz8~.u0.js","async":true,"nonce":"$undefined"}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],{},null,false,null]},null,false,"$@a"]},null,false,"$@a"]},null,false,null],["$","$1","h",{"children":[null,["$","$Lb",null,{"children":"$Lc"}],["$","div",null,{"hidden":true,"children":["$","$Ld",null,{"children":["$","$8",null,{"name":"Next.Metadata","children":"$Le"}]}]}],null]}],false]],"m":"$undefined","G":["$f",[["$","link","0",{"rel":"stylesheet","href":"/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qgZkb8IFhNYr0-r19AgW4"}
+10:[]
+a:"$W10"
+11:I[5014,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+12:I[90002,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+13:T601,<div class='term'><div class='term-title-row'><div class='t en-term'>musik</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Indonesian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">musik (plural musik-musik)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Dutch muziek, from French musique, from Latin (ars) mūsica.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>music (sound, organized in time in a melodious way)</div></li><li><div>music (the art of creating musics)</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/musik#Indonesian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>14:T872,<div class='term'><div class='term-title-row'><div class='t en-term'>tertawa</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Indonesian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>v</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Malay tertawa, from Classical Malay tertawa. By surface analysis, ter- + tawa.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>to laugh<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="id">Kita sering kali menemukan diri kita <span data-sc-content="bold-text" class="yomi-bold-text">tertawa</span> pada saat-saat yang paling aneh.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">We often find ourselves <span data-sc-content="bold-text" class="yomi-bold-text">laughing</span> at the most bizarre moments.</div><div data-sc-content="example-sentence-c" class="yomi-example-sentence-c" lang="en">2015 May 4, “Mengapa kita tertawa secara tidak pantas?”, in BBC, archived from the original on 23 Feb 2016</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/tertawa#Indonesian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>15:T4f9,<div class='term'><div class='term-title-row'><div class='t en-term'>cuaca</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Indonesian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Malay cuaca, from Tamil சுவச்சம் (cuvaccam, “clearness (of the atmosphere)”), from Sanskrit स्वच्छ (svaccha, “pure, clear, transparent”).</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>weather</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/cuaca#Indonesian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>16:T75a,<div class='term'><div class='term-title-row'><div class='t en-term'>belajar</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Indonesian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>v</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Malay belajar, from Classical Malay belajar. Equivalent to ber- + ajar.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>to study; to learn<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="id">Aku sedang <span data-sc-content="bold-text" class="yomi-bold-text">belajar</span> mengemudi.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">I'm <span data-sc-content="bold-text" class="yomi-bold-text">learn</span>ing how to drive.</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/belajar#Indonesian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>17:Ta37,<div class='term'><div class='term-title-row'><div class='t en-term'>rumah</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Indonesian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">rumah (plural rumah-rumah)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Malay rumah, from Classical Malay رومه (“house”), from Proto-Malayic *rumah, from Proto-Malayo-Polynesian *ʀumaq, from Proto-Austronesian *ʀumaq. Doublet of uma.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>house:</div><ul><li>abode</li><li><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">💼</span></div>a building intended to contain a single household, as opposed to an apartment or condominium or building containing these</li></ul></li><li><div>home (house or structure in which someone lives)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="id">Kemarin aku pergi ke <span data-sc-content="bold-text" class="yomi-bold-text">rumah</span> teman.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">I went to a friend’s <span data-sc-content="bold-text" class="yomi-bold-text">home</span> yesterday.</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/rumah#Indonesian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>18:T8ae,<div class='term'><div class='term-title-row'><div class='t en-term'>keluarga</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Indonesian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">kêluarga (plural keluarga-keluarga)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Malay keluarga (“family”). Compare to Javanese ꦏꦸꦭꦮꦂꦒ (kulawarga) and ꦏꦮꦸꦭꦮꦂꦒ (kawulawarga).<br>* Displaced native sanak.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>family</div><ul><li>immediate family as a group, or group of people related by blood, marriage, law, or custom</li><li>any group or aggregation of things classed together with common characteristics</li><li><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">biol</span><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">txnmy</span></div>a category in the classification of organisms</li></ul></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">math</span></div>class (a collection of sets definable by a shared property)</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/keluarga#Indonesian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>19:T10d3,<div class='term'><div class='term-title-row'><div class='t en-term'>teman</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Indonesian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">têman (plural teman-teman)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Malay teman, from Classical Malay [script needed] (teman), from Tamil தமன் (tamaṉ, “friend; relative”). Mostly displaced native kawan, though in Standard Malay the word remains predominantly more in use than teman.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>friend<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="id">Kemarin aku pergi ke rumah <span data-sc-content="bold-text" class="yomi-bold-text">teman</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">I went to a friend's house yesterday.</div></div></div></details></div></li><li><div>associate, partner: someone who is associated with another in a common activity</div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="register" class="yomi-tag">col</span></div>complement, supplement</div></li></ol><div data-sc-content="related-words" class="yomi-related-words" lang="id"><div data-sc-content="synonyms" class="yomi-synonyms"><ul data-sc-content="synonyms-list" class="yomi-synonyms-list"><li data-sc-content="synonym-item" class="yomi-synonym-item">handai</li><li data-sc-content="synonym-item" class="yomi-synonym-item">kanca</li><li data-sc-content="synonym-item" class="yomi-synonym-item">sahabat</li></ul></div><div data-sc-content="antonyms" class="yomi-antonyms"><ul data-sc-content="antonyms-list" class="yomi-antonyms-list"><li data-sc-content="antonym-item" class="yomi-antonym-item">lawan</li><li data-sc-content="antonym-item" class="yomi-antonym-item">musuh</li></ul></div></div><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/teman#Indonesian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>pron col dialect sg</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Malay teman, from Classical Malay [script needed] (teman), from Tamil தமன் (tamaṉ, “friend; relative”). Mostly displaced native kawan, though in Standard Malay the word remains predominantly more in use than teman.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>first person singular pronoun</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/teman#Indonesian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>1a:T6bc,<div class='term'><div class='term-title-row'><div class='t en-term'>langit</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Indonesian–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">langit (plural langit-langit)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Etymology tree<br>Proto-Austronesian *laŋiC<br>Proto-Malayo-Polynesian *laŋit<br>Proto-Malayic *laŋit<br>Malay langit<br>Indonesian langit<br>Inherited from Malay langit, from Proto-Malayic *laŋit, from Proto-Malayo-Polynesian *laŋit, from Proto-Austronesian *laŋiC. Compare Malagasy lanitra, Māori rangi.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>sky (the atmosphere above a given point)</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/langit#Indonesian" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>1b:T2d53,/* Tags: top-level and inner tags share one chip look.
+   Category colouring is only valid for top-level tags
+   https://github.com/yomidevs/yomitan/blob/master/docs/making-yomitan-dictionaries.md
+   So we need to add them again for the relevant categories used in inner tags.
+   The dictionary tag keeps Yomitan's own pill and purple.
+   Data-category is locale independent. */
+.tag:not([data-category$='dictionary']) .tag-label,
+div[data-sc-content="tags"] span {
+    background-color: rgba(128, 128, 128, 0.2);
+    border: 1px solid rgba(128, 128, 128, 0.45);
+    border-radius: 1em;
+    color: inherit;
+}
+.tag:not([data-category$='dictionary']) .tag-label {
+    padding: 0.1em 0.55em;
+}
+.tag {
+    min-height: 0;
+}
+.tag:not([data-category$='dictionary']) .tag-label-content {
+    font-size: 0.9em;
+    font-weight: normal;
+    line-height: 1.2;
+}
+div[data-sc-content="tags"] {
+    display: inline;
+}
+div[data-sc-content="tags"]:has(> span:nth-child(4)) {
+    display: block;
+    margin-bottom: 0.15em;
+}
+div[data-sc-content="tags"] span {
+    font-size: 0.8em;
+    color: var(--text-color-light3, #777);
+    padding: 0.1em 0.55em;
+    word-break: keep-all;
+    cursor: help;
+    margin-right: 0.4em;
+}
+.tag[data-category='frequent'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="frequent"] {
+    background-color: rgba(91, 192, 222, 0.25);
+    border-color: rgba(91, 192, 222, 0.65);
+}
+.tag[data-category='archaism'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="archaism"] {
+    background-color: rgba(217, 83, 79, 0.22);
+    border-color: rgba(217, 83, 79, 0.65);
+}
+.tag[data-category='gender-feminine'] .tag-label {
+    background-color: rgba(202, 77, 147, 0.22);
+    border-color: rgba(202, 77, 147, 0.65);
+}
+.tag[data-category='gender-masculine'] .tag-label {
+    background-color: rgba(77, 130, 232, 0.22);
+    border-color: rgba(77, 130, 232, 0.65);
+}
+.tag[data-category='gender-neuter'] .tag-label {
+    background-color: rgba(64, 172, 101, 0.22);
+    border-color: rgba(64, 172, 101, 0.65);
+}
+div[data-sc-content="extra-info"] {
+    margin-left: 0.5em;
+}
+div[data-sc-content="example-sentence"] {
+    background-color: color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent);
+    border-color: var(--text-color, var(--fg, #333));
+    border-style: none none none solid;
+    border-radius: 0.4rem;
+    border-width: calc(3em / var(--font-size-no-units, 14));
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.1rem 0.5rem;
+}
+span[data-sc-content="bold-text"] {
+    font-weight: bold;
+    color: #2e9e2e;
+    color: color-mix(in srgb, lime, var(--text-color, var(--fg, #333)));
+}
+div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+div[data-sc-content="example-sentence-b"] {
+    font-size: 0.8em;
+}
+div[data-sc-content="example-sentence-c"] {
+    font-size: 0.75em;
+    text-align: right;
+}
+/* CJK glyphs are denser, so they get larger sizes and more line height.
+   Wiktionary does the same per script: Hani/Hans/Hant, Hira/Jpan/Kana and Hang/Kore are 120%
+   (with line-height 1 on the span), while Latin, Cyrillic and Greek are left alone
+   https://en.wiktionary.org/wiki/MediaWiki:Gadget-LanguagesAndScripts.css
+   wty writes an explicit lang on these containers, so the rules select on the real language. */
+div[data-sc-content="example-sentence-a"]:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+    line-height: 1.19;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)),
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+}
+/* Keep the sizes of what is nested in a CJK gloss, so they do not grow with it */
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"] {
+    font-size: 0.6667em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"] {
+    font-size: 0.625em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span,
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span {
+    font-size: 0.6667em;
+}
+details[data-sc-content^="details-entry"] {
+    padding-left: 0;
+}
+summary[data-sc-content="summary-entry"] {
+    user-select: none;
+    width: max-content;
+    padding: 0.1em 0.2em;
+}
+[data-sc-content="summary-entry"]::marker {
+    color: var(--checkbox-disabled-color);
+}
+
+/* Gloss numbers as muted numerals, drawn in CSS so they do not depend on the font */
+ol[data-sc-content="glosses"] {
+    list-style: none;
+    counter-reset: gloss;
+}
+ol[data-sc-content="glosses"] > li {
+    position: relative;
+    counter-increment: gloss;
+}
+ol[data-sc-content="glosses"] > li::before {
+    content: counter(gloss) ".";
+    position: absolute;
+    left: -2em;
+    top: 0.2em;
+    width: 1.6em;
+    font-size: 0.85em;
+    line-height: 1.5;
+    text-align: right;
+    color: var(--text-color-light3, #777);
+}
+
+summary[data-sc-content="summary-entry"] {
+    list-style-position: inside;
+    color: var(--text-color-light4);
+}
+
+/* Synonyms (blue) and antonyms (red) as chips on one line, aligned with the gloss text */
+div[data-sc-content="related-words"] {
+    padding-left: var(--list-padding2, 1.4em);
+}
+div[data-sc-content="synonyms"],
+div[data-sc-content="antonyms"],
+div[data-sc-content="coordinate-terms"],
+div[data-sc-content="synonyms"] ul[data-sc-content="synonyms-list"],
+div[data-sc-content="antonyms"] ul[data-sc-content="antonyms-list"],
+div[data-sc-content="coordinate-terms"] ul[data-sc-content="coordinate-terms-list"] {
+    display: inline;
+    list-style: none;
+    padding-left: 0;
+}
+div[data-sc-content="synonyms"] li,
+div[data-sc-content="antonyms"] li,
+div[data-sc-content="coordinate-terms"] li {
+    display: inline-block;
+    padding: 0 0.55em;
+    margin: 0.35em 0.3em 0.1em 0;
+    border-radius: 1em;
+}
+div[data-sc-content="synonyms"] li {
+    background-color: rgba(66, 153, 225, 0.22);
+    border: 1px solid rgba(66, 153, 225, 0.6);
+}
+div[data-sc-content="antonyms"] li {
+    background-color: rgba(229, 83, 75, 0.22);
+    border: 1px solid rgba(229, 83, 75, 0.6);
+}
+div[data-sc-content="coordinate-terms"] li {
+    background-color: rgba(160, 160, 160, 0.22);
+    border: 1px solid rgba(160, 160, 160, 0.6);
+}
+
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"] {
+    color: var(--text-color);
+}
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"]::marker {
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"]:hover {
+    border-radius: 0.4em;
+    background-color: var(--notification-background-color-lighter);
+    cursor: pointer;
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"] ~ div {
+    margin: 0.5em 0;
+}
+div[data-sc-content="backlink"] {
+    font-size: 0.7em;
+    text-align: right;
+}
+
+/* Glossary dictionary only */
+/* None of this interferes with other dictionaries, but if in the future it does,
+*  then consider making a separate css file for each dictionary. */
+div[data-sc-content="sense-label"] {
+    color: #777;
+}
+/* These two are for compact mode. Unfortunately, due to css insertion rules,
+*  we can't select [data-glossary-layout-mode^=compact] as Yomitan does */
+/* Remove the gloss separator */
+.gloss-item:has(.structured-content) ~ .gloss-item:not(:first-child)::before {
+    display: none;
+}
+/* Remove the newline left by the now empty gloss separator */
+.gloss-separator {
+    display: none !important;
+}
+
+/* Grammar and Etymology toggles share one row; an opened one takes the full row */
+div[data-sc-content="preamble"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.75em;
+}
+div[data-sc-content="preamble"] > details[open] {
+    flex: 1 1 100%;
+}
+/* Where supported, they behave like tabs: toggles stay in one row, content opens below */
+@supports selector(::details-content) {
+    div[data-sc-content="preamble"] {
+        display: grid;
+        grid-template-columns: max-content max-content 1fr;
+        column-gap: 0.75em;
+    }
+    div[data-sc-content="preamble"] > details {
+        display: contents;
+    }
+    div[data-sc-content="preamble"] > details > summary {
+        grid-row: 1;
+    }
+    div[data-sc-content="preamble"] > details::details-content {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Grammar and Etymology toggles share the accent color of the examples toggle */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {
+    color: var(--link-color, #1a73e8);
+}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {
+    color: var(--link-color, #1a73e8);
+}
+
+/* The examples toggle is an accent glyph at the end of the gloss line, open or closed */
+details[data-sc-content="details-entry-examples"] {
+    display: inline;
+}
+details[data-sc-content="details-entry-examples"] > summary {
+    display: inline;
+    font-size: 0;
+}
+details[data-sc-content="details-entry-examples"] > summary::before {
+    content: "▸";
+    display: inline-block;
+    width: 1.1em;
+    margin-left: 0.3rem;
+    font-size: 0.85rem;
+    text-align: center;
+    border-radius: 0.3em;
+    color: var(--link-color, #1a73e8);
+}
+details[data-sc-content="details-entry-examples"]:lang(ja) > summary::before {
+    margin-left: 0;
+}
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    content: "▾";
+}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    background-color: rgba(26, 115, 232, 0.14);
+}
+
+[data-sc-content="wt-inf"]{font-size:.85em;opacity:.7}
+
+/* YomiLens: toggles, links and chips follow the theme */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {color:inherit;opacity:.7;font-size:.88em}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {color:inherit}
+details[data-sc-content="details-entry-examples"] > summary::before {color:inherit;opacity:.65}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {background-color:rgba(128,128,128,.18)}
+div[data-sc-content="tags"] span {color:inherit}
+ol[data-sc-content="glosses"] {margin-top:.35em;margin-bottom:.35em}
+ol[data-sc-content="glosses"] > li {margin-bottom:.2em}
+ol[data-sc-content="glosses"] > li::before {color:inherit;opacity:.65}
+div[data-sc-content="synonyms"] li {background-color:rgba(128,128,128,.15);border-color:rgba(128,128,128,.45)}
+span[data-sc-content="bold-text"] {color:inherit}
+div[data-sc-content="backlink"] a {color:inherit;opacity:.6}
+a:has(+ [data-sc-content="wt-inf"]) {color:inherit}
+6:["$","div",null,{"className":"page dict-page","children":[["$","header",null,{"children":[["$","$L2",null,{"className":"back shown","href":"/dictionaries/?lang=id","children":[["$","$L11",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"$undefined","size":18,"aria-hidden":"true"}]," ","Indonesian"," dictionaries"]}],["$","h1",null,{"children":"Indonesian–English (Wiktionary)"}],["$","p",null,{"className":"dict-pair","children":["Indonesian → English",""]}],["$","p",null,{"className":"summary","children":"Indonesian words with English meanings"}]]}],["$","section",null,{"className":"dict-sample","children":[["$","h2",null,{"children":"See inside"}],["$","$L12",null,{"id":"wiktionary-id-en","entries":[{"word":"musik","html":"$13"},{"word":"tertawa","html":"$14"},{"word":"cuaca","html":"$15"},{"word":"belajar","html":"$16"},{"word":"rumah","html":"$17"},{"word":"keluarga","html":"$18"},{"word":"teman","html":"$19"},{"word":"langit","html":"$1a"}],"css":"$1b"}]]}],"$L1c"]}]
+1c:["$","aside",null,{"className":"dict-side","children":[["$","section",null,{"className":"dict-get","children":[["$","h2",null,{"children":"Get this dictionary"}],["$","p",null,{"children":["In Anki, open ",["$","strong",null,{"children":"Tools → YomiLens Settings → Dictionaries"}],", choose ",["$","strong",null,{"children":"Indonesian"}]," and click ",["$","strong",null,{"children":"Download"}]," next to its name."]}],["$","p",null,{"children":["$","$L2",null,{"href":"/guides/install-dictionary/","children":"Show me how"}]}],["$","p",null,{"children":[["$","a",null,{"href":"https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-id-en.zip","children":"Download the ZIP"}]," (",3," MB) to use it in Yomitan or import it yourself."]}]]}],["$","h2",null,{"children":"Source and license"}],["$","p",null,{"children":"Wiktionary (CC BY-SA 4.0)"}],["$","p",null,{"className":"dict-credit","children":["Wiktionary contributors (",["$","a","1",{"href":"https://en.wiktionary.org/","children":"https://en.wiktionary.org/"}],"), CC BY-SA 4.0, via Kaikki/wiktextract (",["$","a","3",{"href":"https://kaikki.org/","children":"https://kaikki.org/"}],") and wty by yomidevs (",["$","a","5",{"href":"https://github.com/yomidevs/wiktionary-to-yomitan","children":"https://github.com/yomidevs/wiktionary-to-yomitan"}],"). Adapted; shared under CC BY-SA 4.0.\nChanged for YomiLens (2026-12-23): Colours follow the theme."]}]]}]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffb52e","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1d1b18","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]
+1d:I[27201,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"IconMark"]
+9:null
+e:[["$","title","0",{"children":"Indonesian–English (Wiktionary) | YomiLens"}],["$","meta","1",{"name":"description","content":"Indonesian words with English meanings — Wiktionary (CC BY-SA 4.0)"}],["$","link","2",{"rel":"shortcut icon","href":"/Yomilens/favicon.svg"}],["$","link","3",{"rel":"icon","href":"/Yomilens/favicon.svg"}],["$","$L1d","4",{}]]

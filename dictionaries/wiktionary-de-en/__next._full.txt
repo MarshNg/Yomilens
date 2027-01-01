@@ -1,0 +1,338 @@
+1:"$Sreact.fragment"
+2:I[22016,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],""]
+3:I[36929,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+4:I[39756,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+5:I[37457,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default"]
+7:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+b:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"ViewportBoundary"]
+d:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"MetadataBoundary"]
+f:I[68027,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"default",1]
+:HL["/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","style"]
+:HC["/",""]
+:HL["/Yomilens/favicon.svg","image"]
+:HL["/Yomilens/cat/not-found.svg","image"]
+0:{"P":null,"c":["","dictionaries","wiktionary-de-en",""],"q":"","i":false,"f":[[["",{"children":["dictionaries",{"children":[["id","wiktionary-de-en","d",null],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",16],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"var q=new URLSearchParams(location.search);if(q.get(\"view\")===\"anki\"){document.documentElement.dataset.view=\"anki\";document.documentElement.dataset.theme=q.get(\"theme\")===\"dark\"?\"dark\":\"light\"}"}}],["$","a",null,{"className":"skip","href":"#content","children":"Skip to content"}],["$","header",null,{"className":"site-bar","children":["$","div",null,{"className":"site-bar-inner","children":[["$","$L2",null,{"className":"brand","href":"/","children":[["$","img",null,{"src":"/Yomilens/favicon.svg","width":36,"height":36,"alt":""}],"YomiLens"]}],["$","$L3",null,{}],["$","a",null,{"className":"get","href":"https://ankiweb.net/shared/info/1807906393","children":"Get the add-on"}]]}]}],["$","main",null,{"id":"content","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"page","children":["$","header",null,{"className":"page-head","children":[["$","div",null,{"children":[["$","h1",null,{"children":"This page is not here"}],["$","p",null,{"children":["A dictionary added today may not have its page yet. See ",["$","$L2",null,{"href":"/dictionaries/","children":"all dictionaries"}]," or ",["$","$L2",null,{"href":"/guides/","children":"all guides"}],"."]}]]}],["$","img",null,{"className":"cat ","src":"/Yomilens/cat/not-found.svg","alt":""}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"children":[["$","p",null,{"children":"YomiLens reads Yomitan and Yomichan dictionaries. Dictionary data comes from EDRDG, Jitendex, CC-CEDICT, Open English WordNet, LingLook / Phong Phan, Free Vietnamese Dictionary Project, LisaanMasry and other open projects."}],["$","p",null,{"className":"footer-links","children":[["$","a",null,{"href":"https://ankiweb.net/shared/info/1807906393","children":"AnkiWeb"}],["$","$L2",null,{"href":"/dictionaries/","children":"Dictionaries"}],["$","a",null,{"href":"https://github.com/MarshNg/Yomilens","children":"GitHub"}],["$","a",null,{"href":"https://github.com/MarshNg/Yomilens/issues","children":"Report a problem"}]]}]]}]}]]}]}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["$","$1","c",{"children":["$L6",[["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/179omaqz8~.u0.js","async":true,"nonce":"$undefined"}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],{},null,false,null]},null,false,"$@a"]},null,false,"$@a"]},null,false,null],["$","$1","h",{"children":[null,["$","$Lb",null,{"children":"$Lc"}],["$","div",null,{"hidden":true,"children":["$","$Ld",null,{"children":["$","$8",null,{"name":"Next.Metadata","children":"$Le"}]}]}],null]}],false]],"m":"$undefined","G":["$f",[["$","link","0",{"rel":"stylesheet","href":"/Yomilens/_next/static/chunks/15.xpzgxx1f6w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"h":null,"s":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qgZkb8IFhNYr0-r19AgW4"}
+10:[]
+a:"$W10"
+11:I[5014,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+12:I[90002,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+13:T100c,<div class='term'><div class='term-title-row'><div class='t en-term'>Wetter</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>German–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n neut strong</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">Wetter n (strong, genitive Wetters, plural Wetter, diminutive Wetterchen n)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Middle High German wëter, from Old High German wëtar, from Proto-Germanic *wedrą, from Proto-Indo-European *h₂wéh₁dʰrom, from *h₂weh₁- (“to blow; wind”) + *-dʰrom (instrument noun–deriving suffix). Compare Alemannic German Wätter, German Low German Weder, Luxembourgish Wieder, Dutch weer, English weather, Danish vejr.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>weather<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Heute ist schönes <span data-sc-content="bold-text" class="yomi-bold-text">Wetter</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">The <span data-sc-content="bold-text" class="yomi-bold-text">weather</span> is nice today.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Das <span data-sc-content="bold-text" class="yomi-bold-text">Wetter</span> in Griechenland war wirklich toll.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">The <span data-sc-content="bold-text" class="yomi-bold-text">weather</span> in Greece was wonderful.</div></div></div></details></div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="usage" class="yomi-tag">uncmmn</span></div>storm, rainstorm</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/Wetter#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>name neut prop-n</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">Wetter n (proper noun, genitive Wetters or (optionally with an article) Wetter)</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>a town in Hesse, Germany</div></li><li><div>a town in Ruhr district, Germany</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/Wetter#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>14:T618,<div class='term'><div class='term-title-row'><div class='t en-term'>mutig</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>German–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>adj</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">mutig (strong nominative masculine singular mutiger, comparative mutiger, superlative am mutigsten)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Middle High German muotic, from Old High German muotag, from Proto-Germanic *mōdagaz; equivalent to Mut + -ig.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>courageous</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/mutig#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>15:Td0b,<div class='term'><div class='term-title-row'><div class='t en-term'>Heimat</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>German–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">Heimat f (genitive Heimat, plural Heimaten)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">First attested in the 11th century. From Middle High German heimuote, heimüete, from Old High German heimōti, heimuoti, from Proto-West Germanic *haimōdī (“homeland”). Compare Bavarian Hoamat, Silesian East Central German Heemte.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>home, home town, homeland, native land<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Ich habe meine <span data-sc-content="bold-text" class="yomi-bold-text">Heimat</span> Türkei vor zwei Jahren verlassen.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">I left my <span data-sc-content="bold-text" class="yomi-bold-text">native</span> Turkey two years ago.</div></div></div></details></div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="usage" class="yomi-tag">fig</span></div>home; homeland; place where something originated or where it is deep-rooted<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Bayern ist die <span data-sc-content="bold-text" class="yomi-bold-text">Heimat</span> von Brezeln und Weißbier.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">Bavaria is the <span data-sc-content="bold-text" class="yomi-bold-text">homeland</span> of pretzels and wheat beer.</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/Heimat#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>16:T1497,<div class='term'><div class='term-title-row'><div class='t en-term'>schön</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>German–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>adj</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">schön (strong nominative masculine singular schöner, comparative schöner, superlative am schönsten)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Middle High German schœne, from Old High German scōni, from Proto-West Germanic *skaunī, from Proto-Germanic *skauniz.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>beautiful, lovely, pretty, handsome<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Der Sonnenuntergang am Strand war wirklich <span data-sc-content="bold-text" class="yomi-bold-text">schön</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">The sunset on the beach was really <span data-sc-content="bold-text" class="yomi-bold-text">beautiful</span>.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Nowhere is there a land more beautiful than ours at this time [or in this age]...</div></div></div></details></div></li><li><div>good, great, splendid</div></li><li><div>nice, pleasant<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Am liebsten entfloh sie dem allem in den großen Garten. Da verbrachte sie ihre <span data-sc-content="bold-text" class="yomi-bold-text">schönsten</span> Stunden.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">She liked best to escape from all of that into the big garden. There she spent her most pleasant hours.</div></div></div></details></div></li></ol><div data-sc-content="related-words" class="yomi-related-words" lang="de"><div data-sc-content="antonyms" class="yomi-antonyms"><ul data-sc-content="antonyms-list" class="yomi-antonyms-list"><li data-sc-content="antonym-item" class="yomi-antonym-item">hässlich</li><li data-sc-content="antonym-item" class="yomi-antonym-item">häßlich</li><li data-sc-content="antonym-item" class="yomi-antonym-item">unschön</li></ul></div></div><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/schön#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>adv</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Middle High German schœne, from Old High German scōni, from Proto-West Germanic *skaunī, from Proto-Germanic *skauniz.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>well, beautifully</div></li><li><div>really</div></li><li><div>nicely</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/schön#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>3.</span></div><div class='structured-gloss'><div data-sc-content="wt-form" class="yomi-wt-form">→ <a href="?q=schönen&amp;wildcards=off">schönen</a><span data-sc-content="wt-inf" class="yomi-wt-inf"> second-person singular imperative</span></div></div></div></div></div></div></div></div>17:T78d,<div class='term'><div class='term-title-row'><div class='t en-term'>Freiheit</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>German–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">Freiheit f (genitive Freiheit, plural Freiheiten)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Middle High German vrīheit, from Old High German frīheit. Equivalent to frei (“free”) + heit (“-hood”). Compare Silesian Freiheet, Paderbornisch Low German Fryheit, Dutch vrijheid</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>freedom</div></li><li><div>liberty</div></li><li><div>clearance</div></li></ol><div data-sc-content="related-words" class="yomi-related-words" lang="de"><div data-sc-content="antonyms" class="yomi-antonyms"><ul data-sc-content="antonyms-list" class="yomi-antonyms-list"><li data-sc-content="antonym-item" class="yomi-antonym-item">Unfreiheit</li></ul></div></div><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/Freiheit#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>18:T8ef,<div class='term'><div class='term-title-row'><div class='t en-term'>Welt</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>German–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n fem</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">Welt f (genitive Welt, plural Welten)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">Inherited from Middle High German wëlt, assimilative contraction of older wërlt, from Old High German wëralt, from Proto-West Germanic *weraldi, from Proto-Germanic *weraldiz. Cognate to English world, Dutch wereld, Swedish värld.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>world<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Georg Büchner, Dantons Tod. Ein Drama (Condor Bibliothek im Apollo Verlag, Lindau, p. 50)</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">The world is the Eternal Jew, the vacuum (Nought) is Death, but that is impossible.</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/Welt#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>19:T892,<div class='term'><div class='term-title-row'><div class='t en-term'>Himmel</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>German–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n masc strong</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">Himmel m (strong, genitive Himmels, plural Himmel)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Middle High German himel, from Old High German himil, from Proto-West Germanic *himil.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>sky</div></li><li><div>heaven</div></li><li><div>canopy</div></li><li><div><div data-sc-content="tags" class="yomi-tags"><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">auto</span><span data-sc-content="tag" data-sc-category="topic" class="yomi-tag">vehic</span></div>headliner (interior fabric covering the roof of a vehicle)</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/Himmel#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span></div><div class='structured-gloss'><div data-sc-content="wt-form" class="yomi-wt-form">→ <a href="?q=Himmler&amp;wildcards=off">Himmler</a><span data-sc-content="wt-inf" class="yomi-wt-inf"> alternative</span></div></div></div></div></div></div></div></div>1a:T1c21,<div class='term'><div class='term-title-row'><div class='t en-term'>Glück</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>German–English (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n neut no-pl strong</span></div><div class='structured-gloss'><div><div data-sc-content="preamble" class="yomi-preamble"><details data-sc-content="details-entry-Grammar" class="yomi-details-entry-grammar"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Grammar</summary><div data-sc-content="Grammar-content" class="yomi-grammar-content">Glück n (strong, genitive Glückes or Glücks, no plural)</div></details><details data-sc-content="details-entry-Etymology" class="yomi-details-entry-etymology"><summary data-sc-content="summary-entry" class="yomi-summary-entry">Etymology</summary><div data-sc-content="Etymology-content" class="yomi-etymology-content">From Middle High German gelücke (12th century), at first along the Lower and Middle Rhine. Probably borrowed from Old Dutch *gilukki as part of the Flemish knight culture; compare Middle Dutch gelucke (1240), whence modern Dutch geluk. (The fact that the word is attested in High German before Dutch must be disregarded in view of the minimal attestation of Old Dutch as a whole.)<br>Further origin unknown. Theories include a relation with Dutch luiken (“to close”) in the sense of “that which is concluded, determined”, or with German gelingen (“to succeed”), which is not attested in Dutch, however. Compare English luck for more.</div></details></div></div><ol data-sc-content="glosses" class="yomi-glosses" lang="en"><li><div>happiness, joy, bliss (state or emotion)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Das größte <span data-sc-content="bold-text" class="yomi-bold-text">Glück</span> im Leben ist es, geliebt zu werden.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">The greatest <span data-sc-content="bold-text" class="yomi-bold-text">joy</span> in life is to be loved.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">das Streben nach <span data-sc-content="bold-text" class="yomi-bold-text">Glück</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">pursuit of <span data-sc-content="bold-text" class="yomi-bold-text">happiness</span></div></div></div></details></div></li><li><div>luck, success (mostly when seen as dependant on unearned, accidental factors)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 example</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Er hatte immer schon viel <span data-sc-content="bold-text" class="yomi-bold-text">Glück</span> bei den Frauen.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">He’s always had a lot of <span data-sc-content="bold-text" class="yomi-bold-text">luck</span> with the ladies.</div></div></div></details></div></li><li><div>good luck, chance (positive coincidence)<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Viel <span data-sc-content="bold-text" class="yomi-bold-text">Glück</span>!</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en"><span data-sc-content="bold-text" class="yomi-bold-text">Good luck</span>!</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de"><span data-sc-content="bold-text" class="yomi-bold-text">Glück</span> und Pech sind zwei Seiten einer Medaille.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en"><span data-sc-content="bold-text" class="yomi-bold-text">Good luck</span> and bad luck are two sides of a coin.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Es war reines <span data-sc-content="bold-text" class="yomi-bold-text">Glück</span>, dass ich die Antwort wusste.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">It was pure <span data-sc-content="bold-text" class="yomi-bold-text">luck</span> that I knew the answer.</div></div></div></details></div></li><li><div>luck, chance, coincidence in general, fate<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 examples</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Das Spiel basiert nur auf <span data-sc-content="bold-text" class="yomi-bold-text">Glück</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">The game is based entirely on <span data-sc-content="bold-text" class="yomi-bold-text">chance</span>.</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="de">Er haderte mit seinem <span data-sc-content="bold-text" class="yomi-bold-text">Glück</span>.</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="en">He bemoaned his <span data-sc-content="bold-text" class="yomi-bold-text">luck/fate</span>.</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://en.wiktionary.org/wiki/Glück#German" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>1b:T2d53,/* Tags: top-level and inner tags share one chip look.
+   Category colouring is only valid for top-level tags
+   https://github.com/yomidevs/yomitan/blob/master/docs/making-yomitan-dictionaries.md
+   So we need to add them again for the relevant categories used in inner tags.
+   The dictionary tag keeps Yomitan's own pill and purple.
+   Data-category is locale independent. */
+.tag:not([data-category$='dictionary']) .tag-label,
+div[data-sc-content="tags"] span {
+    background-color: rgba(128, 128, 128, 0.2);
+    border: 1px solid rgba(128, 128, 128, 0.45);
+    border-radius: 1em;
+    color: inherit;
+}
+.tag:not([data-category$='dictionary']) .tag-label {
+    padding: 0.1em 0.55em;
+}
+.tag {
+    min-height: 0;
+}
+.tag:not([data-category$='dictionary']) .tag-label-content {
+    font-size: 0.9em;
+    font-weight: normal;
+    line-height: 1.2;
+}
+div[data-sc-content="tags"] {
+    display: inline;
+}
+div[data-sc-content="tags"]:has(> span:nth-child(4)) {
+    display: block;
+    margin-bottom: 0.15em;
+}
+div[data-sc-content="tags"] span {
+    font-size: 0.8em;
+    color: var(--text-color-light3, #777);
+    padding: 0.1em 0.55em;
+    word-break: keep-all;
+    cursor: help;
+    margin-right: 0.4em;
+}
+.tag[data-category='frequent'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="frequent"] {
+    background-color: rgba(91, 192, 222, 0.25);
+    border-color: rgba(91, 192, 222, 0.65);
+}
+.tag[data-category='archaism'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="archaism"] {
+    background-color: rgba(217, 83, 79, 0.22);
+    border-color: rgba(217, 83, 79, 0.65);
+}
+.tag[data-category='gender-feminine'] .tag-label {
+    background-color: rgba(202, 77, 147, 0.22);
+    border-color: rgba(202, 77, 147, 0.65);
+}
+.tag[data-category='gender-masculine'] .tag-label {
+    background-color: rgba(77, 130, 232, 0.22);
+    border-color: rgba(77, 130, 232, 0.65);
+}
+.tag[data-category='gender-neuter'] .tag-label {
+    background-color: rgba(64, 172, 101, 0.22);
+    border-color: rgba(64, 172, 101, 0.65);
+}
+div[data-sc-content="extra-info"] {
+    margin-left: 0.5em;
+}
+div[data-sc-content="example-sentence"] {
+    background-color: color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent);
+    border-color: var(--text-color, var(--fg, #333));
+    border-style: none none none solid;
+    border-radius: 0.4rem;
+    border-width: calc(3em / var(--font-size-no-units, 14));
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.1rem 0.5rem;
+}
+span[data-sc-content="bold-text"] {
+    font-weight: bold;
+    color: #2e9e2e;
+    color: color-mix(in srgb, lime, var(--text-color, var(--fg, #333)));
+}
+div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+div[data-sc-content="example-sentence-b"] {
+    font-size: 0.8em;
+}
+div[data-sc-content="example-sentence-c"] {
+    font-size: 0.75em;
+    text-align: right;
+}
+/* CJK glyphs are denser, so they get larger sizes and more line height.
+   Wiktionary does the same per script: Hani/Hans/Hant, Hira/Jpan/Kana and Hang/Kore are 120%
+   (with line-height 1 on the span), while Latin, Cyrillic and Greek are left alone
+   https://en.wiktionary.org/wiki/MediaWiki:Gadget-LanguagesAndScripts.css
+   wty writes an explicit lang on these containers, so the rules select on the real language. */
+div[data-sc-content="example-sentence-a"]:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+    line-height: 1.19;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)),
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+}
+/* Keep the sizes of what is nested in a CJK gloss, so they do not grow with it */
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"] {
+    font-size: 0.6667em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"] {
+    font-size: 0.625em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span,
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span {
+    font-size: 0.6667em;
+}
+details[data-sc-content^="details-entry"] {
+    padding-left: 0;
+}
+summary[data-sc-content="summary-entry"] {
+    user-select: none;
+    width: max-content;
+    padding: 0.1em 0.2em;
+}
+[data-sc-content="summary-entry"]::marker {
+    color: var(--checkbox-disabled-color);
+}
+
+/* Gloss numbers as muted numerals, drawn in CSS so they do not depend on the font */
+ol[data-sc-content="glosses"] {
+    list-style: none;
+    counter-reset: gloss;
+}
+ol[data-sc-content="glosses"] > li {
+    position: relative;
+    counter-increment: gloss;
+}
+ol[data-sc-content="glosses"] > li::before {
+    content: counter(gloss) ".";
+    position: absolute;
+    left: -2em;
+    top: 0.2em;
+    width: 1.6em;
+    font-size: 0.85em;
+    line-height: 1.5;
+    text-align: right;
+    color: var(--text-color-light3, #777);
+}
+
+summary[data-sc-content="summary-entry"] {
+    list-style-position: inside;
+    color: var(--text-color-light4);
+}
+
+/* Synonyms (blue) and antonyms (red) as chips on one line, aligned with the gloss text */
+div[data-sc-content="related-words"] {
+    padding-left: var(--list-padding2, 1.4em);
+}
+div[data-sc-content="synonyms"],
+div[data-sc-content="antonyms"],
+div[data-sc-content="coordinate-terms"],
+div[data-sc-content="synonyms"] ul[data-sc-content="synonyms-list"],
+div[data-sc-content="antonyms"] ul[data-sc-content="antonyms-list"],
+div[data-sc-content="coordinate-terms"] ul[data-sc-content="coordinate-terms-list"] {
+    display: inline;
+    list-style: none;
+    padding-left: 0;
+}
+div[data-sc-content="synonyms"] li,
+div[data-sc-content="antonyms"] li,
+div[data-sc-content="coordinate-terms"] li {
+    display: inline-block;
+    padding: 0 0.55em;
+    margin: 0.35em 0.3em 0.1em 0;
+    border-radius: 1em;
+}
+div[data-sc-content="synonyms"] li {
+    background-color: rgba(66, 153, 225, 0.22);
+    border: 1px solid rgba(66, 153, 225, 0.6);
+}
+div[data-sc-content="antonyms"] li {
+    background-color: rgba(229, 83, 75, 0.22);
+    border: 1px solid rgba(229, 83, 75, 0.6);
+}
+div[data-sc-content="coordinate-terms"] li {
+    background-color: rgba(160, 160, 160, 0.22);
+    border: 1px solid rgba(160, 160, 160, 0.6);
+}
+
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"] {
+    color: var(--text-color);
+}
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"]::marker {
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"]:hover {
+    border-radius: 0.4em;
+    background-color: var(--notification-background-color-lighter);
+    cursor: pointer;
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"] ~ div {
+    margin: 0.5em 0;
+}
+div[data-sc-content="backlink"] {
+    font-size: 0.7em;
+    text-align: right;
+}
+
+/* Glossary dictionary only */
+/* None of this interferes with other dictionaries, but if in the future it does,
+*  then consider making a separate css file for each dictionary. */
+div[data-sc-content="sense-label"] {
+    color: #777;
+}
+/* These two are for compact mode. Unfortunately, due to css insertion rules,
+*  we can't select [data-glossary-layout-mode^=compact] as Yomitan does */
+/* Remove the gloss separator */
+.gloss-item:has(.structured-content) ~ .gloss-item:not(:first-child)::before {
+    display: none;
+}
+/* Remove the newline left by the now empty gloss separator */
+.gloss-separator {
+    display: none !important;
+}
+
+/* Grammar and Etymology toggles share one row; an opened one takes the full row */
+div[data-sc-content="preamble"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.75em;
+}
+div[data-sc-content="preamble"] > details[open] {
+    flex: 1 1 100%;
+}
+/* Where supported, they behave like tabs: toggles stay in one row, content opens below */
+@supports selector(::details-content) {
+    div[data-sc-content="preamble"] {
+        display: grid;
+        grid-template-columns: max-content max-content 1fr;
+        column-gap: 0.75em;
+    }
+    div[data-sc-content="preamble"] > details {
+        display: contents;
+    }
+    div[data-sc-content="preamble"] > details > summary {
+        grid-row: 1;
+    }
+    div[data-sc-content="preamble"] > details::details-content {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Grammar and Etymology toggles share the accent color of the examples toggle */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {
+    color: var(--link-color, #1a73e8);
+}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {
+    color: var(--link-color, #1a73e8);
+}
+
+/* The examples toggle is an accent glyph at the end of the gloss line, open or closed */
+details[data-sc-content="details-entry-examples"] {
+    display: inline;
+}
+details[data-sc-content="details-entry-examples"] > summary {
+    display: inline;
+    font-size: 0;
+}
+details[data-sc-content="details-entry-examples"] > summary::before {
+    content: "▸";
+    display: inline-block;
+    width: 1.1em;
+    margin-left: 0.3rem;
+    font-size: 0.85rem;
+    text-align: center;
+    border-radius: 0.3em;
+    color: var(--link-color, #1a73e8);
+}
+details[data-sc-content="details-entry-examples"]:lang(ja) > summary::before {
+    margin-left: 0;
+}
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    content: "▾";
+}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    background-color: rgba(26, 115, 232, 0.14);
+}
+
+[data-sc-content="wt-inf"]{font-size:.85em;opacity:.7}
+
+/* YomiLens: toggles, links and chips follow the theme */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {color:inherit;opacity:.7;font-size:.88em}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {color:inherit}
+details[data-sc-content="details-entry-examples"] > summary::before {color:inherit;opacity:.65}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {background-color:rgba(128,128,128,.18)}
+div[data-sc-content="tags"] span {color:inherit}
+ol[data-sc-content="glosses"] {margin-top:.35em;margin-bottom:.35em}
+ol[data-sc-content="glosses"] > li {margin-bottom:.2em}
+ol[data-sc-content="glosses"] > li::before {color:inherit;opacity:.65}
+div[data-sc-content="synonyms"] li {background-color:rgba(128,128,128,.15);border-color:rgba(128,128,128,.45)}
+span[data-sc-content="bold-text"] {color:inherit}
+div[data-sc-content="backlink"] a {color:inherit;opacity:.6}
+a:has(+ [data-sc-content="wt-inf"]) {color:inherit}
+6:["$","div",null,{"className":"page dict-page","children":[["$","header",null,{"children":[["$","$L2",null,{"className":"back shown","href":"/dictionaries/?lang=de","children":[["$","$L11",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"$undefined","size":18,"aria-hidden":"true"}]," ","German"," dictionaries"]}],["$","h1",null,{"children":"German–English (Wiktionary)"}],["$","p",null,{"className":"dict-pair","children":["German → English",""]}],["$","p",null,{"className":"summary","children":"German words with English meanings"}]]}],["$","section",null,{"className":"dict-sample","children":[["$","h2",null,{"children":"See inside"}],["$","$L12",null,{"id":"wiktionary-de-en","entries":[{"word":"Wetter","html":"$13"},{"word":"mutig","html":"$14"},{"word":"Heimat","html":"$15"},{"word":"schön","html":"$16"},{"word":"Freiheit","html":"$17"},{"word":"Welt","html":"$18"},{"word":"Himmel","html":"$19"},{"word":"Glück","html":"$1a"}],"css":"$1b"}]]}],"$L1c"]}]
+1c:["$","aside",null,{"className":"dict-side","children":[["$","section",null,{"className":"dict-get","children":[["$","h2",null,{"children":"Get this dictionary"}],["$","p",null,{"children":["In Anki, open ",["$","strong",null,{"children":"Tools → YomiLens Settings → Dictionaries"}],", choose ",["$","strong",null,{"children":"German"}]," and click ",["$","strong",null,{"children":"Download"}]," next to its name."]}],["$","p",null,{"children":["$","$L2",null,{"href":"/guides/install-dictionary/","children":"Show me how"}]}],["$","p",null,{"children":[["$","a",null,{"href":"https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-de-en.zip","children":"Download the ZIP"}]," (",11," MB) to use it in Yomitan or import it yourself."]}]]}],["$","h2",null,{"children":"Source and license"}],["$","p",null,{"children":"Wiktionary (CC BY-SA 4.0)"}],["$","p",null,{"className":"dict-credit","children":["Wiktionary contributors (",["$","a","1",{"href":"https://en.wiktionary.org/","children":"https://en.wiktionary.org/"}],"), CC BY-SA 4.0, via Kaikki/wiktextract (",["$","a","3",{"href":"https://kaikki.org/","children":"https://kaikki.org/"}],") and wty by yomidevs (",["$","a","5",{"href":"https://github.com/yomidevs/wiktionary-to-yomitan","children":"https://github.com/yomidevs/wiktionary-to-yomitan"}],"). Adapted; shared under CC BY-SA 4.0.\nChanged for YomiLens (2026-12-23): Colours follow the theme."]}]]}]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffb52e","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#1d1b18","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]
+1d:I[27201,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"IconMark"]
+9:null
+e:[["$","title","0",{"children":"German–English (Wiktionary) | YomiLens"}],["$","meta","1",{"name":"description","content":"German words with English meanings — Wiktionary (CC BY-SA 4.0)"}],["$","link","2",{"rel":"shortcut icon","href":"/Yomilens/favicon.svg"}],["$","link","3",{"rel":"icon","href":"/Yomilens/favicon.svg"}],["$","$L1d","4",{}]]

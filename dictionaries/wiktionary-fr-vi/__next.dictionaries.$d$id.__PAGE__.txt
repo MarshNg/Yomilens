@@ -1,0 +1,324 @@
+1:"$Sreact.fragment"
+2:I[22016,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],""]
+3:I[5014,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+4:I[90002,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js","/Yomilens/_next/static/chunks/179omaqz8~.u0.js"],"default"]
+11:I[97367,["/Yomilens/_next/static/chunks/0y2lxlv1g99y5.js","/Yomilens/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+12:"$Sreact.suspense"
+5:T16bb,<div class='term'><div class='term-title-row'><div class='t en-term'>monde</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Pháp – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Thế giới.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Conception du <span data-sc-content="bold-text" class="yomi-bold-text">monde</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">quan niệm về thế giới</div></div></div></details></div></li><li><div>Thiên hạ.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Se moquer du <span data-sc-content="bold-text" class="yomi-bold-text">monde</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">coi thường thiên hạ</div></div></div></details></div></li><li><div>Nhiều người.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Il vient du <span data-sc-content="bold-text" class="yomi-bold-text">monde</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">có nhiều người đến</div></div></div></details></div></li><li><div>Giới.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Le <span data-sc-content="bold-text" class="yomi-bold-text">monde</span> ouvrier</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">giới công nhân</div></div></div></details></div></li><li><div>Thế gian trần tục.</div></li><li><div>Người nhà, bà con, người làm.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Congédier tout son <span data-sc-content="bold-text" class="yomi-bold-text">monde</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">thải hồi hết thảy người làm</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">ainsi va le <span data-sc-content="bold-text" class="yomi-bold-text">monde</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">đời là thế</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">au bout du <span data-sc-content="bold-text" class="yomi-bold-text">monde</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">xem bout</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/monde#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>adj</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>(tôn giáo) động vật tinh khiết (có thể ăn thịt hoặc giết để cúng).</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/monde#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>3.</span></div><div class='structured-gloss'><div data-sc-content="wt-form" class="yomi-wt-form">→ <a href="?q=monder&amp;wildcards=off">monder</a><span data-sc-content="wt-inf" class="yomi-wt-inf"> first/third-person singular present subjunctive/indicative; second-person singular imperative</span></div></div></div></div></div></div></div></div>6:T220a,<div class='term'><div class='term-title-row'><div class='t en-term'>apprendre</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Pháp – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>v vt</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Học.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Il <span data-sc-content="bold-text" class="yomi-bold-text">apprend</span> l’algèbre</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">nó học đại số</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Je lui ai fait <span data-sc-content="bold-text" class="yomi-bold-text">apprendre</span> ses leçons</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">tôi đã bắt nó học bài</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Apprendre</span> un texte par cœur</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">học thuộc lòng một bài văn</div></div></div></details></div></li><li><div>Dạy.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Apprendre</span> le latin à un enfant</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">dạy tiếng la tinh cho em bé</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Apprendre</span> à lire à un enfant</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">dạy em bé đọc</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Le maître <span data-sc-content="bold-text" class="yomi-bold-text">apprend</span> aux élèves les verbes irréguliers anglais</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">thầy giáo dạy cho học trò những động từ bất quy tắc trong tiếng Anh</div></div></div></details></div></li><li><div>Báo cho biết.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Apprendre</span> une nouvelle à quelqu'un</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">báo tin cho ai</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Je vous <span data-sc-content="bold-text" class="yomi-bold-text">apprends</span> qu’il est arrivé, je vous <span data-sc-content="bold-text" class="yomi-bold-text">apprends</span> son arrivée</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">tôi báo cho anh biết rằng nó đã đến</div></div></div></details></div></li><li><div>Biết được.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Apprendre</span> une nouvelle par un ami</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">nhờ một người bạn mà biết được một tin</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Apprendre</span> qqch de la bouche de qqn</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">nhờ ai nói mà biết được điều gì</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">J'ai <span data-sc-content="bold-text" class="yomi-bold-text">appris</span> par hasard un secret</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">tôi tình cờ biết được một điều bí mật</div></div></div></details></div></li><li><div>Apprendre à+ học, tập.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Apprendre</span> à écrire</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">học viết, tập viết</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Apprendre</span> à nager</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">học bơi, tập bơi</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Apprendre</span> à supporter la douleur</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">tập chịu đau cho quen</div></div></div></details></div></li></ol><div data-sc-content="related-words" class="yomi-related-words" lang="fr"><div data-sc-content="antonyms" class="yomi-antonyms"><ul data-sc-content="antonyms-list" class="yomi-antonyms-list"><li data-sc-content="antonym-item" class="yomi-antonym-item">Désapprendre</li><li data-sc-content="antonym-item" class="yomi-antonym-item">oublier</li><li data-sc-content="antonym-item" class="yomi-antonym-item">Ignorer</li></ul></div></div><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/apprendre#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>7:T1130,<div class='term'><div class='term-title-row'><div class='t en-term'>courage</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Pháp – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Lòng dũng cảm.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Se battre avec <span data-sc-content="bold-text" class="yomi-bold-text">courage</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">chiến đấu dũng cảm</div></div></div></details></div></li><li><div>Nghị lực; nhiệt tình.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Travailler avec <span data-sc-content="bold-text" class="yomi-bold-text">courage</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">làm việc nhiệt tình</div></div></div></details></div></li><li><div>Sự nhẫn tâm, sự có gan.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Avez-vous le <span data-sc-content="bold-text" class="yomi-bold-text">courage</span> de lui refuser cette aide?</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">anh có gan từ chối không giúp đỡ hắn việc ấy không?</div></div></div></details></div></li><li><div>Tâm, lòng.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">avoir le <span data-sc-content="bold-text" class="yomi-bold-text">courage</span> de ses opinions</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">có dũng khí giữ và chịu lấy hậu quả ý kiến của mình</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">prendre son <span data-sc-content="bold-text" class="yomi-bold-text">courage</span> à deux mains</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">cố gắng hết sức, dùng hết nghị lực</div></div></div></details></div></li></ol><div data-sc-content="related-words" class="yomi-related-words" lang="fr"><div data-sc-content="antonyms" class="yomi-antonyms"><ul data-sc-content="antonyms-list" class="yomi-antonyms-list"><li data-sc-content="antonym-item" class="yomi-antonym-item">Faiblesse</li><li data-sc-content="antonym-item" class="yomi-antonym-item">lâcheté</li><li data-sc-content="antonym-item" class="yomi-antonym-item">poltronnerie</li></ul></div></div><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/courage#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>8:T174d,<div class='term'><div class='term-title-row'><div class='t en-term'>maison</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Pháp – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Nhà.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Maison</span> de banlieue</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">nhà ở ngoại ô</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Toute la <span data-sc-content="bold-text" class="yomi-bold-text">maison</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">cả nhà, cả gia đình</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Maison</span> d’édition</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">nhà xuất bản</div></div></div></details></div></li><li><div>Nhà cửa; việc nhà.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Maison</span> bien propre</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">nhà cửa sạch sẽ</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Bien gouverner sa <span data-sc-content="bold-text" class="yomi-bold-text">maison</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">khéo lo việc nhà</div></div></div></details></div></li><li><div>Dòng họ.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Noble <span data-sc-content="bold-text" class="yomi-bold-text">maison</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">dòng họ qúy tộc</div></div></div></details></div></li><li><div>Gia nhân, đầy tớ.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Une nombreuse <span data-sc-content="bold-text" class="yomi-bold-text">maison</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">gia nhân đông</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Gens de <span data-sc-content="bold-text" class="yomi-bold-text">maison</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">đầy tớ trong nhà</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">ami de la <span data-sc-content="bold-text" class="yomi-bold-text">maison</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">người hay đi lại trong gia đình</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/maison#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>adj</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Tự làm lấy ở nhà.</div></li><li><div>Đặc biệt, hảo hạng.</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/maison#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>9:Tf8e,<div class='term'><div class='term-title-row'><div class='t en-term'>oublier</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Pháp – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>v vt</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Quên, lãng quên.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Oublier</span> une date</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">quên ngày tháng</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Oublier</span> un nom sur la liste</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">quên một tên trên danh sách</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Oublier</span> son devoir</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">quên nhiệm vụ</div></div></div></details></div></li><li><div>Bỏ quên.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Oublier</span> son chapeau au théâtre</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">bỏ quên mũ ở nhà hát</div></div></div></details></div></li><li><div>Bỏ qua.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Oublier</span> les injures</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">bỏ qua lời lăng nhục</div></div></div></details></div></li></ol><div data-sc-content="related-words" class="yomi-related-words" lang="fr"><div data-sc-content="antonyms" class="yomi-antonyms"><ul data-sc-content="antonyms-list" class="yomi-antonyms-list"><li data-sc-content="antonym-item" class="yomi-antonym-item">Retenir</li><li data-sc-content="antonym-item" class="yomi-antonym-item">rappeler</li><li data-sc-content="antonym-item" class="yomi-antonym-item">souvenir</li></ul></div></div><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/oublier#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>a:Ta99,<div class='term'><div class='term-title-row'><div class='t en-term'>fenêtre</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Pháp – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Cửa sổ.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">fenêtre</span> vitrée</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">cửa sổ kính</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">fenêtre</span> ovale</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">(giải phẫu) học cửa sổ bầu dục</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">boucher une <span data-sc-content="bold-text" class="yomi-bold-text">fenêtre</span> à quelqu'un</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">(thân mật) đấm vào mắt ai</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/fenêtre#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span></div><div class='structured-gloss'><div data-sc-content="wt-form" class="yomi-wt-form">→ <a href="?q=fenêtrer&amp;wildcards=off">fenêtrer</a><span data-sc-content="wt-inf" class="yomi-wt-inf"> first/third-person singular present subjunctive/indicative; second-person singular imperative</span></div></div></div></div></div></div></div></div>b:T101e,<div class='term'><div class='term-title-row'><div class='t en-term'>ami</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Pháp – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>1.</span><span class='entry-tag'>n</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Bạn.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Ami</span> intime</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">bạn thân thiết</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Ami</span> de cœur</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">bạn tâm giao</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Traiter qqn en <span data-sc-content="bold-text" class="yomi-bold-text">ami</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">đối xử thân thiện với ai, đối xử với ai như bạn bè</div></div></div></details></div></li><li><div>Tình nhân.</div></li><li><div>Người yêu chuộng.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Ami</span> de la vérité</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">người yêu chuộng chân lý</div></div></div></details></div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/ami#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div><div class='def'><div class='g'><div class='entry-head'><span class='entry-num'>2.</span><span class='entry-tag'>adj</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Thân tình.</div></li><li><div>Thuận, thuận lợi.</div></li><li><div>Yêu chuộng.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Être <span data-sc-content="bold-text" class="yomi-bold-text">ami</span> des arts</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">yêu chuộng nghệ thuật</div></div></div></details></div></li><li><div>Đồng minh.</div></li></ol><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/ami#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>c:T168a,<div class='term'><div class='term-title-row'><div class='t en-term'>heureux</div></div><div class='dictionary-reading-section'><div class='dictionary-heading'><div class='src'>Từ điển Pháp – Việt (Wiktionary)</div></div><div class='reading-group'><div class='reading-column'><span class='r'></span></div><div class='reading-definitions'><div class='def'><div class='g'><div class='entry-head'><span class='entry-tag'>adj</span></div><div class='structured-gloss'><ol data-sc-content="glosses" class="yomi-glosses" lang="vi"><li><div>Sung sướng, hạnh phúc.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Vie <span data-sc-content="bold-text" class="yomi-bold-text">heureuse</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">cuộc sống hạnh phúc</div></div></div></details></div></li><li><div>May mắn, gặp may, gặp vận.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">C’est <span data-sc-content="bold-text" class="yomi-bold-text">heureux</span> pour vous</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">may cho anh đấy</div></div></div></details></div></li><li><div>Thuận lợi; thành công, mỹ mãn.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">1 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr"><span data-sc-content="bold-text" class="yomi-bold-text">Heureuse</span> tentative</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">một cuộc thử thành công</div></div></div></details></div></li><li><div>Thích hợp, thích đáng.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">2 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Réplique <span data-sc-content="bold-text" class="yomi-bold-text">heureuse</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">câu đáp lại thích đáng</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Mot <span data-sc-content="bold-text" class="yomi-bold-text">heureux</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">từ thích hợp</div></div></div></details></div></li><li><div>Tốt, tốt lành.<details data-sc-content="details-entry-examples" class="yomi-details-entry-examples"><summary data-sc-content="summary-entry" class="yomi-summary-entry">3 ví dụ</summary><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">Mémoire <span data-sc-content="bold-text" class="yomi-bold-text">heureuse</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">ký ức tốt, trí nhớ tốt</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">avoir la main <span data-sc-content="bold-text" class="yomi-bold-text">heureuse</span></div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">mát tay, có số đỏ</div></div></div><div data-sc-content="extra-info" class="yomi-extra-info"><div data-sc-content="example-sentence" class="yomi-example-sentence"><div data-sc-content="example-sentence-a" class="yomi-example-sentence-a" lang="fr">être né sous une <span data-sc-content="bold-text" class="yomi-bold-text">heureuse</span> étoile</div><div data-sc-content="example-sentence-b" class="yomi-example-sentence-b" lang="vi">có số may</div></div></div></details></div></li></ol><div data-sc-content="related-words" class="yomi-related-words" lang="fr"><div data-sc-content="antonyms" class="yomi-antonyms"><ul data-sc-content="antonyms-list" class="yomi-antonyms-list"><li data-sc-content="antonym-item" class="yomi-antonym-item">Malheureux</li><li data-sc-content="antonym-item" class="yomi-antonym-item">infortuné</li><li data-sc-content="antonym-item" class="yomi-antonym-item">malchanceux</li></ul></div></div><div data-sc-content="backlink" class="yomi-backlink"><a href="https://vi.wiktionary.org/wiki/heureux#French" target="_blank" rel="noreferrer">Wiktionary</a></div></div></div></div></div></div></div></div>d:T2d53,/* Tags: top-level and inner tags share one chip look.
+   Category colouring is only valid for top-level tags
+   https://github.com/yomidevs/yomitan/blob/master/docs/making-yomitan-dictionaries.md
+   So we need to add them again for the relevant categories used in inner tags.
+   The dictionary tag keeps Yomitan's own pill and purple.
+   Data-category is locale independent. */
+.tag:not([data-category$='dictionary']) .tag-label,
+div[data-sc-content="tags"] span {
+    background-color: rgba(128, 128, 128, 0.2);
+    border: 1px solid rgba(128, 128, 128, 0.45);
+    border-radius: 1em;
+    color: inherit;
+}
+.tag:not([data-category$='dictionary']) .tag-label {
+    padding: 0.1em 0.55em;
+}
+.tag {
+    min-height: 0;
+}
+.tag:not([data-category$='dictionary']) .tag-label-content {
+    font-size: 0.9em;
+    font-weight: normal;
+    line-height: 1.2;
+}
+div[data-sc-content="tags"] {
+    display: inline;
+}
+div[data-sc-content="tags"]:has(> span:nth-child(4)) {
+    display: block;
+    margin-bottom: 0.15em;
+}
+div[data-sc-content="tags"] span {
+    font-size: 0.8em;
+    color: var(--text-color-light3, #777);
+    padding: 0.1em 0.55em;
+    word-break: keep-all;
+    cursor: help;
+    margin-right: 0.4em;
+}
+.tag[data-category='frequent'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="frequent"] {
+    background-color: rgba(91, 192, 222, 0.25);
+    border-color: rgba(91, 192, 222, 0.65);
+}
+.tag[data-category='archaism'] .tag-label,
+div[data-sc-content="tags"] span[data-sc-category="archaism"] {
+    background-color: rgba(217, 83, 79, 0.22);
+    border-color: rgba(217, 83, 79, 0.65);
+}
+.tag[data-category='gender-feminine'] .tag-label {
+    background-color: rgba(202, 77, 147, 0.22);
+    border-color: rgba(202, 77, 147, 0.65);
+}
+.tag[data-category='gender-masculine'] .tag-label {
+    background-color: rgba(77, 130, 232, 0.22);
+    border-color: rgba(77, 130, 232, 0.65);
+}
+.tag[data-category='gender-neuter'] .tag-label {
+    background-color: rgba(64, 172, 101, 0.22);
+    border-color: rgba(64, 172, 101, 0.65);
+}
+div[data-sc-content="extra-info"] {
+    margin-left: 0.5em;
+}
+div[data-sc-content="example-sentence"] {
+    background-color: color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent);
+    border-color: var(--text-color, var(--fg, #333));
+    border-style: none none none solid;
+    border-radius: 0.4rem;
+    border-width: calc(3em / var(--font-size-no-units, 14));
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    padding: 0.1rem 0.5rem;
+}
+span[data-sc-content="bold-text"] {
+    font-weight: bold;
+    color: #2e9e2e;
+    color: color-mix(in srgb, lime, var(--text-color, var(--fg, #333)));
+}
+div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+div[data-sc-content="example-sentence-b"] {
+    font-size: 0.8em;
+}
+div[data-sc-content="example-sentence-c"] {
+    font-size: 0.75em;
+    text-align: right;
+}
+/* CJK glyphs are denser, so they get larger sizes and more line height.
+   Wiktionary does the same per script: Hani/Hans/Hant, Hira/Jpan/Kana and Hang/Kore are 120%
+   (with line-height 1 on the span), while Latin, Cyrillic and Greek are left alone
+   https://en.wiktionary.org/wiki/MediaWiki:Gadget-LanguagesAndScripts.css
+   wty writes an explicit lang on these containers, so the rules select on the real language. */
+div[data-sc-content="example-sentence-a"]:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+    line-height: 1.19;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)),
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) {
+    font-size: 1.2em;
+}
+/* Keep the sizes of what is nested in a CJK gloss, so they do not grow with it */
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-a"] {
+    font-size: 1em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-b"] {
+    font-size: 0.6667em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"],
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="example-sentence-c"] {
+    font-size: 0.625em;
+}
+ol[data-sc-content="glosses"] > li > div:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span,
+ol[data-sc-content="glosses"] > li > ul > li:is(:lang(ja), :lang(zh)) div[data-sc-content="tags"] span {
+    font-size: 0.6667em;
+}
+details[data-sc-content^="details-entry"] {
+    padding-left: 0;
+}
+summary[data-sc-content="summary-entry"] {
+    user-select: none;
+    width: max-content;
+    padding: 0.1em 0.2em;
+}
+[data-sc-content="summary-entry"]::marker {
+    color: var(--checkbox-disabled-color);
+}
+
+/* Gloss numbers as muted numerals, drawn in CSS so they do not depend on the font */
+ol[data-sc-content="glosses"] {
+    list-style: none;
+    counter-reset: gloss;
+}
+ol[data-sc-content="glosses"] > li {
+    position: relative;
+    counter-increment: gloss;
+}
+ol[data-sc-content="glosses"] > li::before {
+    content: counter(gloss) ".";
+    position: absolute;
+    left: -2em;
+    top: 0.2em;
+    width: 1.6em;
+    font-size: 0.85em;
+    line-height: 1.5;
+    text-align: right;
+    color: var(--text-color-light3, #777);
+}
+
+summary[data-sc-content="summary-entry"] {
+    list-style-position: inside;
+    color: var(--text-color-light4);
+}
+
+/* Synonyms (blue) and antonyms (red) as chips on one line, aligned with the gloss text */
+div[data-sc-content="related-words"] {
+    padding-left: var(--list-padding2, 1.4em);
+}
+div[data-sc-content="synonyms"],
+div[data-sc-content="antonyms"],
+div[data-sc-content="coordinate-terms"],
+div[data-sc-content="synonyms"] ul[data-sc-content="synonyms-list"],
+div[data-sc-content="antonyms"] ul[data-sc-content="antonyms-list"],
+div[data-sc-content="coordinate-terms"] ul[data-sc-content="coordinate-terms-list"] {
+    display: inline;
+    list-style: none;
+    padding-left: 0;
+}
+div[data-sc-content="synonyms"] li,
+div[data-sc-content="antonyms"] li,
+div[data-sc-content="coordinate-terms"] li {
+    display: inline-block;
+    padding: 0 0.55em;
+    margin: 0.35em 0.3em 0.1em 0;
+    border-radius: 1em;
+}
+div[data-sc-content="synonyms"] li {
+    background-color: rgba(66, 153, 225, 0.22);
+    border: 1px solid rgba(66, 153, 225, 0.6);
+}
+div[data-sc-content="antonyms"] li {
+    background-color: rgba(229, 83, 75, 0.22);
+    border: 1px solid rgba(229, 83, 75, 0.6);
+}
+div[data-sc-content="coordinate-terms"] li {
+    background-color: rgba(160, 160, 160, 0.22);
+    border: 1px solid rgba(160, 160, 160, 0.6);
+}
+
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"] {
+    color: var(--text-color);
+}
+details[data-sc-content^="details-entry"][open=""] summary[data-sc-content="summary-entry"]::marker {
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"]:hover {
+    border-radius: 0.4em;
+    background-color: var(--notification-background-color-lighter);
+    cursor: pointer;
+    color: var(--text-color);
+}
+summary[data-sc-content="summary-entry"] ~ div {
+    margin: 0.5em 0;
+}
+div[data-sc-content="backlink"] {
+    font-size: 0.7em;
+    text-align: right;
+}
+
+/* Glossary dictionary only */
+/* None of this interferes with other dictionaries, but if in the future it does,
+*  then consider making a separate css file for each dictionary. */
+div[data-sc-content="sense-label"] {
+    color: #777;
+}
+/* These two are for compact mode. Unfortunately, due to css insertion rules,
+*  we can't select [data-glossary-layout-mode^=compact] as Yomitan does */
+/* Remove the gloss separator */
+.gloss-item:has(.structured-content) ~ .gloss-item:not(:first-child)::before {
+    display: none;
+}
+/* Remove the newline left by the now empty gloss separator */
+.gloss-separator {
+    display: none !important;
+}
+
+/* Grammar and Etymology toggles share one row; an opened one takes the full row */
+div[data-sc-content="preamble"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.75em;
+}
+div[data-sc-content="preamble"] > details[open] {
+    flex: 1 1 100%;
+}
+/* Where supported, they behave like tabs: toggles stay in one row, content opens below */
+@supports selector(::details-content) {
+    div[data-sc-content="preamble"] {
+        display: grid;
+        grid-template-columns: max-content max-content 1fr;
+        column-gap: 0.75em;
+    }
+    div[data-sc-content="preamble"] > details {
+        display: contents;
+    }
+    div[data-sc-content="preamble"] > details > summary {
+        grid-row: 1;
+    }
+    div[data-sc-content="preamble"] > details::details-content {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Grammar and Etymology toggles share the accent color of the examples toggle */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {
+    color: var(--link-color, #1a73e8);
+}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {
+    color: var(--link-color, #1a73e8);
+}
+
+/* The examples toggle is an accent glyph at the end of the gloss line, open or closed */
+details[data-sc-content="details-entry-examples"] {
+    display: inline;
+}
+details[data-sc-content="details-entry-examples"] > summary {
+    display: inline;
+    font-size: 0;
+}
+details[data-sc-content="details-entry-examples"] > summary::before {
+    content: "▸";
+    display: inline-block;
+    width: 1.1em;
+    margin-left: 0.3rem;
+    font-size: 0.85rem;
+    text-align: center;
+    border-radius: 0.3em;
+    color: var(--link-color, #1a73e8);
+}
+details[data-sc-content="details-entry-examples"]:lang(ja) > summary::before {
+    margin-left: 0;
+}
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    content: "▾";
+}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {
+    background-color: rgba(26, 115, 232, 0.14);
+}
+
+[data-sc-content="wt-inf"]{font-size:.85em;opacity:.7}
+
+/* YomiLens: toggles, links and chips follow the theme */
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"],
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"] {color:inherit;opacity:.7;font-size:.88em}
+div[data-sc-content="preamble"] summary[data-sc-content="summary-entry"]::marker,
+div[data-sc-content="preamble"] details[open] > summary[data-sc-content="summary-entry"]::marker {color:inherit}
+details[data-sc-content="details-entry-examples"] > summary::before {color:inherit;opacity:.65}
+details[data-sc-content="details-entry-examples"] > summary:hover::before,
+details[data-sc-content="details-entry-examples"][open] > summary::before {background-color:rgba(128,128,128,.18)}
+div[data-sc-content="tags"] span {color:inherit}
+ol[data-sc-content="glosses"] {margin-top:.35em;margin-bottom:.35em}
+ol[data-sc-content="glosses"] > li {margin-bottom:.2em}
+ol[data-sc-content="glosses"] > li::before {color:inherit;opacity:.65}
+div[data-sc-content="synonyms"] li {background-color:rgba(128,128,128,.15);border-color:rgba(128,128,128,.45)}
+span[data-sc-content="bold-text"] {color:inherit}
+div[data-sc-content="backlink"] a {color:inherit;opacity:.6}
+a:has(+ [data-sc-content="wt-inf"]) {color:inherit}
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"page dict-page","children":[["$","header",null,{"children":[["$","$L2",null,{"className":"back shown","href":"/dictionaries/?lang=fr","children":[["$","$L3",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"size":18,"aria-hidden":"true"}]," ","French"," dictionaries"]}],["$","h1",null,{"children":"Từ điển Pháp – Việt (Wiktionary)"}],["$","p",null,{"className":"dict-pair","children":["French → Vietnamese",""]}],["$","p",null,{"className":"summary","children":"Short Vietnamese meanings for French words"}]]}],["$","section",null,{"className":"dict-sample","children":[["$","h2",null,{"children":"See inside"}],["$","$L4",null,{"id":"wiktionary-fr-vi","entries":[{"word":"monde","html":"$5"},{"word":"apprendre","html":"$6"},{"word":"courage","html":"$7"},{"word":"maison","html":"$8"},{"word":"oublier","html":"$9"},{"word":"fenêtre","html":"$a"},{"word":"ami","html":"$b"},{"word":"heureux","html":"$c"}],"css":"$d"}]]}],"$Le"]}],["$Lf"],"$L10"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"qgZkb8IFhNYr0-r19AgW4"}
+e:["$","aside",null,{"className":"dict-side","children":[["$","section",null,{"className":"dict-get","children":[["$","h2",null,{"children":"Get this dictionary"}],["$","p",null,{"children":["In Anki, open ",["$","strong",null,{"children":"Tools → YomiLens Settings → Dictionaries"}],", choose ",["$","strong",null,{"children":"French"}]," and click ",["$","strong",null,{"children":"Download"}]," next to its name."]}],["$","p",null,{"children":["$","$L2",null,{"href":"/guides/install-dictionary/","children":"Show me how"}]}],["$","p",null,{"children":[["$","a",null,{"href":"https://github.com/MarshNg/yomilens-dictionaries/releases/download/layout-v1.0/wiktionary-fr-vi.zip","children":"Download the ZIP"}]," (",4," MB) to use it in Yomitan or import it yourself."]}]]}],["$","h2",null,{"children":"Source and license"}],["$","p",null,{"children":"Vietnamese Wiktionary (CC BY-SA 4.0)"}],["$","p",null,{"className":"dict-credit","children":["Wiktionary contributors (",["$","a","1",{"href":"https://vi.wiktionary.org/","children":"https://vi.wiktionary.org/"}],"), CC BY-SA 4.0, via Kaikki/wiktextract (",["$","a","3",{"href":"https://kaikki.org/","children":"https://kaikki.org/"}],") and wty by yomidevs (",["$","a","5",{"href":"https://github.com/yomidevs/wiktionary-to-yomitan","children":"https://github.com/yomidevs/wiktionary-to-yomitan"}],"). Adapted; shared under CC BY-SA 4.0.\nChanged for YomiLens (2026-12-23): Colours follow the theme."]}]]}]
+f:["$","script","script-0",{"src":"/Yomilens/_next/static/chunks/179omaqz8~.u0.js","async":true}]
+10:["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]
+13:null
